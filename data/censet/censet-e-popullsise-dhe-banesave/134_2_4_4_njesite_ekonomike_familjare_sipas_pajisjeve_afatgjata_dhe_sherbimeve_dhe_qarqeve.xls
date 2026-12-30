@@ -1,0 +1,505 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>insteja</LastAuthor>
+  <LastSaved>2012-12-19T10:25:27Z</LastSaved>
+  <Version>11.9999</Version>
+ </DocumentProperties>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>10005</WindowHeight>
+  <WindowWidth>10005</WindowWidth>
+  <WindowTopX>120</WindowTopX>
+  <WindowTopY>135</WindowTopY>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:CharSet="238" x:Family="Swiss" ss:Size="11"
+    ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s16" ss:Name="Comma">
+   <NumberFormat
+    ss:Format="_-* #,##0.00_L_e_k_-;\-* #,##0.00_L_e_k_-;_-* &quot;-&quot;??_L_e_k_-;_-@_-"/>
+  </Style>
+  <Style ss:ID="m94917262">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s21">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s22">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s23">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s25">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s33">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s34">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s36" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior/>
+   <NumberFormat
+    ss:Format="_-* #,##0_L_e_k_-;\-* #,##0_L_e_k_-;_-* &quot;-&quot;??_L_e_k_-;_-@_-"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s37" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat
+    ss:Format="_-* #,##0_L_e_k_-;\-* #,##0_L_e_k_-;_-* &quot;-&quot;??_L_e_k_-;_-@_-"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s38">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Sheet 1">
+  <Table ss:ExpandedColumnCount="14" ss:ExpandedRowCount="23" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s21" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="116.25"/>
+   <Column ss:StyleID="s21" ss:Width="69"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="45"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="49.5"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="53.25"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="51"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="45"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="68.25"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="54"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="51.75"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="54"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="56.25"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="52.5" ss:Span="1"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s22">
+    <Cell ss:StyleID="s23"><Data ss:Type="String">2.4.4 Njësitë Ekonomike Familjare sipas pajisjeve afatgjata dhe shërbimeve dhe qarqeve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s22">
+    <Cell ss:StyleID="s23"><Data ss:Type="String">2.4.4 Private households by household amenities and prefecture</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s22">
+    <Cell ss:StyleID="s23"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="46.5">
+    <Cell ss:MergeDown="1" ss:StyleID="s25"><Data ss:Type="String">Pajisjet afatgjata dhe shërbimet                                                                                                     Household amenities</Data></Cell>
+    <Cell ss:MergeAcross="12" ss:StyleID="m94917262"><Data ss:Type="String">QARQET                                                                                                                                                                                                                                                                                                                                                                                        PREFECTURE</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s33"><Data ss:Type="String">Gjithsej                                        Total</Data></Cell>
+    <Cell ss:StyleID="s33"><Data ss:Type="String">BERAT</Data></Cell>
+    <Cell ss:StyleID="s33"><Data ss:Type="String">DIBËR</Data></Cell>
+    <Cell ss:StyleID="s33"><Data ss:Type="String">DURRËS</Data></Cell>
+    <Cell ss:StyleID="s33"><Data ss:Type="String">ELBASAN</Data></Cell>
+    <Cell ss:StyleID="s33"><Data ss:Type="String">FIER</Data></Cell>
+    <Cell ss:StyleID="s33"><Data ss:Type="String">GJIROKASTËR</Data></Cell>
+    <Cell ss:StyleID="s33"><Data ss:Type="String">KORÇË</Data></Cell>
+    <Cell ss:StyleID="s33"><Data ss:Type="String">KUKËS</Data></Cell>
+    <Cell ss:StyleID="s33"><Data ss:Type="String">LEZHË</Data></Cell>
+    <Cell ss:StyleID="s33"><Data ss:Type="String">SHKODËR</Data></Cell>
+    <Cell ss:StyleID="s33"><Data ss:Type="String">TIRANË</Data></Cell>
+    <Cell ss:StyleID="s33"><Data ss:Type="String">VLORË</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:StyleID="s34"><Data ss:Type="String">Frigorifer                                                                                                                Refrigerator</Data></Cell>
+    <Cell ss:StyleID="s36"><Data ss:Type="Number">667190</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">36184</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">25618</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">62000</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">65774</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">76788</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">20151</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">54958</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">14471</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">29421</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">48940</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">184842</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">48043</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:StyleID="s34"><Data ss:Type="String">Ngrirëse                                                                                              Deepfreezer</Data></Cell>
+    <Cell ss:StyleID="s36"><Data ss:Type="Number">45618</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1087</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">775</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">4280</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">2064</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">3689</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1438</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">3117</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">646</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1627</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">4521</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">18533</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">3841</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:StyleID="s34"><Data ss:Type="String">Lavatriçe                                                                                                Washing machine</Data></Cell>
+    <Cell ss:StyleID="s36"><Data ss:Type="Number">579256</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">31089</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">18160</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">54442</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">55014</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">65228</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">18102</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">48090</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">11222</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">23491</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">41399</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">169316</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">43703</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:StyleID="s34"><Data ss:Type="String">Tharëse rrobash                                                                                                                                               Drying machine</Data></Cell>
+    <Cell ss:StyleID="s36"><Data ss:Type="Number">20836</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">461</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">401</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">2021</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1283</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1515</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">472</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1832</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">323</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">633</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1141</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">9447</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1307</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:StyleID="s34"><Data ss:Type="String">Makinë pjatalarëse                                                                                                                          Dishwasher</Data></Cell>
+    <Cell ss:StyleID="s36"><Data ss:Type="Number">24825</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">439</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">186</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">2328</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">897</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1438</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">795</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1084</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">178</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">407</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1178</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">14222</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1673</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:StyleID="s34"><Data ss:Type="String">Boiler elektrik                                                                                                             Boiler</Data></Cell>
+    <Cell ss:StyleID="s36"><Data ss:Type="Number">364166</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">13903</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">7613</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">43891</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">21529</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">32447</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">8769</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">33345</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">4997</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">12682</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">28131</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">136775</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">20084</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:StyleID="s34"><Data ss:Type="String">Mikrovalë                                                                                                                   Microwave oven</Data></Cell>
+    <Cell ss:StyleID="s36"><Data ss:Type="Number">127383</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">4874</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1443</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">11978</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">6859</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">9160</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">5237</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">9325</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">976</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">2120</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">6018</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">59840</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">9553</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:StyleID="s34"><Data ss:Type="String">TV                                                                                                                             TV</Data></Cell>
+    <Cell ss:StyleID="s36"><Data ss:Type="Number">667708</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">35804</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">27195</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">61602</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">67164</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">76108</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">19506</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">55886</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">15458</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">29637</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">50149</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">182844</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">46355</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:StyleID="s34"><Data ss:Type="String">TV dekoder                                                                                                                                                               TV decoder</Data></Cell>
+    <Cell ss:StyleID="s36"><Data ss:Type="Number">133307</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">2399</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">5555</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">10396</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">9496</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">7066</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">4061</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">11475</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">2981</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">3780</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">7689</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">58833</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">9576</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:StyleID="s34"><Data ss:Type="String">Telefon fiks                                                                                                             Fixed telephone</Data></Cell>
+    <Cell ss:StyleID="s36"><Data ss:Type="Number">205704</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">11202</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">4413</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">16723</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">17802</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">16751</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">8669</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">21682</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">2190</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">3701</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">15147</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">71914</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">15510</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:StyleID="s34"><Data ss:Type="String">Celular                                                                                                                                                                Mobile telephone</Data></Cell>
+    <Cell ss:StyleID="s36"><Data ss:Type="Number">627082</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">32785</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">25871</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">58351</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">62783</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">71428</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">18040</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">50529</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">14915</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">28507</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">46577</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">174311</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">42985</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:StyleID="s34"><Data ss:Type="String">Kompjuter                                                                                                                                                                                 Computer</Data></Cell>
+    <Cell ss:StyleID="s36"><Data ss:Type="Number">145295</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">4694</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">2727</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">12400</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">9079</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">9413</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">3024</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">10986</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">2391</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">4619</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">10584</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">66559</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">8819</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:StyleID="s34"><Data ss:Type="String">Lidhje interneti                                                                                                                                                                                                     Internet connection</Data></Cell>
+    <Cell ss:StyleID="s36"><Data ss:Type="Number">89174</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">2817</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1288</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">7633</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">5066</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">4656</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1839</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">6496</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1409</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">2512</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">7553</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">42538</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">5367</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:StyleID="s34"><Data ss:Type="String">Panel diellor                                                                                                              Solar panel</Data></Cell>
+    <Cell ss:StyleID="s36"><Data ss:Type="Number">19662</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">2354</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">58</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">771</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">4928</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">5796</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">231</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1247</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">22</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">182</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">188</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">2708</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1177</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:StyleID="s34"><Data ss:Type="String">Kondicioner                                                                                                                                                   Air conditioner</Data></Cell>
+    <Cell ss:StyleID="s36"><Data ss:Type="Number">81732</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1823</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">290</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">6420</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">3952</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">4115</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">2065</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">846</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">314</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">2183</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">3744</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">49830</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">6150</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:StyleID="s34"><Data ss:Type="String">Makinë                                                                                                  Car</Data></Cell>
+    <Cell ss:StyleID="s36"><Data ss:Type="Number">179170</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">7217</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">4430</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">18907</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">12688</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">19319</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">5837</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">11827</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">3089</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">7304</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">11639</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">62254</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">14659</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:StyleID="s34"><Data ss:Type="String">Asnjë nga këto                                                                                           None of these</Data></Cell>
+    <Cell ss:StyleID="s36"><Data ss:Type="Number">31286</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1598</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1443</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">2866</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">3322</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">3494</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">935</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">2648</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">845</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1524</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">2586</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">7670</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">2355</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s38"/>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Selected/>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <ss:DocumentProperties xmlns="urn:schemas-microsoft-com:office">
+   <ss:Author>usersas1</ss:Author>
+   <ss:LastAuthor>usersas1</ss:LastAuthor>
+   <ss:Created>2012-11-25T17:18:29</ss:Created>
+   <ss:LastSaved>2012-11-25T17:18:29</ss:LastSaved>
+   <ss:Company>SAS Institute Inc. http://www.sas.com</ss:Company>
+   <ss:Version>9.03.01M0P06072011</ss:Version>
+  </ss:DocumentProperties>
+</Workbook>

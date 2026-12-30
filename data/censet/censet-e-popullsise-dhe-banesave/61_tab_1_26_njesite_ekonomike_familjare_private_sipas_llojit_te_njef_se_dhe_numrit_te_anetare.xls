@@ -1,0 +1,2990 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>12225</WindowHeight>
+  <WindowWidth>28800</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <ActiveSheet>11</ActiveSheet>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:Family="Swiss" ss:Size="11" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s16" ss:Name="Comma">
+   <NumberFormat ss:Format="_(* #,##0.00_);_(* \(#,##0.00\);_(* &quot;-&quot;??_);_(@_)"/>
+  </Style>
+  <Style ss:ID="m1510456960656">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510456960676">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510456960696">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542270064">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542270084">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542270104">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542269024">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542269044">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542269064">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542269648">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542269668">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542269688">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542270480">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542270500">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542270520">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542269856">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542269876">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542269896">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542489632">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542489652">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542489672">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542489424">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542489444">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542489464">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542491504">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542491524">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542491544">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542492960">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542492980">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542493000">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542490880">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542490900">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542490920">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542492544">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542492564">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1510542492584">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62">
+   <Alignment ss:Vertical="Center"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s63">
+   <Alignment ss:Vertical="Center"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="13"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s64">
+   <Alignment ss:Vertical="Center"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="13"
+    ss:Color="#000000" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s65">
+   <Alignment ss:Vertical="Center"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s66">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s76">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s78" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior/>
+   <NumberFormat ss:Format="_(* #,##0_);_(* \(#,##0\);_(* &quot;-&quot;??_);_(@_)"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s79" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat ss:Format="_(* #,##0_);_(* \(#,##0\);_(* &quot;-&quot;??_);_(@_)"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s80">
+   <Alignment ss:Vertical="Center"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="9"
+    ss:Color="#000000" ss:Bold="1" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s81">
+   <Alignment ss:Vertical="Center"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="9"
+    ss:Color="#000000" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Berat">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="21" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="419.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Column ss:Index="7" ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="77.25"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s63">
+    <Cell><Data ss:Type="String">Tab. 1.26 Njësitë Ekonomike Familjare private sipas llojit të NjEF-së dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s64">
+    <Cell><Data ss:Type="String">Private households by type of household and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Berat | </Font></B><I><Font
+        html:Color="#000000">Prefecture Berat</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1510456960656"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lloji i Njësisë Ekonomike Familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Household type</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m1510456960676"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF-të sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m1510456960696"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri gjithsej i anëtarëve të NjEF-së &#10;</Font></B><I><Font
+        html:Color="#000000">Total number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej               </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">36280</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">142</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5038</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">13592</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">17508</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">140725</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Një person i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-person household</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">142</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">142</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">142</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Disa persona pa lidhje familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Multi-person non-family member</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5093</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4851</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">208</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">34</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">10467</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton pa fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple without children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">163</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">163</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">326</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton me fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple with children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">108</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">68</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">40</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">373</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/baba i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">33</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">24</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">77</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, pa fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting without children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12748</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11784</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">964</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">39261</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, me fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting couple with children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11840</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11840</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">56945</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/Baba i vetëm me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2470</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1525</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">945</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8699</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Dy ose më shumë bërthama në NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Two or more family nucleous in the households</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3683</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3683</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">24435</Data></Cell>
+   </Row>
+   <Row ss:Index="20" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">Shënim ( .. nënkupton se nuk ka vlera)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><I><Font html:Color="#000000">Note (..</Font><Font
+        html:Face="Calibri" x:Family="Roman" html:Color="#000000"> </Font><Font
+        html:Color="#000000">implies that there are no values)</Font></I></ss:Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>5</ActiveRow>
+     <ActiveCol>3</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Diber">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="21" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="419.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Column ss:Index="7" ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="77.25"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s63">
+    <Cell><Data ss:Type="String">Tab. 1.26 Njësitë Ekonomike Familjare private sipas llojit të NjEF-së dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s64">
+    <Cell><Data ss:Type="String">Private households by type of household and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Dibër | </Font></B><I><Font
+        html:Color="#000000">Prefecture Dibër</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542270064"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lloji i Njësisë Ekonomike Familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Household type</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m1510542270084"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF-të sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542270104"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri gjithsej i anëtarëve të NjEF-së &#10;</Font></B><I><Font
+        html:Color="#000000">Total number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej               </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">25128</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">973</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3724</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5637</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">14794</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">107009</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Një person i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-person household</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">973</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">973</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">973</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Disa persona pa lidhje familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Multi-person non-family member</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1138</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1057</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">70</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2373</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton pa fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple without children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2339</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2339</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4678</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton me fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple with children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3047</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1338</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1709</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11707</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/baba i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">538</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">328</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">159</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">51</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1353</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, pa fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting without children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3885</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3570</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">315</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11985</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, me fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting couple with children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8377</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8377</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">43726</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/Baba i vetëm me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1019</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">500</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">519</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3881</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Dy ose më shumë bërthama në NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Two or more family nucleous in the households</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3812</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3812</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">26333</Data></Cell>
+   </Row>
+   <Row ss:Index="20" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">Shënim ( .. nënkupton se nuk ka vlera)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><I><Font html:Color="#000000">Note (..</Font><Font
+        html:Face="Calibri" x:Family="Roman" html:Color="#000000"> </Font><Font
+        html:Color="#000000">implies that there are no values)</Font></I></ss:Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>4</ActiveRow>
+     <RangeSelection>R5C1:R6C1</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Durres">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="21" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="419.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Column ss:Index="7" ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="77.25"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s63">
+    <Cell><Data ss:Type="String">Tab. 1.26 Njësitë Ekonomike Familjare private sipas llojit të NjEF-së dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s64">
+    <Cell><Data ss:Type="String">Private households by type of household and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Durrës | </Font></B><I><Font
+        html:Color="#000000">Prefecture Durrës</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542269024"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lloji i Njësisë Ekonomike Familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Household type</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m1510542269044"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF-të sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542269064"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri gjithsej i anëtarëve të NjEF-së &#10;</Font></B><I><Font
+        html:Color="#000000">Total number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej               </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">68645</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">9202</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">18452</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">12587</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">28404</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">223718</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Një person i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-person household</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9202</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9202</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9202</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Disa persona pa lidhje familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Multi-person non-family member</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">568</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">467</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">71</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">30</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1281</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton pa fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple without children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15236</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15236</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">30472</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton me fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple with children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">24644</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9849</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">14795</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">94315</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/baba i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4557</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2749</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1348</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">460</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11485</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, pa fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting without children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1016</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">964</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">52</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3116</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, me fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting couple with children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4929</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4929</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">24846</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/Baba i vetëm me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">773</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">355</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">418</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2952</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Dy ose më shumë bërthama në NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Two or more family nucleous in the households</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7720</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7720</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">46049</Data></Cell>
+   </Row>
+   <Row ss:Index="20" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">Shënim ( .. nënkupton se nuk ka vlera)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><I><Font html:Color="#000000">Note (..</Font><Font
+        html:Face="Calibri" x:Family="Roman" html:Color="#000000"> </Font><Font
+        html:Color="#000000">implies that there are no values)</Font></I></ss:Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>4</ActiveRow>
+     <RangeSelection>R5C1:R6C1</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Elbasan">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="21" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="419.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Column ss:Index="7" ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="77.25"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s63">
+    <Cell><Data ss:Type="String">Tab. 1.26 Njësitë Ekonomike Familjare private sipas llojit të NjEF-së dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s64">
+    <Cell><Data ss:Type="String">Private households by type of household and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Elbasan | </Font></B><I><Font
+        html:Color="#000000">Prefecture Elbasan</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542269648"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lloji i Njësisë Ekonomike Familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Household type</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m1510542269668"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF-të sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542269688"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri gjithsej i anëtarëve të NjEF-së &#10;</Font></B><I><Font
+        html:Color="#000000">Total number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej               </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">70166</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7651</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">18897</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">15280</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">28338</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">231180</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Një person i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-person household</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7651</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7651</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7651</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Disa persona pa lidhje familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Multi-person non-family member</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2023</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1852</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">139</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">32</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4254</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton pa fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple without children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">14729</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">14729</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">29458</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton me fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple with children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">20825</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8702</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12123</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">78718</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/baba i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3649</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2316</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1029</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">304</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9000</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, pa fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting without children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5123</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4818</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">305</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15717</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, me fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting couple with children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7630</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7630</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">37724</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/Baba i vetëm me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1189</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">592</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">597</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4424</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Dy ose më shumë bërthama në NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Two or more family nucleous in the households</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7347</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7347</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">44234</Data></Cell>
+   </Row>
+   <Row ss:Index="20" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">Shënim ( .. nënkupton se nuk ka vlera)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><I><Font html:Color="#000000">Note (..</Font><Font
+        html:Face="Calibri" x:Family="Roman" html:Color="#000000"> </Font><Font
+        html:Color="#000000">implies that there are no values)</Font></I></ss:Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>4</ActiveRow>
+     <RangeSelection>R5C1:R6C1</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Fier">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="21" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="419.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Column ss:Index="7" ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="77.25"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s63">
+    <Cell><Data ss:Type="String">Tab. 1.26 Njësitë Ekonomike Familjare private sipas llojit të NjEF-së dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s64">
+    <Cell><Data ss:Type="String">Private households by type of household and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Fier | </Font></B><I><Font
+        html:Color="#000000">Prefecture Fier</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542270480"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lloji i Njësisë Ekonomike Familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Household type</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m1510542270500"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF-të sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542270520"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri gjithsej i anëtarëve të NjEF-së &#10;</Font></B><I><Font
+        html:Color="#000000">Total number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej               </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">81417</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10828</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">30212</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">15071</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">25306</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">239509</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Një person i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-person household</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">10828</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">10828</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">10828</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Disa persona pa lidhje familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Multi-person non-family member</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">522</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">449</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">61</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1134</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton pa fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple without children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">26468</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">26468</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">52936</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton me fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple with children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">22567</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11610</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">10957</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">81454</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/baba i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4832</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3295</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1215</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">322</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11592</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, pa fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting without children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1938</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1851</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">87</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5917</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, me fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting couple with children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5105</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5105</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">24632</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/Baba i vetëm me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">766</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">334</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">432</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2881</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Dy ose më shumë bërthama në NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Two or more family nucleous in the households</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8391</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8391</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">48135</Data></Cell>
+   </Row>
+   <Row ss:Index="20" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">Shënim ( .. nënkupton se nuk ka vlera)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><I><Font html:Color="#000000">Note (..</Font><Font
+        html:Face="Calibri" x:Family="Roman" html:Color="#000000"> </Font><Font
+        html:Color="#000000">implies that there are no values)</Font></I></ss:Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>24</ActiveRow>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Gjirokaster">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="21" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="419.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Column ss:Index="7" ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="77.25"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s63">
+    <Cell><Data ss:Type="String">Tab. 1.26 Njësitë Ekonomike Familjare private sipas llojit të NjEF-së dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s64">
+    <Cell><Data ss:Type="String">Private households by type of household and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Gjirokastër | </Font></B><I><Font
+        html:Color="#000000">Prefecture Gjirokastër</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542269856"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lloji i Njësisë Ekonomike Familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Household type</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m1510542269876"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF-të sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542269896"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri gjithsej i anëtarëve të NjEF-së &#10;</Font></B><I><Font
+        html:Color="#000000">Total number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej               </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">21759</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3561</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8306</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4120</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5772</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">59828</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Një person i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-person household</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3561</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3561</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3561</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Disa persona pa lidhje familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Multi-person non-family member</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">178</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">152</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">23</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">386</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton pa fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple without children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6960</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6960</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">13920</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton me fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple with children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6112</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3156</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2956</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">21999</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/baba i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1652</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1194</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">385</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">73</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3855</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, pa fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting without children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">472</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">449</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">23</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1446</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, me fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting couple with children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1101</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1101</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5287</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/Baba i vetëm me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">199</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">107</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">92</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">711</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Dy ose më shumë bërthama në NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Two or more family nucleous in the households</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1524</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1524</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8663</Data></Cell>
+   </Row>
+   <Row ss:Index="20" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">Shënim ( .. nënkupton se nuk ka vlera)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><I><Font html:Color="#000000">Note (..</Font><Font
+        html:Face="Calibri" x:Family="Roman" html:Color="#000000"> </Font><Font
+        html:Color="#000000">implies that there are no values)</Font></I></ss:Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>4</ActiveRow>
+     <RangeSelection>R5C1:R6C1</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Korce">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="21" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="419.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Column ss:Index="7" ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="77.25"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s63">
+    <Cell><Data ss:Type="String">Tab. 1.26 Njësitë Ekonomike Familjare private sipas llojit të NjEF-së dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s64">
+    <Cell><Data ss:Type="String">Private households by type of household and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Korçë | </Font></B><I><Font
+        html:Color="#000000">Prefecture Korçë</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542489632"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lloji i Njësisë Ekonomike Familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Household type</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m1510542489652"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF-të sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542489672"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri gjithsej i anëtarëve të NjEF-së &#10;</Font></B><I><Font
+        html:Color="#000000">Total number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej               </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">55879</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7853</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">16338</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">11660</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">20028</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">172449</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Një person i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-person household</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7853</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7853</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7853</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Disa persona pa lidhje familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Multi-person non-family member</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1487</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1377</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">89</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">21</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3107</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton pa fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple without children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12739</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12739</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">25478</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton me fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple with children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15424</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7378</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8046</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">56220</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/baba i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3184</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2222</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">810</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">152</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7514</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, pa fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting without children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3085</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2860</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">225</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9504</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, me fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting couple with children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5706</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5706</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">27567</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/Baba i vetëm me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">952</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">523</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">429</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3421</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Dy ose më shumë bërthama në NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Two or more family nucleous in the households</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5449</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5449</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">31785</Data></Cell>
+   </Row>
+   <Row ss:Index="20" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">Shënim ( .. nënkupton se nuk ka vlera)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><I><Font html:Color="#000000">Note (..</Font><Font
+        html:Face="Calibri" x:Family="Roman" html:Color="#000000"> </Font><Font
+        html:Color="#000000">implies that there are no values)</Font></I></ss:Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>4</ActiveRow>
+     <RangeSelection>R5C1:R6C1</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Kukes">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="21" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="419.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Column ss:Index="7" ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="77.25"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s63">
+    <Cell><Data ss:Type="String">Tab. 1.26 Njësitë Ekonomike Familjare private sipas llojit të NjEF-së dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s64">
+    <Cell><Data ss:Type="String">Private households by type of household and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Kukës | </Font></B><I><Font
+        html:Color="#000000">Prefecture Kukës</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542489424"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lloji i Njësisë Ekonomike Familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Household type</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m1510542489444"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF-të sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542489464"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri gjithsej i anëtarëve të NjEF-së &#10;</Font></B><I><Font
+        html:Color="#000000">Total number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej               </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">16045</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1128</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3612</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2757</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8548</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">61884</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Një person i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-person household</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1128</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1128</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1128</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Disa persona pa lidhje familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Multi-person non-family member</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">91</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">76</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">10</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">204</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton pa fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple without children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2979</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2979</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5958</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton me fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple with children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6714</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2160</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4554</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">27911</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/baba i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">996</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">557</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">265</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">174</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2674</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, pa fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting without children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">285</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">273</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">878</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, me fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting couple with children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1607</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1607</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8731</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/Baba i vetëm me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">141</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">49</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">92</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">585</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Dy ose më shumë bërthama në NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Two or more family nucleous in the households</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2104</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2104</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">13815</Data></Cell>
+   </Row>
+   <Row ss:Index="20" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">Shënim ( .. nënkupton se nuk ka vlera)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><I><Font html:Color="#000000">Note (..</Font><Font
+        html:Face="Calibri" x:Family="Roman" html:Color="#000000"> </Font><Font
+        html:Color="#000000">implies that there are no values)</Font></I></ss:Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>4</ActiveRow>
+     <RangeSelection>R5C1:R6C1</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Lezhe">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="21" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="419.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Column ss:Index="7" ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="77.25"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s63">
+    <Cell><Data ss:Type="String">Tab. 1.26 Njësitë Ekonomike Familjare private sipas llojit të NjEF-së dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s64">
+    <Cell><Data ss:Type="String">Private households by type of household and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Lezhë | </Font></B><I><Font
+        html:Color="#000000">Prefecture Lezhë</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542491504"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lloji i Njësisë Ekonomike Familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Household type</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m1510542491524"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF-të sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542491544"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri gjithsej i anëtarëve të NjEF-së &#10;</Font></B><I><Font
+        html:Color="#000000">Total number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej               </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">30573</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3900</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">9254</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5527</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">11892</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">98581</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Një person i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-person household</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3900</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3900</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3900</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Disa persona pa lidhje familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Multi-person non-family member</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">218</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">188</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">24</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">473</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton pa fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple without children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7669</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7669</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15338</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton me fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple with children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">10214</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4155</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6059</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">39506</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/baba i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2237</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1397</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">593</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">247</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5624</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, pa fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting without children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">671</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">630</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">41</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2070</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, me fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting couple with children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2222</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2222</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11335</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/Baba i vetëm me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">295</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">125</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">170</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1130</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Dy ose më shumë bërthama në NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Two or more family nucleous in the households</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3147</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3147</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">19205</Data></Cell>
+   </Row>
+   <Row ss:Index="20" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">Shënim ( .. nënkupton se nuk ka vlera)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><I><Font html:Color="#000000">Note (..</Font><Font
+        html:Face="Calibri" x:Family="Roman" html:Color="#000000"> </Font><Font
+        html:Color="#000000">implies that there are no values)</Font></I></ss:Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>4</ActiveRow>
+     <RangeSelection>R5C1:R6C1</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Shkoder">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="21" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="419.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Column ss:Index="7" ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="77.25"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s63">
+    <Cell><Data ss:Type="String">Tab. 1.26 Njësitë Ekonomike Familjare private sipas llojit të NjEF-së dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s64">
+    <Cell><Data ss:Type="String">Private households by type of household and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Shkodër | </Font></B><I><Font
+        html:Color="#000000">Prefecture Shkodër</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542492960"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lloji i Njësisë Ekonomike Familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Household type</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m1510542492980"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF-të sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542493000"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri gjithsej i anëtarëve të NjEF-së &#10;</Font></B><I><Font
+        html:Color="#000000">Total number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej               </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">48679</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7599</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">14760</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8329</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">17991</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">153346</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Një person i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-person household</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7599</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7599</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7599</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Disa persona pa lidhje familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Multi-person non-family member</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">425</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">352</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">53</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">20</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">948</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton pa fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple without children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12160</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12160</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">24320</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton me fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple with children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15239</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6406</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8833</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">58992</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/baba i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3400</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2248</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">831</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">321</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8379</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, pa fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting without children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">897</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">855</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">42</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2747</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, me fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting couple with children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3634</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3634</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">18748</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/Baba i vetëm me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">402</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">184</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">218</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1534</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Dy ose më shumë bërthama në NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Two or more family nucleous in the households</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4923</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4923</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">30079</Data></Cell>
+   </Row>
+   <Row ss:Index="20" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">Shënim ( .. nënkupton se nuk ka vlera)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><I><Font html:Color="#000000">Note (..</Font><Font
+        html:Face="Calibri" x:Family="Roman" html:Color="#000000"> </Font><Font
+        html:Color="#000000">implies that there are no values)</Font></I></ss:Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>4</ActiveRow>
+     <RangeSelection>R5C1:R6C1</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Tirane">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="21" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="419.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Column ss:Index="7" ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="77.25"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s63">
+    <Cell><Data ss:Type="String">Tab. 1.26 Njësitë Ekonomike Familjare private sipas llojit të NjEF-së dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s64">
+    <Cell><Data ss:Type="String">Private households by type of household and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Tiranë | </Font></B><I><Font
+        html:Color="#000000">Prefecture Tiranë</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542490880"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lloji i Njësisë Ekonomike Familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Household type</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m1510542490900"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF-të sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542490920"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri gjithsej i anëtarëve të NjEF-së &#10;</Font></B><I><Font
+        html:Color="#000000">Total number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej               </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">247466</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">40437</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">66937</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">49378</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">90714</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">751294</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Një person i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-person household</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">40437</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">40437</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">40437</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Disa persona pa lidhje familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Multi-person non-family member</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7552</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5788</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1354</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">410</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">17333</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton pa fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple without children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">49865</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">49865</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">99730</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton me fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple with children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">93182</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">38617</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">54565</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">350491</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/baba i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">17868</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11284</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5162</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1422</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">44065</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, pa fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting without children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3206</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3008</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">198</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9896</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, me fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting couple with children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">13992</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">13992</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">69215</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/Baba i vetëm me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2426</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1237</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1189</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8934</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Dy ose më shumë bërthama në NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Two or more family nucleous in the households</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">18938</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">18938</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">111193</Data></Cell>
+   </Row>
+   <Row ss:Index="20" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">Shënim ( .. nënkupton se nuk ka vlera)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><I><Font html:Color="#000000">Note (..</Font><Font
+        html:Face="Calibri" x:Family="Roman" html:Color="#000000"> </Font><Font
+        html:Color="#000000">implies that there are no values)</Font></I></ss:Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>4</ActiveRow>
+     <RangeSelection>R5C1:R6C1</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Vlore">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="21" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="419.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Column ss:Index="7" ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="77.25"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s63">
+    <Cell><Data ss:Type="String">Tab. 1.26 Njësitë Ekonomike Familjare private sipas llojit të NjEF-së dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5" ss:StyleID="s64">
+    <Cell><Data ss:Type="String">Private households by type of household and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Vlorë | </Font></B><I><Font
+        html:Color="#000000">Prefecture Vlorë</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542492544"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lloji i Njësisë Ekonomike Familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Household type</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m1510542492564"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF-të sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m1510542492584"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri gjithsej i anëtarëve të NjEF-së &#10;</Font></B><I><Font
+        html:Color="#000000">Total number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej               </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">53913</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10005</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">19614</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">9680</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">14614</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">146331</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Një person i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-person household</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">10005</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">10005</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">10005</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Disa persona pa lidhje familjare &#10;</Font></B><I><Font
+        html:Color="#000000">Multi-person non-family member</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">528</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">422</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">84</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">22</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1189</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton pa fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple without children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">16573</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">16573</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">33146</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton me fëmijë &#10;</Font></B><I><Font
+        html:Color="#000000">Married or cohabiting couple with children</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">16138</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7410</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8728</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">59570</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/baba i vetëm &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3948</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2619</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1056</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">273</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9540</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, pa fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting without children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">953</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">898</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">55</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2934</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Çift i martuar ose që bashkjeton, me fëmijë, me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family married or cohabiting couple with children household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2350</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2350</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11577</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nënë/Baba i vetëm me persona jo anëtarë të bërthamës &#10;</Font></B><I><Font
+        html:Color="#000000">One-family lone mother/father household - extended</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">450</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">232</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">218</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1639</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Dy ose më shumë bërthama në NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Two or more family nucleous in the households</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2968</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2968</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">16731</Data></Cell>
+   </Row>
+   <Row ss:Index="20" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">Shënim ( .. nënkupton se nuk ka vlera)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><I><Font html:Color="#000000">Note (..</Font><Font
+        html:Face="Calibri" x:Family="Roman" html:Color="#000000"> </Font><Font
+        html:Color="#000000">implies that there are no values)</Font></I></ss:Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>4</ActiveRow>
+     <RangeSelection>R5C1:R6C1</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <ss:DocumentProperties xmlns="urn:schemas-microsoft-com:office">
+   <ss:Author>Administrator</ss:Author>
+   <ss:LastAuthor>Administrator</ss:LastAuthor>
+   <ss:Created>2024-10-21T11:18:56</ss:Created>
+   <ss:LastSaved>2024-10-21T11:18:56</ss:LastSaved>
+   <ss:Company>SAS Institute Inc. http://www.sas.com</ss:Company>
+   <ss:Version>9.04.01M8P01182023</ss:Version>
+  </ss:DocumentProperties>
+</Workbook>

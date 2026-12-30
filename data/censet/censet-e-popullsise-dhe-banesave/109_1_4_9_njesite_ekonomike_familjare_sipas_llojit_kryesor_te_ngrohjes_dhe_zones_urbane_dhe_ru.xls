@@ -1,0 +1,293 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>insteja</LastAuthor>
+  <LastSaved>2012-12-21T11:00:44Z</LastSaved>
+  <Version>11.9999</Version>
+ </DocumentProperties>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>10005</WindowHeight>
+  <WindowWidth>10005</WindowWidth>
+  <WindowTopX>120</WindowTopX>
+  <WindowTopY>135</WindowTopY>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:CharSet="238" x:Family="Swiss" ss:Size="11"
+    ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s16" ss:Name="Comma">
+   <NumberFormat
+    ss:Format="_-* #,##0.00_L_e_k_-;\-* #,##0.00_L_e_k_-;_-* &quot;-&quot;??_L_e_k_-;_-@_-"/>
+  </Style>
+  <Style ss:ID="m94851716">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m94851726">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s21">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s22">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s23">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s28">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s35">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s37" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior/>
+   <NumberFormat
+    ss:Format="_-* #,##0_L_e_k_-;\-* #,##0_L_e_k_-;_-* &quot;-&quot;??_L_e_k_-;_-@_-"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s38" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat
+    ss:Format="_-* #,##0_L_e_k_-;\-* #,##0_L_e_k_-;_-* &quot;-&quot;??_L_e_k_-;_-@_-"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s39">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s40">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Sheet 1">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="14" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s21" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="201"/>
+   <Column ss:StyleID="s21" ss:Width="69" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s22">
+    <Cell ss:StyleID="s23"><Data ss:Type="String">1.4.9 Njësitë Ekonomike Familjare sipas llojit kryesor të ngrohjes dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s22">
+    <Cell ss:StyleID="s23"><Data ss:Type="String">1.4.9 Private households by main type of heating and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:Height="36.75">
+    <Cell ss:MergeDown="1" ss:StyleID="m94851716"><Data ss:Type="String">Lloji kryesor i ngrohjes                                               Main type of heating</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m94851726"><Data ss:Type="String">Zona urbane dhe rurale                                                          Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s28"><Data ss:Type="String">Gjithsej                                              Total</Data></Cell>
+    <Cell ss:StyleID="s28"><Data ss:Type="String">Urbane                                             Urban</Data></Cell>
+    <Cell ss:StyleID="s28"><Data ss:Type="String">Rurale                                                   Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="26.25" ss:StyleID="s40">
+    <Cell ss:StyleID="s39"><Data ss:Type="String">Gjithsej                                                                                 Total</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">722262</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">409309</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">312953</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27">
+    <Cell ss:StyleID="s35"><Data ss:Type="String">Ngrohje qëndrore në ndërtesë                                                          Common heating in the building</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">8373</Data></Cell>
+    <Cell ss:StyleID="s38"><Data ss:Type="Number">5343</Data></Cell>
+    <Cell ss:StyleID="s38"><Data ss:Type="Number">3030</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.75">
+    <Cell ss:StyleID="s35"><Data ss:Type="String">Ngrohje qëndrore individuale në banesë                                             Separate central heating in the dwelling</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">14565</Data></Cell>
+    <Cell ss:StyleID="s38"><Data ss:Type="Number">12404</Data></Cell>
+    <Cell ss:StyleID="s38"><Data ss:Type="Number">2161</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s35"><Data ss:Type="String">Stufë                                                                             Stove</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">457463</Data></Cell>
+    <Cell ss:StyleID="s38"><Data ss:Type="Number">203386</Data></Cell>
+    <Cell ss:StyleID="s38"><Data ss:Type="Number">254077</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="26.25">
+    <Cell ss:StyleID="s35"><Data ss:Type="String">Oxhak                                                                           Fireplace</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">31717</Data></Cell>
+    <Cell ss:StyleID="s38"><Data ss:Type="Number">9970</Data></Cell>
+    <Cell ss:StyleID="s38"><Data ss:Type="Number">21747</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="28.5">
+    <Cell ss:StyleID="s35"><Data ss:Type="String">Ngrohës elektrik                                                             Electric heater</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">61586</Data></Cell>
+    <Cell ss:StyleID="s38"><Data ss:Type="Number">53877</Data></Cell>
+    <Cell ss:StyleID="s38"><Data ss:Type="Number">7709</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.75">
+    <Cell ss:StyleID="s35"><Data ss:Type="String">Kondicioner                                                                  Air conditioner</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">43081</Data></Cell>
+    <Cell ss:StyleID="s38"><Data ss:Type="Number">39102</Data></Cell>
+    <Cell ss:StyleID="s38"><Data ss:Type="Number">3979</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s35"><Data ss:Type="String">Lloj tjetër ngrohje                                                         Other type of heating</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">62522</Data></Cell>
+    <Cell ss:StyleID="s38"><Data ss:Type="Number">52781</Data></Cell>
+    <Cell ss:StyleID="s38"><Data ss:Type="Number">9741</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="28.5">
+    <Cell ss:StyleID="s35"><Data ss:Type="String">Pa ngrohje                                                                         No heating</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">42955</Data></Cell>
+    <Cell ss:StyleID="s38"><Data ss:Type="Number">32446</Data></Cell>
+    <Cell ss:StyleID="s38"><Data ss:Type="Number">10509</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>5</ActiveRow>
+     <RangeSelection>R6</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <ss:DocumentProperties xmlns="urn:schemas-microsoft-com:office">
+   <ss:Author>usersas1</ss:Author>
+   <ss:LastAuthor>usersas1</ss:LastAuthor>
+   <ss:Created>2012-11-25T14:47:34</ss:Created>
+   <ss:LastSaved>2012-11-25T14:47:34</ss:LastSaved>
+   <ss:Company>SAS Institute Inc. http://www.sas.com</ss:Company>
+   <ss:Version>9.03.01M0P06072011</ss:Version>
+  </ss:DocumentProperties>
+</Workbook>

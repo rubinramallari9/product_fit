@@ -1,0 +1,200 @@
+{
+  "id": "mortgage",
+  "name": "Kredi për shtëpi (mortgage)",
+  "description": "Example profile. The loan terms and the payment limit are placeholders: replace them with the bank's real product terms and credit policy.",
+  "loan": {
+    "amount": 9000000,
+    "down_payment_pct": 30,
+    "annual_rate_pct": 5.0,
+    "term_months": 240,
+    "max_payment_to_income_pct": 40
+  },
+  "eligibility": {
+    "age_min": 23,
+    "age_max_at_maturity": 75
+  },
+  "defaults": [
+    "retail"
+  ],
+  "dimensions": {
+    "age_band": {
+      "weight_in_joint": 0.5,
+      "criteria": [
+        {
+          "indicator": "population",
+          "weight": 0.15,
+          "direction": "higher",
+          "why": "size of the market"
+        },
+        {
+          "indicator": "employment_rate",
+          "weight": 0.25,
+          "direction": "higher",
+          "why": "steady income for 20 years"
+        },
+        {
+          "indicator": "married_share",
+          "weight": 0.2,
+          "direction": "higher",
+          "why": "couples forming a home"
+        },
+        {
+          "indicator": "tertiary_share",
+          "weight": 0.15,
+          "direction": "higher",
+          "why": "higher earning potential"
+        },
+        {
+          "indicator": "unemployment_rate",
+          "weight": 0.15,
+          "direction": "lower",
+          "why": "repayment risk"
+        },
+        {
+          "indicator": "poverty_risk",
+          "weight": 0.1,
+          "direction": "lower",
+          "why": "repayment risk"
+        }
+      ]
+    },
+    "qark": {
+      "weight_in_joint": 0.5,
+      "income_indicator": "household_consumption",
+      "criteria": [
+        {
+          "indicator": "population",
+          "weight": 0.15,
+          "direction": "higher",
+          "why": "size of the market"
+        },
+        {
+          "indicator": "building_permits_per_10k",
+          "weight": 0.2,
+          "direction": "higher",
+          "why": "new housing being built"
+        },
+        {
+          "indicator": "born_elsewhere_share",
+          "weight": 0.15,
+          "direction": "higher",
+          "why": "newcomers need a home"
+        },
+        {
+          "indicator": "household_consumption",
+          "weight": 0.15,
+          "direction": "higher",
+          "why": "household spending capacity"
+        },
+        {
+          "indicator": "gdp_per_capita",
+          "weight": 0.15,
+          "direction": "higher",
+          "why": "local income level"
+        },
+        {
+          "indicator": "population_growth_proj_pct",
+          "weight": 0.2,
+          "direction": "higher",
+          "why": "housing demand will last"
+        }
+      ]
+    },
+    "gender": {
+      "income_indicator": "avg_gross_wage",
+      "criteria": [
+        {
+          "indicator": "employment_rate",
+          "weight": 0.3,
+          "direction": "higher",
+          "why": "steady income"
+        },
+        {
+          "indicator": "avg_gross_wage",
+          "weight": 0.3,
+          "direction": "higher",
+          "why": "ability to pay"
+        },
+        {
+          "indicator": "borrowers_per_100_adults",
+          "weight": 0.2,
+          "direction": "higher",
+          "why": "already uses bank credit"
+        },
+        {
+          "indicator": "unemployment_rate",
+          "weight": 0.2,
+          "direction": "lower",
+          "why": "repayment risk"
+        }
+      ]
+    },
+    "occupation": {
+      "income_indicator": "avg_gross_wage",
+      "criteria": [
+        {
+          "indicator": "avg_gross_wage",
+          "weight": 1,
+          "direction": "higher",
+          "why": "ability to pay"
+        }
+      ]
+    },
+    "household_type": {
+      "income_indicator": "household_consumption",
+      "criteria": [
+        {
+          "indicator": "household_consumption",
+          "weight": 1,
+          "direction": "higher",
+          "why": "household spending capacity"
+        }
+      ]
+    },
+    "housing_tenure": {
+      "criteria": [
+        {
+          "indicator": "households",
+          "weight": 1,
+          "direction": "higher",
+          "why": "size of the market"
+        }
+      ],
+      "prefer": {
+        "Tenant": 40
+      },
+      "exclude": [
+        "Owner"
+      ]
+    },
+    "employment_status": {
+      "income_indicator": "typical_monthly_income",
+      "criteria": [
+        {
+          "indicator": "typical_monthly_income",
+          "weight": 0.6,
+          "direction": "higher",
+          "why": "ability to pay for 20 years"
+        },
+        {
+          "indicator": "people_15_plus",
+          "weight": 0.2,
+          "direction": "higher",
+          "why": "size of the market"
+        },
+        {
+          "indicator": "poverty_risk",
+          "weight": 0.2,
+          "direction": "lower",
+          "why": "repayment risk"
+        }
+      ],
+      "exclude": [
+        "Student",
+        "Retired",
+        "Discouraged",
+        "Permanently disabled"
+      ]
+    }
+  }
+}

@@ -1,0 +1,247 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Version>11.9999</Version>
+ </DocumentProperties>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>10005</WindowHeight>
+  <WindowWidth>10005</WindowWidth>
+  <WindowTopX>120</WindowTopX>
+  <WindowTopY>135</WindowTopY>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:CharSet="238" x:Family="Swiss" ss:Size="11"
+    ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s21">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s22">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s33">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s34">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s35">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s36">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s37">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="#,##0"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s38">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s39">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="#,##0"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s40">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Sheet1">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="10" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s21" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s21" ss:Width="252"/>
+   <Column ss:StyleID="s21" ss:Width="57.75" ss:Span="5"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s22">
+    <Cell ss:StyleID="s40"><Data ss:Type="String">1.4.3 Njësitë Ekonomike Familjare sipas llojit, numrit të antarëve dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s22">
+    <Cell ss:StyleID="s40"><Data ss:Type="String">1.4.3 Private households by type of household, number of household members and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="s33"><Data ss:Type="String">Lloji i Njësisë Ekonomike Familjare                                       Type of household</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="s34"><Data ss:Type="String">Numri i NjEF-ve                                        Number of household</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="s34"><Data ss:Type="String">Numri i antarëve të NjEF-së                   Number of household members</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s35"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s35"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s35"><Data ss:Type="String">Rurale           Rural</Data></Cell>
+    <Cell ss:StyleID="s35"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s35"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s35"><Data ss:Type="String">Rurale      Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="26.25">
+    <Cell ss:StyleID="s36"><Data ss:Type="String">Gjithsej                                                                                          Total</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">722262</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">409309</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">312953</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">2784539</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1485184</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">1299355</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s38"><Data ss:Type="String">NjEF-të pa bërthamë familjare                                      Households with no family nucleus</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">59763</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="Number">41222</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="Number">18541</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">89498</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="Number">59343</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="Number">30155</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s38"><Data ss:Type="String">NjEF-të me një bërthamë familjare                                   Households with one family nucleus</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">583067</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="Number">330536</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="Number">252531</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">2228032</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="Number">1211235</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="Number">1016797</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s38"><Data ss:Type="String">NjEF-të me dy ose më shumë bërthama familjare Households with two or more family nuclei</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">71991</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="Number">34136</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="Number">37855</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">421765</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="Number">195595</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="Number">226170</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s38"><Data ss:Type="String">NjEF-të me bërthamë jo të vlefshme                               Households with non-valid nucleus</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">7441</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="Number">3415</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="Number">4026</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="Number">45244</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="Number">19011</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="Number">26233</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>1</ActiveRow>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <ss:DocumentProperties xmlns="urn:schemas-microsoft-com:office">
+   <ss:Author>usersas1</ss:Author>
+   <ss:LastAuthor>usersas1</ss:LastAuthor>
+   <ss:Created>2012-11-27T10:39:06</ss:Created>
+   <ss:LastSaved>2012-11-27T10:39:06</ss:LastSaved>
+   <ss:Company>SAS Institute Inc. http://www.sas.com</ss:Company>
+   <ss:Version>9.03.01M0P06072011</ss:Version>
+  </ss:DocumentProperties>
+</Workbook>

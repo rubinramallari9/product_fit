@@ -1,0 +1,2974 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>12225</WindowHeight>
+  <WindowWidth>28800</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <ActiveSheet>11</ActiveSheet>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:Family="Swiss" ss:Size="11" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s16" ss:Name="Comma">
+   <NumberFormat ss:Format="_(* #,##0.00_);_(* \(#,##0.00\);_(* &quot;-&quot;??_);_(@_)"/>
+  </Style>
+  <Style ss:ID="m1656488911600">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488911620">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488909936">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488909956">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488920128">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488920148">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488919296">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488919316">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488910144">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488910164">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488910352">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488910372">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488918464">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488918484">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488916176">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488916196">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488917008">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488917028">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488917216">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488917236">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488911808">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488911828">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488914720">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m1656488914740">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62">
+   <Alignment ss:Vertical="Center"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s63">
+   <Alignment ss:Vertical="Center"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="13"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s64">
+   <Alignment ss:Vertical="Center"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="13"
+    ss:Color="#000000" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s65">
+   <Alignment ss:Vertical="Center"/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+  </Style>
+  <Style ss:ID="s66">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s76">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s78" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat ss:Format="_(* #,##0_);_(* \(#,##0\);_(* &quot;-&quot;??_);_(@_)"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s79" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior/>
+   <NumberFormat ss:Format="_(* #,##0_);_(* \(#,##0\);_(* &quot;-&quot;??_);_(@_)"/>
+   <Protection/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Berat">
+  <Table ss:ExpandedColumnCount="5" ss:ExpandedRowCount="22" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="174.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="3"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.33 Njësitë Ekonomike Familjare sipas pajisjeve afatgjata dhe shërbimeve dhe numrit të anëtarëve të NjEF</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by household amenities and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Berat |</Font></B><Font
+       html:Color="#000000"> </Font><I><Font html:Color="#000000">Prefecture Berat</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1656488911600"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pajisjet afatgjata dhe shërbimet &#10;</Font></B><I><Font
+        html:Color="#000000">Household amenities</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m1656488911620"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Households by number of members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">1-2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">3-4</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">5+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Televizor &#10;</Font></B><I><Font
+        html:Color="#000000">TV</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">35548</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4927</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">20062</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10559</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">TV dekoder &#10;</Font></B><I><Font
+        html:Color="#000000">TV decoder</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">23754</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3048</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">13415</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7291</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Frigorifer &#10;</Font></B><I><Font
+        html:Color="#000000">Refrigerator</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">35398</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4910</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">19980</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10508</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lavatriçe  &#10;</Font></B><I><Font
+        html:Color="#000000">Washing machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">34680</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4690</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">19622</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10368</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pjatalarëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Dishwasher</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2264</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">219</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1202</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">843</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Boiler &#10;</Font></B><I><Font
+        html:Color="#000000">Boiler</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">17936</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2413</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10104</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5419</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Telefon fiks  &#10;</Font></B><I><Font
+        html:Color="#000000">Fixed telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3563</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">584</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2151</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">828</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Celular  &#10;</Font></B><I><Font
+        html:Color="#000000">Mobile telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">34652</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4603</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">19599</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10450</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mikrovalë  &#10;</Font></B><I><Font
+        html:Color="#000000">Microwave oven</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8997</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1085</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5195</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2717</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kondicioner  &#10;</Font></B><I><Font
+        html:Color="#000000">Air conditioner</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9250</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1033</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5283</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2934</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tharëse rrobash  &#10;</Font></B><I><Font
+        html:Color="#000000">Drying machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">902</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">85</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">450</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">367</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ngrirëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Deepfreezer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4303</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">456</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2217</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1630</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kompjuter &#10;</Font></B><I><Font
+        html:Color="#000000">Computer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6056</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">369</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3108</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2579</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Panel diellor  &#10;</Font></B><I><Font
+        html:Color="#000000">Solar panel</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9148</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">675</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4839</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3634</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lidhja fizike e linjës së internetit  &#10;</Font></B><I><Font
+        html:Color="#000000">Physical internet connection</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">25034</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2485</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">14045</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8504</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Makinë &#10;</Font></B><I><Font
+        html:Color="#000000">Car</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">13471</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">580</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6764</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6127</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Diber">
+  <Table ss:ExpandedColumnCount="5" ss:ExpandedRowCount="22" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="174.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="3"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.33 Njësitë Ekonomike Familjare sipas pajisjeve afatgjata dhe shërbimeve dhe numrit të anëtarëve të NjEF</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by household amenities and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Dibër |</Font></B><Font
+       html:Color="#000000"> </Font><I><Font html:Color="#000000">Prefecture Dibër</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1656488909936"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pajisjet afatgjata dhe shërbimet &#10;</Font></B><I><Font
+        html:Color="#000000">Household amenities</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m1656488909956"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Households by number of members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">1-2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">3-4</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">5+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Televizor &#10;</Font></B><I><Font
+        html:Color="#000000">TV</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">24532</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4433</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">9757</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10342</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">TV dekoder &#10;</Font></B><I><Font
+        html:Color="#000000">TV decoder</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">19937</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3679</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7985</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8273</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Frigorifer &#10;</Font></B><I><Font
+        html:Color="#000000">Refrigerator</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">24291</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4389</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">9671</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10231</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lavatriçe  &#10;</Font></B><I><Font
+        html:Color="#000000">Washing machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">23336</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4084</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">9335</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">9917</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pjatalarëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Dishwasher</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1624</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">228</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">595</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">801</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Boiler &#10;</Font></B><I><Font
+        html:Color="#000000">Boiler</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11841</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2266</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4681</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4894</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Telefon fiks  &#10;</Font></B><I><Font
+        html:Color="#000000">Fixed telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1047</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">283</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">383</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">381</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Celular  &#10;</Font></B><I><Font
+        html:Color="#000000">Mobile telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">23962</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4300</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">9553</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10109</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mikrovalë  &#10;</Font></B><I><Font
+        html:Color="#000000">Microwave oven</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4122</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">590</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1633</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1899</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kondicioner  &#10;</Font></B><I><Font
+        html:Color="#000000">Air conditioner</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2124</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">570</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">831</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">723</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tharëse rrobash  &#10;</Font></B><I><Font
+        html:Color="#000000">Drying machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1016</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">103</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">362</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">551</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ngrirëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Deepfreezer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5268</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">689</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1987</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2592</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kompjuter &#10;</Font></B><I><Font
+        html:Color="#000000">Computer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4020</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">490</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1547</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1983</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Panel diellor  &#10;</Font></B><I><Font
+        html:Color="#000000">Solar panel</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1054</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">165</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">376</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">513</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lidhja fizike e linjës së internetit  &#10;</Font></B><I><Font
+        html:Color="#000000">Physical internet connection</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">19526</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2759</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7873</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8894</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Makinë &#10;</Font></B><I><Font
+        html:Color="#000000">Car</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8982</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">942</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3378</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4662</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Durres">
+  <Table ss:ExpandedColumnCount="5" ss:ExpandedRowCount="22" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="174.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="3"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.33 Njësitë Ekonomike Familjare sipas pajisjeve afatgjata dhe shërbimeve dhe numrit të anëtarëve të NjEF</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by household amenities and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Durrës |</Font></B><Font
+       html:Color="#000000"> </Font><I><Font html:Color="#000000">Prefecture Durrës</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1656488920128"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pajisjet afatgjata dhe shërbimet &#10;</Font></B><I><Font
+        html:Color="#000000">Household amenities</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m1656488920148"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Households by number of members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">1-2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">3-4</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">5+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Televizor &#10;</Font></B><I><Font
+        html:Color="#000000">TV</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">67470</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">26963</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">25393</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">15114</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">TV dekoder &#10;</Font></B><I><Font
+        html:Color="#000000">TV decoder</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">51719</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">20339</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">19889</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">11491</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Frigorifer &#10;</Font></B><I><Font
+        html:Color="#000000">Refrigerator</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">67537</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">27054</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">25368</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">15115</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lavatriçe  &#10;</Font></B><I><Font
+        html:Color="#000000">Washing machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">66606</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">26500</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">25114</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">14992</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pjatalarëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Dishwasher</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9233</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3242</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3850</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2141</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Boiler &#10;</Font></B><I><Font
+        html:Color="#000000">Boiler</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">60526</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">24156</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">22907</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">13463</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Telefon fiks  &#10;</Font></B><I><Font
+        html:Color="#000000">Fixed telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4884</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2227</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1711</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">946</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Celular  &#10;</Font></B><I><Font
+        html:Color="#000000">Mobile telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">66460</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">26403</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">25095</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">14962</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mikrovalë  &#10;</Font></B><I><Font
+        html:Color="#000000">Microwave oven</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">22487</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8578</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">9054</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4855</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kondicioner  &#10;</Font></B><I><Font
+        html:Color="#000000">Air conditioner</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">27568</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10403</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">11174</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5991</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tharëse rrobash  &#10;</Font></B><I><Font
+        html:Color="#000000">Drying machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3823</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1239</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1628</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">956</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ngrirëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Deepfreezer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9346</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3230</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3420</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2696</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kompjuter &#10;</Font></B><I><Font
+        html:Color="#000000">Computer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">18397</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4941</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8665</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4791</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Panel diellor  &#10;</Font></B><I><Font
+        html:Color="#000000">Solar panel</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6338</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2108</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2355</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1875</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lidhja fizike e linjës së internetit  &#10;</Font></B><I><Font
+        html:Color="#000000">Physical internet connection</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">50908</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">17481</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">20739</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">12688</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Makinë &#10;</Font></B><I><Font
+        html:Color="#000000">Car</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">36498</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">9239</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">16454</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10805</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Elbasan">
+  <Table ss:ExpandedColumnCount="5" ss:ExpandedRowCount="22" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="174.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="3"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.33 Njësitë Ekonomike Familjare sipas pajisjeve afatgjata dhe shërbimeve dhe numrit të anëtarëve të NjEF</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by household amenities and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Elbasan | </Font></B><I><Font
+        html:Color="#000000">Prefecture Elbasan</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1656488919296"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pajisjet afatgjata dhe shërbimet &#10;</Font></B><I><Font
+        html:Color="#000000">Household amenities</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m1656488919316"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Households by number of members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">1-2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">3-4</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">5+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Televizor &#10;</Font></B><I><Font
+        html:Color="#000000">TV</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">68444</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">25630</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">27803</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">15011</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">TV dekoder &#10;</Font></B><I><Font
+        html:Color="#000000">TV decoder</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">49686</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">19222</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">20180</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10284</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Frigorifer &#10;</Font></B><I><Font
+        html:Color="#000000">Refrigerator</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">68298</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">25614</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">27729</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">14955</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lavatriçe  &#10;</Font></B><I><Font
+        html:Color="#000000">Washing machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">66489</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">24765</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">27078</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">14646</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pjatalarëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Dishwasher</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4397</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1550</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1902</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">945</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Boiler &#10;</Font></B><I><Font
+        html:Color="#000000">Boiler</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">36015</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">14031</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">14677</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7307</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Telefon fiks  &#10;</Font></B><I><Font
+        html:Color="#000000">Fixed telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3436</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1655</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1215</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">566</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Celular  &#10;</Font></B><I><Font
+        html:Color="#000000">Mobile telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">66709</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">24723</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">27310</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">14676</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mikrovalë  &#10;</Font></B><I><Font
+        html:Color="#000000">Microwave oven</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">14406</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5595</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6051</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2760</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kondicioner  &#10;</Font></B><I><Font
+        html:Color="#000000">Air conditioner</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">17603</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6689</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7568</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3346</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tharëse rrobash  &#10;</Font></B><I><Font
+        html:Color="#000000">Drying machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1728</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">556</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">716</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">456</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ngrirëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Deepfreezer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5270</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1661</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2046</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1563</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kompjuter &#10;</Font></B><I><Font
+        html:Color="#000000">Computer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">13289</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3439</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6563</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3287</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Panel diellor  &#10;</Font></B><I><Font
+        html:Color="#000000">Solar panel</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15805</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4547</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6735</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4523</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lidhja fizike e linjës së internetit  &#10;</Font></B><I><Font
+        html:Color="#000000">Physical internet connection</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">52307</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">17236</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">22622</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">12449</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Makinë &#10;</Font></B><I><Font
+        html:Color="#000000">Car</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">24389</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5692</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">11468</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7229</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Fier">
+  <Table ss:ExpandedColumnCount="5" ss:ExpandedRowCount="22" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="174.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="3"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.33 Njësitë Ekonomike Familjare sipas pajisjeve afatgjata dhe shërbimeve dhe numrit të anëtarëve të NjEF</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by household amenities and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Fier |</Font></B><Font
+       html:Color="#000000"> </Font><I><Font html:Color="#000000">Prefecture Fier</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1656488910144"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pajisjet afatgjata dhe shërbimet &#10;</Font></B><I><Font
+        html:Color="#000000">Household amenities</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m1656488910164"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Households by number of members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">1-2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">3-4</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">5+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Televizor &#10;</Font></B><I><Font
+        html:Color="#000000">TV</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">80000</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">40173</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">26900</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">12927</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">TV dekoder &#10;</Font></B><I><Font
+        html:Color="#000000">TV decoder</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">59422</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">29272</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">20496</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">9654</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Frigorifer &#10;</Font></B><I><Font
+        html:Color="#000000">Refrigerator</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">79831</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">40107</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">26834</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">12890</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lavatriçe  &#10;</Font></B><I><Font
+        html:Color="#000000">Washing machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">78084</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">39020</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">26374</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">12690</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pjatalarëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Dishwasher</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5609</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2422</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2161</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1026</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Boiler &#10;</Font></B><I><Font
+        html:Color="#000000">Boiler</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">45466</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">22722</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">15313</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7431</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Telefon fiks  &#10;</Font></B><I><Font
+        html:Color="#000000">Fixed telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3668</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2136</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1065</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">467</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Celular  &#10;</Font></B><I><Font
+        html:Color="#000000">Mobile telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">78707</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">39214</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">26657</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">12836</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mikrovalë  &#10;</Font></B><I><Font
+        html:Color="#000000">Microwave oven</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">18535</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8783</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6634</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3118</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kondicioner  &#10;</Font></B><I><Font
+        html:Color="#000000">Air conditioner</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">22330</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10684</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8021</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3625</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tharëse rrobash  &#10;</Font></B><I><Font
+        html:Color="#000000">Drying machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2573</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1105</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1007</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">461</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ngrirëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Deepfreezer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">14141</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6416</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4636</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3089</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kompjuter &#10;</Font></B><I><Font
+        html:Color="#000000">Computer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">14222</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4411</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6704</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3107</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Panel diellor  &#10;</Font></B><I><Font
+        html:Color="#000000">Solar panel</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">19441</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8325</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6440</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4676</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lidhja fizike e linjës së internetit  &#10;</Font></B><I><Font
+        html:Color="#000000">Physical internet connection</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">61029</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">27555</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">22237</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">11237</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Makinë &#10;</Font></B><I><Font
+        html:Color="#000000">Car</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">33821</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10724</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">14643</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8454</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Gjirokaster">
+  <Table ss:ExpandedColumnCount="5" ss:ExpandedRowCount="22" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="174.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="3"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.33 Njësitë Ekonomike Familjare sipas pajisjeve afatgjata dhe shërbimeve dhe numrit të anëtarëve të NjEF</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by household amenities and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Gjirokastër |</Font></B><Font
+       html:Color="#000000"> </Font><I><Font html:Color="#000000">Prefecture Gjirokastër</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1656488910352"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pajisjet afatgjata dhe shërbimet &#10;</Font></B><I><Font
+        html:Color="#000000">Household amenities</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m1656488910372"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Households by number of members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">1-2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">3-4</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">5+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Televizor &#10;</Font></B><I><Font
+        html:Color="#000000">TV</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">21423</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">11646</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7213</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2564</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">TV dekoder &#10;</Font></B><I><Font
+        html:Color="#000000">TV decoder</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15555</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8255</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5389</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1911</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Frigorifer &#10;</Font></B><I><Font
+        html:Color="#000000">Refrigerator</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">21379</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">11623</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7193</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2563</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lavatriçe  &#10;</Font></B><I><Font
+        html:Color="#000000">Washing machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">20823</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">11277</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7053</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2493</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pjatalarëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Dishwasher</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1952</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">852</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">856</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">244</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Boiler &#10;</Font></B><I><Font
+        html:Color="#000000">Boiler</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12376</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6418</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4401</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1557</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Telefon fiks  &#10;</Font></B><I><Font
+        html:Color="#000000">Fixed telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3605</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2016</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1184</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">405</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Celular  &#10;</Font></B><I><Font
+        html:Color="#000000">Mobile telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">20552</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">11004</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7044</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2504</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mikrovalë  &#10;</Font></B><I><Font
+        html:Color="#000000">Microwave oven</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7252</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3587</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2724</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">941</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kondicioner  &#10;</Font></B><I><Font
+        html:Color="#000000">Air conditioner</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5968</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2878</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2305</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">785</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tharëse rrobash  &#10;</Font></B><I><Font
+        html:Color="#000000">Drying machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">972</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">322</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">493</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">157</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ngrirëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Deepfreezer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4165</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1994</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1434</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">737</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kompjuter &#10;</Font></B><I><Font
+        html:Color="#000000">Computer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3573</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1240</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1742</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">591</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Panel diellor  &#10;</Font></B><I><Font
+        html:Color="#000000">Solar panel</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1366</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">573</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">553</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">240</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lidhja fizike e linjës së internetit  &#10;</Font></B><I><Font
+        html:Color="#000000">Physical internet connection</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11362</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5218</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4498</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1646</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Makinë &#10;</Font></B><I><Font
+        html:Color="#000000">Car</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8130</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2768</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3821</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1541</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Korce">
+  <Table ss:ExpandedColumnCount="5" ss:ExpandedRowCount="22" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="174.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="3"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.33 Njësitë Ekonomike Familjare sipas pajisjeve afatgjata dhe shërbimeve dhe numrit të anëtarëve të NjEF</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by household amenities and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Korçë |</Font></B><Font
+       html:Color="#000000"> </Font><I><Font html:Color="#000000">Prefecture Korçë</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1656488918464"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pajisjet afatgjata dhe shërbimet &#10;</Font></B><I><Font
+        html:Color="#000000">Household amenities</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m1656488918484"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Households by number of members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">1-2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">3-4</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">5+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Televizor &#10;</Font></B><I><Font
+        html:Color="#000000">TV</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">55038</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">23687</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">21285</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10066</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">TV dekoder &#10;</Font></B><I><Font
+        html:Color="#000000">TV decoder</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">39586</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">16938</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">15625</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7023</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Frigorifer &#10;</Font></B><I><Font
+        html:Color="#000000">Refrigerator</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">54489</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">23433</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">21093</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">9963</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lavatriçe  &#10;</Font></B><I><Font
+        html:Color="#000000">Washing machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">53189</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">22636</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">20753</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">9800</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pjatalarëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Dishwasher</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3428</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1414</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1449</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">565</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Boiler &#10;</Font></B><I><Font
+        html:Color="#000000">Boiler</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">39447</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">16812</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">15582</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7053</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Telefon fiks  &#10;</Font></B><I><Font
+        html:Color="#000000">Fixed telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8389</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4738</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2700</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">951</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Celular  &#10;</Font></B><I><Font
+        html:Color="#000000">Mobile telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">52724</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">22036</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">20811</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">9877</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mikrovalë  &#10;</Font></B><I><Font
+        html:Color="#000000">Microwave oven</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15267</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6476</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6178</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2613</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kondicioner  &#10;</Font></B><I><Font
+        html:Color="#000000">Air conditioner</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8370</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3907</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3359</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1104</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tharëse rrobash  &#10;</Font></B><I><Font
+        html:Color="#000000">Drying machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2190</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">706</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1058</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">426</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ngrirëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Deepfreezer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6754</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2334</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2701</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1719</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kompjuter &#10;</Font></B><I><Font
+        html:Color="#000000">Computer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">13567</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3905</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6703</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2959</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Panel diellor  &#10;</Font></B><I><Font
+        html:Color="#000000">Solar panel</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6927</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2179</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2784</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1964</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lidhja fizike e linjës së internetit  &#10;</Font></B><I><Font
+        html:Color="#000000">Physical internet connection</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">41913</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">15984</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">17430</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8499</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Makinë &#10;</Font></B><I><Font
+        html:Color="#000000">Car</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">18315</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4321</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8854</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5140</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Kukes">
+  <Table ss:ExpandedColumnCount="5" ss:ExpandedRowCount="22" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="174.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="3"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.33 Njësitë Ekonomike Familjare sipas pajisjeve afatgjata dhe shërbimeve dhe numrit të anëtarëve të NjEF</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by household amenities and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Kukës |</Font></B><Font
+       html:Color="#000000"> </Font><I><Font html:Color="#000000">Prefecture Kukës</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1656488916176"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pajisjet afatgjata dhe shërbimet &#10;</Font></B><I><Font
+        html:Color="#000000">Household amenities</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m1656488916196"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Households by number of members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">1-2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">3-4</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">5+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Televizor &#10;</Font></B><I><Font
+        html:Color="#000000">TV</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15525</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4518</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5538</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5469</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">TV dekoder &#10;</Font></B><I><Font
+        html:Color="#000000">TV decoder</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12606</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3621</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4550</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4435</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Frigorifer &#10;</Font></B><I><Font
+        html:Color="#000000">Refrigerator</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15366</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4452</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5496</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5418</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lavatriçe  &#10;</Font></B><I><Font
+        html:Color="#000000">Washing machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">14819</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4233</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5349</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5237</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pjatalarëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Dishwasher</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1447</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">423</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">520</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">504</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Boiler &#10;</Font></B><I><Font
+        html:Color="#000000">Boiler</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9793</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2857</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3563</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3373</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Telefon fiks  &#10;</Font></B><I><Font
+        html:Color="#000000">Fixed telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">926</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">286</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">372</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">268</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Celular  &#10;</Font></B><I><Font
+        html:Color="#000000">Mobile telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15019</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4304</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5403</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5312</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mikrovalë  &#10;</Font></B><I><Font
+        html:Color="#000000">Microwave oven</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3141</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">944</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1174</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1023</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kondicioner  &#10;</Font></B><I><Font
+        html:Color="#000000">Air conditioner</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2373</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">727</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">931</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">715</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tharëse rrobash  &#10;</Font></B><I><Font
+        html:Color="#000000">Drying machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">798</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">225</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">295</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">278</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ngrirëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Deepfreezer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4641</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1204</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1603</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1834</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kompjuter &#10;</Font></B><I><Font
+        html:Color="#000000">Computer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2992</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">658</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1256</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1078</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Panel diellor  &#10;</Font></B><I><Font
+        html:Color="#000000">Solar panel</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">430</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">130</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">148</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">152</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lidhja fizike e linjës së internetit  &#10;</Font></B><I><Font
+        html:Color="#000000">Physical internet connection</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11885</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3106</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4392</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4387</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Makinë &#10;</Font></B><I><Font
+        html:Color="#000000">Car</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6703</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1488</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2516</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2699</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Lezhe">
+  <Table ss:ExpandedColumnCount="5" ss:ExpandedRowCount="22" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="174.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="3"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.33 Njësitë Ekonomike Familjare sipas pajisjeve afatgjata dhe shërbimeve dhe numrit të anëtarëve të NjEF</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by household amenities and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Lezhë | </Font></B><I><Font
+        html:Color="#000000">Prefecture Lezhë</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1656488917008"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pajisjet afatgjata dhe shërbimet &#10;</Font></B><I><Font
+        html:Color="#000000">Household amenities</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m1656488917028"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Households by number of members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">1-2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">3-4</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">5+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Televizor &#10;</Font></B><I><Font
+        html:Color="#000000">TV</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">29813</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">12700</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10527</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6586</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">TV dekoder &#10;</Font></B><I><Font
+        html:Color="#000000">TV decoder</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">20070</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8317</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7265</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4488</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Frigorifer &#10;</Font></B><I><Font
+        html:Color="#000000">Refrigerator</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">29748</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">12682</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10499</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6567</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lavatriçe  &#10;</Font></B><I><Font
+        html:Color="#000000">Washing machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">28728</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">12128</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10191</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6409</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pjatalarëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Dishwasher</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2418</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">970</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">880</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">568</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Boiler &#10;</Font></B><I><Font
+        html:Color="#000000">Boiler</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">22591</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">9581</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8041</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4969</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Telefon fiks  &#10;</Font></B><I><Font
+        html:Color="#000000">Fixed telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1311</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">670</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">441</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">200</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Celular  &#10;</Font></B><I><Font
+        html:Color="#000000">Mobile telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">29394</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">12435</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10444</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6515</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mikrovalë  &#10;</Font></B><I><Font
+        html:Color="#000000">Microwave oven</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5544</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2273</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1993</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1278</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kondicioner  &#10;</Font></B><I><Font
+        html:Color="#000000">Air conditioner</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8269</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3408</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3054</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1807</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tharëse rrobash  &#10;</Font></B><I><Font
+        html:Color="#000000">Drying machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">950</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">346</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">341</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">263</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ngrirëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Deepfreezer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8438</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3455</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2869</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2114</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kompjuter &#10;</Font></B><I><Font
+        html:Color="#000000">Computer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5073</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1418</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2251</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1404</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Panel diellor  &#10;</Font></B><I><Font
+        html:Color="#000000">Solar panel</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1818</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">680</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">594</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">544</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lidhja fizike e linjës së internetit  &#10;</Font></B><I><Font
+        html:Color="#000000">Physical internet connection</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">21485</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7930</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8214</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5341</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Makinë &#10;</Font></B><I><Font
+        html:Color="#000000">Car</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">13605</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3929</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5589</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4087</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Shkoder">
+  <Table ss:ExpandedColumnCount="5" ss:ExpandedRowCount="22" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="174.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="3"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.33 Njësitë Ekonomike Familjare sipas pajisjeve afatgjata dhe shërbimeve dhe numrit të anëtarëve të NjEF</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by household amenities and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Shkodër |</Font></B><Font
+       html:Color="#000000"> </Font><I><Font html:Color="#000000">Prefecture Shkodër</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1656488917216"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pajisjet afatgjata dhe shërbimet &#10;</Font></B><I><Font
+        html:Color="#000000">Household amenities</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m1656488917236"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Households by number of members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">1-2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">3-4</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">5+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Televizor &#10;</Font></B><I><Font
+        html:Color="#000000">TV</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">47504</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">21629</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">15541</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10334</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">TV dekoder &#10;</Font></B><I><Font
+        html:Color="#000000">TV decoder</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">35417</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">15758</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">11978</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7681</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Frigorifer &#10;</Font></B><I><Font
+        html:Color="#000000">Refrigerator</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">47188</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">21464</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">15461</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10263</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lavatriçe  &#10;</Font></B><I><Font
+        html:Color="#000000">Washing machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">46077</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">20823</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">15200</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10054</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pjatalarëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Dishwasher</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5563</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2306</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1998</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1259</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Boiler &#10;</Font></B><I><Font
+        html:Color="#000000">Boiler</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">40125</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">18101</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">13300</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8724</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Telefon fiks  &#10;</Font></B><I><Font
+        html:Color="#000000">Fixed telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3376</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1858</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">964</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">554</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Celular  &#10;</Font></B><I><Font
+        html:Color="#000000">Mobile telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">46748</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">21094</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">15411</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10243</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mikrovalë  &#10;</Font></B><I><Font
+        html:Color="#000000">Microwave oven</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">14595</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6300</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5039</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3256</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kondicioner  &#10;</Font></B><I><Font
+        html:Color="#000000">Air conditioner</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">18054</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7897</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6309</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3848</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tharëse rrobash  &#10;</Font></B><I><Font
+        html:Color="#000000">Drying machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2846</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">993</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1071</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">782</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ngrirëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Deepfreezer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">14054</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5724</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4577</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3753</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kompjuter &#10;</Font></B><I><Font
+        html:Color="#000000">Computer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12436</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3814</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5279</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3343</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Panel diellor  &#10;</Font></B><I><Font
+        html:Color="#000000">Solar panel</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2262</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">910</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">698</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">654</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lidhja fizike e linjës së internetit  &#10;</Font></B><I><Font
+        html:Color="#000000">Physical internet connection</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">37417</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">15320</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">13198</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8899</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Makinë &#10;</Font></B><I><Font
+        html:Color="#000000">Car</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">21583</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6297</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8689</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6597</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Tirane">
+  <Table ss:ExpandedColumnCount="5" ss:ExpandedRowCount="22" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="174.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="3"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.33 Njësitë Ekonomike Familjare sipas pajisjeve afatgjata dhe shërbimeve dhe numrit të anëtarëve të NjEF</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by household amenities and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Tiranë |</Font></B><Font
+       html:Color="#000000"> </Font><I><Font html:Color="#000000">Prefecture Tiranë</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1656488911808"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pajisjet afatgjata dhe shërbimet &#10;</Font></B><I><Font
+        html:Color="#000000">Household amenities</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m1656488911828"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Households by number of members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">1-2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">3-4</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">5+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Televizor &#10;</Font></B><I><Font
+        html:Color="#000000">TV</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">242472</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">103984</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">98551</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">39937</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">TV dekoder &#10;</Font></B><I><Font
+        html:Color="#000000">TV decoder</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">193178</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">81631</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">80322</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">31225</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Frigorifer &#10;</Font></B><I><Font
+        html:Color="#000000">Refrigerator</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">244025</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">105405</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">98735</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">39885</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lavatriçe  &#10;</Font></B><I><Font
+        html:Color="#000000">Washing machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">241994</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">104164</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">98203</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">39627</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pjatalarëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Dishwasher</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">52391</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">20655</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">24475</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7261</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Boiler &#10;</Font></B><I><Font
+        html:Color="#000000">Boiler</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">221745</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">95806</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">90252</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">35687</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Telefon fiks  &#10;</Font></B><I><Font
+        html:Color="#000000">Fixed telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">25464</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">13258</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">9180</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3026</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Celular  &#10;</Font></B><I><Font
+        html:Color="#000000">Mobile telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">240765</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">103479</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">97817</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">39469</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mikrovalë  &#10;</Font></B><I><Font
+        html:Color="#000000">Microwave oven</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">106794</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">45534</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">45728</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">15532</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kondicioner  &#10;</Font></B><I><Font
+        html:Color="#000000">Air conditioner</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">150838</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">63721</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">64869</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">22248</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tharëse rrobash  &#10;</Font></B><I><Font
+        html:Color="#000000">Drying machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">20758</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7476</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10250</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">3032</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ngrirëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Deepfreezer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">27146</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">11072</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10787</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5287</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kompjuter &#10;</Font></B><I><Font
+        html:Color="#000000">Computer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">109911</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">39590</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">52791</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">17530</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Panel diellor  &#10;</Font></B><I><Font
+        html:Color="#000000">Solar panel</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">16408</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5688</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6641</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4079</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lidhja fizike e linjës së internetit  &#10;</Font></B><I><Font
+        html:Color="#000000">Physical internet connection</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">196943</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">75679</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">86202</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">35062</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Makinë &#10;</Font></B><I><Font
+        html:Color="#000000">Car</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">126673</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">36082</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">63130</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">27461</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Vlore">
+  <Table ss:ExpandedColumnCount="5" ss:ExpandedRowCount="22" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="174.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="3"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.33 Njësitë Ekonomike Familjare sipas pajisjeve afatgjata dhe shërbimeve dhe numrit të anëtarëve të NjEF</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by household amenities and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Vlorë | </Font></B><I><Font
+        html:Color="#000000">Prefecture Vlorë</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1656488914720"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pajisjet afatgjata dhe shërbimet &#10;</Font></B><I><Font
+        html:Color="#000000">Household amenities</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m1656488914740"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">NjEF sipas numrit të anëtarëve &#10;</Font></B><I><Font
+        html:Color="#000000">Households by number of members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">1-2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">3-4</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">5+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Televizor &#10;</Font></B><I><Font
+        html:Color="#000000">TV</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">52997</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">28962</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">17857</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6178</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">TV dekoder &#10;</Font></B><I><Font
+        html:Color="#000000">TV decoder</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">41467</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">22084</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">14384</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4999</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Frigorifer &#10;</Font></B><I><Font
+        html:Color="#000000">Refrigerator</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">53124</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">29119</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">17841</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6164</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lavatriçe  &#10;</Font></B><I><Font
+        html:Color="#000000">Washing machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">52207</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">28473</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">17658</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6076</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pjatalarëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Dishwasher</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5902</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2818</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2360</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">724</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Boiler &#10;</Font></B><I><Font
+        html:Color="#000000">Boiler</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">41950</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">22601</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">14349</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5000</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Telefon fiks  &#10;</Font></B><I><Font
+        html:Color="#000000">Fixed telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4437</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2741</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1255</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">441</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Celular  &#10;</Font></B><I><Font
+        html:Color="#000000">Mobile telephone</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">51861</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">28161</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">17607</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6093</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mikrovalë  &#10;</Font></B><I><Font
+        html:Color="#000000">Microwave oven</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">17105</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8649</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">6378</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2078</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kondicioner  &#10;</Font></B><I><Font
+        html:Color="#000000">Air conditioner</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">20804</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10725</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7699</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2380</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tharëse rrobash  &#10;</Font></B><I><Font
+        html:Color="#000000">Drying machine</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2079</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">878</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">871</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">330</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ngrirëse  &#10;</Font></B><I><Font
+        html:Color="#000000">Deepfreezer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9024</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4723</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2926</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1375</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kompjuter &#10;</Font></B><I><Font
+        html:Color="#000000">Computer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11297</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4020</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">5552</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1725</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Panel diellor  &#10;</Font></B><I><Font
+        html:Color="#000000">Solar panel</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5128</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">2414</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">1847</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">867</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Lidhja fizike e linjës së internetit  &#10;</Font></B><I><Font
+        html:Color="#000000">Physical internet connection</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">33467</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">15635</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">13137</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4695</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Makinë &#10;</Font></B><I><Font
+        html:Color="#000000">Car</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">23196</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">8544</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">10549</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">4103</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Selected/>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <ss:DocumentProperties xmlns="urn:schemas-microsoft-com:office">
+   <ss:Author>Administrator</ss:Author>
+   <ss:LastAuthor>Administrator</ss:LastAuthor>
+   <ss:Created>2024-10-21T14:14:54</ss:Created>
+   <ss:LastSaved>2024-10-21T14:14:54</ss:LastSaved>
+   <ss:Company>SAS Institute Inc. http://www.sas.com</ss:Company>
+   <ss:Version>9.04.01M8P01182023</ss:Version>
+  </ss:DocumentProperties>
+</Workbook>

@@ -1,0 +1,567 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Version>11.9999</Version>
+ </DocumentProperties>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>10005</WindowHeight>
+  <WindowWidth>10005</WindowWidth>
+  <WindowTopX>120</WindowTopX>
+  <WindowTopY>135</WindowTopY>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:Family="Swiss" ss:Size="11" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s16" ss:Name="Comma">
+   <NumberFormat
+    ss:Format="_-* #,##0.00_L_e_k_-;\-* #,##0.00_L_e_k_-;_-* &quot;-&quot;??_L_e_k_-;_-@_-"/>
+  </Style>
+  <Style ss:ID="m94851876">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:Rotate="90"
+    ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m94851886">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m94836976">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:Rotate="90"
+    ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m94836986">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m94836996">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:Rotate="90"
+    ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m94837006">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m94851726">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m94851736">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m94851746">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m94851756">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s21">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s22">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s47">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s55">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s57" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1"/>
+   <Interior/>
+   <NumberFormat
+    ss:Format="_-* #,##0_L_e_k_-;\-* #,##0_L_e_k_-;_-* &quot;-&quot;??_L_e_k_-;_-@_-"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s58" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9"/>
+   <Interior/>
+   <NumberFormat
+    ss:Format="_-* #,##0_L_e_k_-;\-* #,##0_L_e_k_-;_-* &quot;-&quot;??_L_e_k_-;_-@_-"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s59" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9"/>
+   <Interior/>
+   <NumberFormat
+    ss:Format="_-* #,##0_L_e_k_-;\-* #,##0_L_e_k_-;_-* &quot;-&quot;??_L_e_k_-;_-@_-"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s70">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s71" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1"/>
+   <Interior/>
+   <NumberFormat
+    ss:Format="_-* #,##0_L_e_k_-;\-* #,##0_L_e_k_-;_-* &quot;-&quot;??_L_e_k_-;_-@_-"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s72" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9"/>
+   <Interior/>
+   <NumberFormat
+    ss:Format="_-* #,##0_L_e_k_-;\-* #,##0_L_e_k_-;_-* &quot;-&quot;??_L_e_k_-;_-@_-"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s73" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9"/>
+   <Interior/>
+   <NumberFormat
+    ss:Format="_-* #,##0_L_e_k_-;\-* #,##0_L_e_k_-;_-* &quot;-&quot;??_L_e_k_-;_-@_-"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s75">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s80">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s81">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Sheet 1">
+  <Table ss:ExpandedColumnCount="12" ss:ExpandedRowCount="20" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s21" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s75" ss:AutoFitWidth="0" ss:Width="43.5"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="147.75"/>
+   <Column ss:StyleID="s21" ss:Width="63.75"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="75.75"/>
+   <Column ss:StyleID="s21" ss:Width="58.5" ss:Span="5"/>
+   <Column ss:Index="11" ss:StyleID="s21" ss:Width="63.75"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="99"/>
+   <Row ss:AutoFitHeight="0" ss:Height="36" ss:StyleID="s22">
+    <Cell ss:MergeAcross="11" ss:StyleID="s80"><Data ss:Type="String">1.5.2 Fondi i banesave sipas zonës urbane dhe rurale, llojit të banesës dhe numrit të anëtarëve; popullsia dhe njësitë ekonomike familjare dhe njësitë kolektive familjare sipas zonës urbane dhe rurale dhe llojit të banesës</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.25" ss:StyleID="s22">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">1.5.2 Housing stock by urban and rural area, type of housing and number of occupants;population and households by urban and rural area and type of housing</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:Height="37.5">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m94851726"><Data
+      ss:Type="String">Zona urbane dhe rurale, lloji i banesës                                                                        Urban and rural area, type of housing</Data></Cell>
+    <Cell ss:MergeAcross="7" ss:StyleID="m94851736"><Data ss:Type="String">Numri i anëtarëve                                                                                                                                                                                                         Number of occupants</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m94851746"><Data ss:Type="String">Popullsia Population</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m94851756"><Data ss:Type="String">NjEF dhe njësi familjare kolektive  Households</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="63">
+    <Cell ss:Index="3" ss:StyleID="s47"><Data ss:Type="String">Banesa gjithsej                                  All dwellings</Data></Cell>
+    <Cell ss:StyleID="s47"><Data ss:Type="String"> Banesa jo të banuara                                   Non-inhabited dwellings</Data></Cell>
+    <Cell ss:StyleID="s47"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s47"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s47"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s47"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:StyleID="s47"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s47"><Data ss:Type="String">6+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:MergeDown="4" ss:StyleID="m94836976"><Data ss:Type="String">Gjithsej                                                                                Total</Data></Cell>
+    <Cell ss:StyleID="s55"><Data ss:Type="String">Gjithsej</Data></Cell>
+    <Cell ss:StyleID="s57" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">1012400</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">302197</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">43606</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">126706</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">125610</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">172590</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">120885</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">120806</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">2800138</Data></Cell>
+    <Cell ss:StyleID="s59" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">722600</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:Index="2" ss:MergeAcross="10" ss:StyleID="m94836986"><Data
+      ss:Type="String">Lloji i banesës                                                                                                                                                                                                                                                                                                                                                    Type of housing</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:Index="2" ss:StyleID="s55"><Data ss:Type="String">Banesë e zakonshme                                                                  Conventional dwellings</Data></Cell>
+    <Cell ss:StyleID="s57"><Data ss:Type="Number">1008243</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">302197</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">43256</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">126203</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">124962</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">171605</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">120156</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">119864</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">2769100</Data></Cell>
+    <Cell ss:StyleID="s59"><Data ss:Type="Number">718380</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:Index="2" ss:StyleID="s55"><Data ss:Type="String">Lloj tjetër banese                                                                                Non-conventional dwellings</Data></Cell>
+    <Cell ss:StyleID="s57"><Data ss:Type="Number">3819</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="String">-</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">333</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">487</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">616</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">969</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">708</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">706</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">15439</Data></Cell>
+    <Cell ss:StyleID="s59"><Data ss:Type="Number">3882</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:Index="2" ss:StyleID="s55"><Data ss:Type="String">Banesë kolektive                                                                    Collective living quarter</Data></Cell>
+    <Cell ss:StyleID="s57"><Data ss:Type="Number">338</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="String">-</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">17</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">16</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">32</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">16</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">21</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">236</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">15599</Data></Cell>
+    <Cell ss:StyleID="s59" ss:Formula="=RC[-9]"><Data ss:Type="Number">338</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:MergeDown="4" ss:StyleID="m94836996"><Data ss:Type="String">Urbane                                                                                Urban</Data></Cell>
+    <Cell ss:StyleID="s55"><Data ss:Type="String">Gjithsej</Data></Cell>
+    <Cell ss:StyleID="s57" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">545304</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">143506</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">29805</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">76618</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">78006</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">103646</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">62224</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">51499</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">1498843</Data></Cell>
+    <Cell ss:StyleID="s59" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">409612</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:Index="2" ss:MergeAcross="10" ss:StyleID="m94837006"><Data
+      ss:Type="String">Lloji i banesës                                                                                                                                                                                                                                                                                                                                                                                          Type of housing</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:Index="2" ss:StyleID="s55"><Data ss:Type="String">Banesë e zakonshme                                                                  Conventional dwellings</Data></Cell>
+    <Cell ss:StyleID="s57"><Data ss:Type="Number">542385</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">143506</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">29588</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">76293</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">77521</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">102935</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">61712</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">50830</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">1474599</Data></Cell>
+    <Cell ss:StyleID="s59"><Data ss:Type="Number">406648</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:Index="2" ss:StyleID="s55"><Data ss:Type="String">Lloj tjetër banese                                                                                Non-conventional dwellings</Data></Cell>
+    <Cell ss:StyleID="s57"><Data ss:Type="Number">2616</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="String">-</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">203</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">312</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">458</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">697</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">494</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">452</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">10585</Data></Cell>
+    <Cell ss:StyleID="s59"><Data ss:Type="Number">2661</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:Index="2" ss:StyleID="s55"><Data ss:Type="String">Banesë kolektive                                                                    Collective living quarter</Data></Cell>
+    <Cell ss:StyleID="s57"><Data ss:Type="Number">303</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="String">-</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">14</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">13</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">27</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">14</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">18</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">217</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">13659</Data></Cell>
+    <Cell ss:StyleID="s59" ss:Formula="=RC[-9]"><Data ss:Type="Number">303</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:MergeDown="4" ss:StyleID="m94851876"><Data ss:Type="String">Rurale                                                                               Rural</Data></Cell>
+    <Cell ss:StyleID="s55"><Data ss:Type="String">Gjithsej</Data></Cell>
+    <Cell ss:StyleID="s57" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">467096</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">158691</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">13801</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">50088</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">47604</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">68944</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">58661</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">69307</Data></Cell>
+    <Cell ss:StyleID="s58" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">1301295</Data></Cell>
+    <Cell ss:StyleID="s59" ss:Formula="=SUM(R[2]C:R[4]C)"><Data ss:Type="Number">312988</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:Index="2" ss:MergeAcross="10" ss:StyleID="m94851886"><Data
+      ss:Type="String">Lloji i banesës                                                                                                                                                                                                                                                                                                                                                                                       Type of housing</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:Index="2" ss:StyleID="s55"><Data ss:Type="String">Banesë e zakonshme                                                                  Conventional dwellings</Data></Cell>
+    <Cell ss:StyleID="s57"><Data ss:Type="Number">465858</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">158691</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">13668</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">49910</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">47441</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">68670</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">58444</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">69034</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">1294501</Data></Cell>
+    <Cell ss:StyleID="s59"><Data ss:Type="Number">311732</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:Index="2" ss:StyleID="s55"><Data ss:Type="String">Lloj tjetër banese                                                                                Non-conventional dwellings</Data></Cell>
+    <Cell ss:StyleID="s57"><Data ss:Type="Number">1203</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="String">-</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">130</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">175</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">158</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">272</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">214</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">254</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">4854</Data></Cell>
+    <Cell ss:StyleID="s59"><Data ss:Type="Number">1221</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.9375">
+    <Cell ss:Index="2" ss:StyleID="s70"><Data ss:Type="String">Banesë kolektive                                                                    Collective living quarter</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="Number">35</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">-</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="Number">19</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="Number">1940</Data></Cell>
+    <Cell ss:StyleID="s73" ss:Formula="=RC[-9]"><Data ss:Type="Number">35</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>1</ActiveRow>
+     <ActiveCol>1</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <ss:DocumentProperties xmlns="urn:schemas-microsoft-com:office">
+   <ss:Author>usersas1</ss:Author>
+   <ss:LastAuthor>usersas1</ss:LastAuthor>
+   <ss:Created>2012-11-25T16:03:06</ss:Created>
+   <ss:LastSaved>2012-11-25T16:03:06</ss:LastSaved>
+   <ss:Company>SAS Institute Inc. http://www.sas.com</ss:Company>
+   <ss:Version>9.03.01M0P06072011</ss:Version>
+  </ss:DocumentProperties>
+</Workbook>

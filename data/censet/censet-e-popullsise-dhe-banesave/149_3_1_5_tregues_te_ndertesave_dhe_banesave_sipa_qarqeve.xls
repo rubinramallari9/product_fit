@@ -1,0 +1,402 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>insteja</LastAuthor>
+  <LastSaved>2012-12-21T08:37:23Z</LastSaved>
+  <Version>11.9999</Version>
+ </DocumentProperties>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>10005</WindowHeight>
+  <WindowWidth>10005</WindowWidth>
+  <WindowTopX>120</WindowTopX>
+  <WindowTopY>135</WindowTopY>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:CharSet="238" x:Family="Swiss" ss:Size="11"
+    ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s21">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s22">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s23">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s24">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s25">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s26">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s27">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s28">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Sheet 1">
+  <Table ss:ExpandedColumnCount="14" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s21" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="284.25"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="54.75"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="41.25"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="37.5"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="40.5"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="53.25"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="42.75"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="60.75"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="36.75"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="39"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="46.5"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="50.25"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="39" ss:Span="1"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s22">
+    <Cell ss:StyleID="s28"><Data ss:Type="String">3.1.5 Tregues të ndërtesave dhe banesave sipa qarqeve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s22">
+    <Cell ss:StyleID="s28"><Data ss:Type="String">3.1.5 Indicators of buldings and dwellings by prefecture</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s23"><Data ss:Type="String">Tregues të ndërtesave dhe banesave                                                               Indicators of buldings and dwellings </Data></Cell>
+    <Cell ss:StyleID="s24"><Data ss:Type="String">Gjithsej       Total</Data></Cell>
+    <Cell ss:StyleID="s24"><Data ss:Type="String">Berat</Data></Cell>
+    <Cell ss:StyleID="s24"><Data ss:Type="String">Dibër</Data></Cell>
+    <Cell ss:StyleID="s24"><Data ss:Type="String">Durrës</Data></Cell>
+    <Cell ss:StyleID="s24"><Data ss:Type="String">Elbasan</Data></Cell>
+    <Cell ss:StyleID="s24"><Data ss:Type="String">Fier</Data></Cell>
+    <Cell ss:StyleID="s24"><Data ss:Type="String">Girokastër</Data></Cell>
+    <Cell ss:StyleID="s24"><Data ss:Type="String">Korçë</Data></Cell>
+    <Cell ss:StyleID="s24"><Data ss:Type="String">Kukës</Data></Cell>
+    <Cell ss:StyleID="s24"><Data ss:Type="String">Lezhë</Data></Cell>
+    <Cell ss:StyleID="s24"><Data ss:Type="String">Shkodër</Data></Cell>
+    <Cell ss:StyleID="s24"><Data ss:Type="String">Tiranë</Data></Cell>
+    <Cell ss:StyleID="s24"><Data ss:Type="String">Vlorë</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="38.25">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Numri mesatar i banesave të zakonshme në ndërtesa për qëllim banimi                                                                                                           Average number of conventional dwellings in residential buildings</Data></Cell>
+    <Cell ss:StyleID="s26"><Data ss:Type="Number">1.68</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.46</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.34</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.83</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.43</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.44</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.42</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.34</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.39</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.5</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.44</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">2.37</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.81</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përqindja e ndërtesave për qëllim banimi me ashensor                                                              Percentage of residential buildings with the lift</Data></Cell>
+    <Cell ss:StyleID="s26"><Data ss:Type="Number">1.23</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.65</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.36</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.7</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.71</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.9</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.79</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.61</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.3</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.93</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.65</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">2.55</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.81</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përqindja e ndërtesave për qëllim banimi të ndërtuara pas vitit 2001                                                                                                                                      Percentage of residential buildings built after 2001</Data></Cell>
+    <Cell ss:StyleID="s26"><Data ss:Type="Number">15.73</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">10.79</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">6.49</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">23.11</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">16.08</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">16.2</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">6.7</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">10.28</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">7.55</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">18.13</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">15.03</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">22.78</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">12.29</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="28.5">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përqindja e banesave të zakonshme të pabanuara                                                                       Percentage of vacant conventional dwellings</Data></Cell>
+    <Cell ss:StyleID="s26"><Data ss:Type="Number">21.67</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">25.33</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">25.06</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">19.7</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">17.18</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">22.24</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">30.58</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">21.53</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">23.42</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">25.02</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">18.82</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">17.45</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">32.42</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="39">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përqindja e banesave të zakonshme në ndërtesa qëllimi i të cilave nuk është banimi                                                                                Percentage of housing units not in residential buildings</Data></Cell>
+    <Cell ss:StyleID="s26"><Data ss:Type="Number">1.28</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.49</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.85</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.35</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.29</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.72</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.39</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.83</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">2.44</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.84</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.43</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.18</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.91</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="28.5">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Numri mesatar i banorëve për çdo banesë të zakonshme të banuar                                                                                   Average number  of occupants per conventional occupied dwelling</Data></Cell>
+    <Cell ss:StyleID="s26"><Data ss:Type="Number">3.92</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3.73</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">4.73</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3.99</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">4.13</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3.82</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3.4</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3.74</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">5.14</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">4.22</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3.84</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3.45</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Numri mesatar i dhomave për çdo banesë të zakonshme të banuar                                                                                                                                                                                         Average number of rooms per conventional occupied dwelling</Data></Cell>
+    <Cell ss:StyleID="s26"><Data ss:Type="Number">3.02</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">2.76</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">2.95</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3.18</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3.07</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">2.92</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">2.94</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3.02</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3.12</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3.31</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3.23</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">2.99</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">2.85</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s25"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><Font html:Color="#000000">Dendësia standarte e banesave (m</Font><Sup><Font
+        html:Color="#000000">2</Font></Sup><Font html:Color="#000000"> për banor)                                                                                                Density standard of dwellings (square meters per occupant)</Font></ss:Data></Cell>
+    <Cell ss:StyleID="s26"><Data ss:Type="Number">14.49</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">12.68</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">10.81</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">15.13</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">13.28</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">13.64</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">16.12</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">13.8</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">10.49</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">14.46</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">14.51</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">16.18</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">16.39</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="26.25">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Dendësia standarte e banesave (numri i banorëve për dhomë)                                                                                        Density standard of dwellings (number of occupants per room)</Data></Cell>
+    <Cell ss:StyleID="s26"><Data ss:Type="Number">0.77</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.74</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.62</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.8</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.74</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.76</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.87</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.81</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.61</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.78</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.81</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.78</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.83</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="50.25">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përqindja e banesave të mbipopulluara (banesa me 3 ose më shumë banorë për dhomë)                                                                                                Percentage of overcrowded dwellings (dwellings with 3 or more of occupants per room )</Data></Cell>
+    <Cell ss:StyleID="s26"><Data ss:Type="Number">3.74</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3.73</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">8.06</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3.13</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">4.27</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3.63</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.37</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3.23</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">9.32</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">4.18</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">4.1</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3.54</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">2.26</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përqindja e banesave (të zakonshme ose jo) me akses në të gjithë shërbimet bazë                                                                                                                                                     Percentage of dwellings (conventional and non-conventional) with all basic facilities*</Data></Cell>
+    <Cell ss:StyleID="s26"><Data ss:Type="Number">53.95</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">50.17</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">38.65</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">58.64</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">49.37</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">51.13</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">43.69</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">54.56</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">42.35</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">52.05</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">60.23</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">63.45</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">41.45</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="52.5">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përqindja e banesave (të zakonshme ose jo) me akses në të paktën një shërbim bazë                                                                                                                              Percentage of dwellings (conventional and non-conventional) with at least one basic facility</Data></Cell>
+    <Cell ss:StyleID="s26"><Data ss:Type="Number">87.35</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">87.49</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">86.12</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">86.38</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">89.32</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">87.31</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">75.47</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">90.35</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">84.89</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">82.09</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">88.31</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">89.45</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">85.73</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përqindja e banesave (të zakonshme ose jo) pa asnjë akses në shërbimet bazë                                                                     Percentage of dwellings (conventional and non-conventional) with no basic facilities</Data></Cell>
+    <Cell ss:StyleID="s26"><Data ss:Type="Number">1.12</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.77</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3.04</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.65</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.36</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.42</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.16</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.61</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">5.3</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.98</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1.13</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.55</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">0.87</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>1</ActiveRow>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <ss:DocumentProperties xmlns="urn:schemas-microsoft-com:office">
+   <ss:Author>usersas1</ss:Author>
+   <ss:LastAuthor>usersas1</ss:LastAuthor>
+   <ss:Created>2012-11-26T15:10:02</ss:Created>
+   <ss:LastSaved>2012-11-26T15:10:02</ss:LastSaved>
+   <ss:Company>SAS Institute Inc. http://www.sas.com</ss:Company>
+   <ss:Version>9.03.01M0P06072011</ss:Version>
+  </ss:DocumentProperties>
+</Workbook>

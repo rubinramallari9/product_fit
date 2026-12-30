@@ -1,0 +1,1691 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>insalsp</LastAuthor>
+  <LastSaved>2013-05-23T08:50:57Z</LastSaved>
+  <Version>11.9999</Version>
+ </DocumentProperties>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>10005</WindowHeight>
+  <WindowWidth>10005</WindowWidth>
+  <WindowTopX>120</WindowTopX>
+  <WindowTopY>135</WindowTopY>
+  <ActiveSheet>1</ActiveSheet>
+  <FirstVisibleSheet>1</FirstVisibleSheet>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:Family="Swiss" ss:Size="11" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s37">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s38">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s39">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s40">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s42">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s43">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat ss:Format="Fixed"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s44">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s46">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat ss:Format="#,##0"/>
+   <Protection/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Berat">
+  <Table ss:ExpandedColumnCount="31" ss:ExpandedRowCount="16" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s38" ss:DefaultRowHeight="12">
+   <Column ss:StyleID="s38" ss:Width="252"/>
+   <Column ss:StyleID="s38" ss:Width="57.75" ss:Span="1"/>
+   <Row>
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Popullsia banuese sipas gjuhës amtare</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Resident population by mother tongue</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:StyleID="s39">
+    <Cell><Data ss:Type="String">BERAT</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+   </Row>
+   <Row ss:Height="72">
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Gjuha amtare Mother tongue</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">141944</Data></Cell>
+    <Cell ss:StyleID="s42" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Shqip Albanian</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">141305</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">99.549822465197551</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Greqisht Greek</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">61</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">4.2974694245617992E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Maqedonisht Macedonian</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">4.2270191061263597E-3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rome Roma</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">450</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.31702643295947697</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rumanisht Aromanian</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">25</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.7612579608859834E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Turqisht Turkish</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">4.2270191061263597E-3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Italisht Italian</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">4.931522290480753E-3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Serbokroatisht Serbo-Croatian</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">0</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">19</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.3385560502733474E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">65</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">4.5792706983035565E-2</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>24</ActiveRow>
+     <ActiveCol>4</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Dibër">
+  <Table ss:ExpandedColumnCount="58" ss:ExpandedRowCount="16" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s38" ss:DefaultRowHeight="12">
+   <Column ss:StyleID="s38" ss:Width="252"/>
+   <Column ss:StyleID="s38" ss:Width="57.75" ss:Span="1"/>
+   <Row>
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Popullsia banuese sipas gjuhës amtare</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Resident population by mother tongue</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:StyleID="s39">
+    <Cell><Data ss:Type="String">DIBËR</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+   </Row>
+   <Row ss:Height="72">
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Gjuha amtare Mother tongue</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">137047</Data></Cell>
+    <Cell ss:StyleID="s42" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Shqip Albanian</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">136783</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">99.807365356410571</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Greqisht Greek</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">4.3780600815778526E-3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Maqedonisht Macedonian</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">45</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.2835450611833898E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rome Roma</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">91</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">6.640057790393078E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rumanisht Aromanian</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">25</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.8241917006574387E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Turqisht Turkish</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">7.2967668026297546E-4</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Italisht Italian</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">7.2967668026297546E-4</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Serbokroatisht Serbo-Croatian</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">4.3780600815778526E-3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">89</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">6.4941224543404813E-2</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>27</ActiveRow>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Durrës">
+  <Table ss:ExpandedColumnCount="33" ss:ExpandedRowCount="16" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s38" ss:DefaultRowHeight="12">
+   <Column ss:StyleID="s38" ss:Width="252"/>
+   <Column ss:StyleID="s38" ss:Width="57.75" ss:Span="1"/>
+   <Row>
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.15 Popullsia banuese sipas gjuhës amtare</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.15 Resident population by mother tongue</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:StyleID="s39">
+    <Cell><Data ss:Type="String">DURRËS</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+   </Row>
+   <Row ss:Height="72">
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Gjuha amtare Mother tongue</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">262785</Data></Cell>
+    <Cell ss:StyleID="s42" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Shqip Albanian</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">261460</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">99.495785528093307</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Greqisht Greek</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">127</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">4.8328481458226311E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Maqedonisht Macedonian</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">123</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">4.6806324561904221E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rome Roma</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">306</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.11644500256863977</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rumanisht Aromanian</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">29</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.103563749833514E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Turqisht Turkish</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">42</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.5982647411381928E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Italisht Italian</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">63</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.3973971117072893E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Serbokroatisht Serbo-Croatian</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.8053922408052209E-4</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">454</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.17276480773255704</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">180</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">6.8497060334493973E-2</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>45</ActiveRow>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Elbasan">
+  <Table ss:ExpandedColumnCount="32" ss:ExpandedRowCount="16" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s38" ss:DefaultRowHeight="12">
+   <Column ss:StyleID="s38" ss:Width="252"/>
+   <Column ss:StyleID="s38" ss:Width="57.75" ss:Span="1"/>
+   <Row>
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Popullsia banuese sipas gjuhës amtare</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Resident population by mother tongue</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:StyleID="s39">
+    <Cell><Data ss:Type="String">ELBASAN</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+   </Row>
+   <Row ss:Height="72">
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Gjuha amtare Mother tongue</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">295827</Data></Cell>
+    <Cell ss:StyleID="s42" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Shqip Albanian</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">294333</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">99.494975103692369</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Greqisht Greek</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">59</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.9944088943875983E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Maqedonisht Macedonian</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">57</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.9268018132219171E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rome Roma</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">517</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.17476430481328614</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rumanisht Aromanian</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">512</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.17307412778414411</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Turqisht Turkish</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">80</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.7042832466272516E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Italisht Italian</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">17</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">5.7466018990829102E-3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Serbokroatisht Serbo-Croatian</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">6.7607081165681291E-4</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">71</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.4000513813816862E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">179</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">6.0508337643284754E-2</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>18</ActiveRow>
+     <ActiveCol>3</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Fier">
+  <Table ss:ExpandedColumnCount="26" ss:ExpandedRowCount="16" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s38" ss:DefaultRowHeight="12">
+   <Column ss:StyleID="s38" ss:Width="252"/>
+   <Column ss:StyleID="s38" ss:Width="57.75" ss:Span="1"/>
+   <Row>
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Popullsia banuese sipas gjuhës amtare</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Resident population by mother tongue</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:StyleID="s39">
+    <Cell><Data ss:Type="String">FIER</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+   </Row>
+   <Row ss:Height="72">
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Gjuha amtare Mother tongue</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">310331</Data></Cell>
+    <Cell ss:StyleID="s42" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Shqip Albanian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">308425</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">99.385817079183198</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Greqisht Greek</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">142</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">4.5757594310590947E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Maqedonisht Macedonian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">14</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">4.5113121151286852E-3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rome Roma</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">1155</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.37218324949811654</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rumanisht Aromanian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">330</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.10633807128517614</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Turqisht Turkish</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">16</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">5.1557852744327833E-3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Italisht Italian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">32</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.0311570548865567E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Serbokroatisht Serbo-Croatian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">6.4447315930409792E-4</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">70</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.2556560575643429E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">145</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">4.6724304049547097E-2</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>1</ActiveRow>
+     <RangeSelection>R2C1:R2C3</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Gjirokastër">
+  <Table ss:ExpandedColumnCount="24" ss:ExpandedRowCount="16" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s38" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s38" ss:Width="252"/>
+   <Column ss:StyleID="s38" ss:Width="57.75" ss:Span="1"/>
+   <Row ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Popullsia banuese sipas gjuhës amtare</Data></Cell>
+   </Row>
+   <Row ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Resident population by mother tongue</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s39">
+    <Cell><Data ss:Type="String">GJIROKASTËR</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Gjuha amtare Mother tongue</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">72176</Data></Cell>
+    <Cell ss:StyleID="s42" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Shqip Albanian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">67337</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">93.295555309244065</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Greqisht Greek</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">4051</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">5.6126690312569272</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Maqedonisht Macedonian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rome Roma</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">55</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">7.620261582797605E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rumanisht Aromanian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">618</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.8562403014852582</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Turqisht Turkish</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Italisht Italian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">5.5420084238528037E-3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Serbokroatisht Serbo-Croatian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">39</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">5.4034582132564846E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">72</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">9.9756151629350476E-2</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>1</ActiveRow>
+     <RangeSelection>R2C1:R2C3</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Korçë">
+  <Table ss:ExpandedColumnCount="26" ss:ExpandedRowCount="16" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s38" ss:DefaultRowHeight="12">
+   <Column ss:StyleID="s38" ss:Width="252"/>
+   <Column ss:StyleID="s38" ss:Width="57.75" ss:Span="1"/>
+   <Row>
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Popullsia banuese sipas gjuhës amtare</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Resident population by mother tongue</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:StyleID="s39">
+    <Cell><Data ss:Type="String">KORÇË</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+   </Row>
+   <Row ss:Height="72">
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Gjuha amtare Mother tongue</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">220357</Data></Cell>
+    <Cell ss:StyleID="s42" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Shqip Albanian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">213728</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">96.991699832544469</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Greqisht Greek</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">404</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.18333885467672911</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Maqedonisht Macedonian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">3708</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.6827239434190882</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rome Roma</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">521</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.23643451308558386</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rumanisht Aromanian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">1763</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.80006534850265709</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Turqisht Turkish</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">19</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">8.622371878361023E-3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Italisht Italian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">15</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">6.8071356934429139E-3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Serbokroatisht Serbo-Croatian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">65</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.9497588004919292E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">134</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">6.0810412194756691E-2</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>1</ActiveRow>
+     <RangeSelection>R2C1:R2C3</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Kukës">
+  <Table ss:ExpandedColumnCount="27" ss:ExpandedRowCount="16" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s38" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s38" ss:Width="252"/>
+   <Column ss:StyleID="s38" ss:Width="57.75" ss:Span="1"/>
+   <Row ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Popullsia banuese sipas gjuhës amtare</Data></Cell>
+   </Row>
+   <Row ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Resident population by mother tongue</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s39">
+    <Cell><Data ss:Type="String">KUKËS</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Gjuha amtare Mother tongue</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">85292</Data></Cell>
+    <Cell ss:StyleID="s42" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Shqip Albanian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">83158</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">97.498006847066549</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Greqisht Greek</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.5173287060920135E-3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Maqedonisht Macedonian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">138</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.16179712048023262</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rome Roma</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rumanisht Aromanian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.3448858040613419E-3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Turqisht Turkish</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.5173287060920135E-3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Italisht Italian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">5.8622145101533555E-3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Serbokroatisht Serbo-Croatian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.172442902030671E-3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">49</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">5.7449702199502885E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="22.5">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">1933</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.2663321296252872</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>5</ActiveRow>
+     <ActiveCol>5</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Lezhë">
+  <Table ss:ExpandedColumnCount="33" ss:ExpandedRowCount="16" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s38" ss:DefaultRowHeight="12">
+   <Column ss:StyleID="s38" ss:Width="252"/>
+   <Column ss:StyleID="s38" ss:Width="57.75" ss:Span="1"/>
+   <Row>
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Popullsia banuese sipas gjuhës amtare</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Resident population by mother tongue</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:StyleID="s39">
+    <Cell><Data ss:Type="String">LEZHË</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+   </Row>
+   <Row ss:Height="72">
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Gjuha amtare Mother tongue</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">134027</Data></Cell>
+    <Cell ss:StyleID="s42" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Shqip Albanian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">133749</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">99.792579107194825</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Greqisht Greek</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">17</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.2684011430532655E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Maqedonisht Macedonian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.4922366388861945E-3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rome Roma</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">27</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.0145194624963628E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rumanisht Aromanian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">4.4767099166585838E-3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Turqisht Turkish</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.2383549583292919E-3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Italisht Italian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">59</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">4.4020980847142739E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Serbokroatisht Serbo-Croatian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">31</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.3129667902736017E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">133</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">9.923373648593195E-2</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>4</ActiveRow>
+     <ActiveCol>5</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Shkodër">
+  <Table ss:ExpandedColumnCount="33" ss:ExpandedRowCount="16" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s38" ss:DefaultRowHeight="12">
+   <Column ss:StyleID="s38" ss:Width="252"/>
+   <Column ss:StyleID="s38" ss:Width="57.75" ss:Span="1"/>
+   <Row>
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Popullsia banuese sipas gjuhës amtare</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Resident population by mother tongue</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:StyleID="s39">
+    <Cell><Data ss:Type="String">SHKODËR</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+   </Row>
+   <Row ss:Height="72">
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Gjuha amtare Mother tongue</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">215347</Data></Cell>
+    <Cell ss:StyleID="s42" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Shqip Albanian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">214848</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">99.768280960496313</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Greqisht Greek</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">21</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">9.7517030652853297E-3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Maqedonisht Macedonian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.3931004378979043E-3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rome Roma</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.3931004378979043E-3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rumanisht Aromanian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">4.6436681263263471E-4</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Turqisht Turkish</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">43</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.9967772943203295E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Italisht Italian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">81</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.7613711823243419E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Serbokroatisht Serbo-Croatian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">55</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.5540174694794911E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">140</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">6.5011353768568869E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">152</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">7.0583755520160482E-2</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>7</ActiveRow>
+     <ActiveCol>6</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Tiranë">
+  <Table ss:ExpandedColumnCount="54" ss:ExpandedRowCount="16" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s38" ss:DefaultRowHeight="12">
+   <Column ss:StyleID="s38" ss:Width="252"/>
+   <Column ss:StyleID="s38" ss:Width="57.75" ss:Span="1"/>
+   <Row>
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Popullsia banuese sipas gjuhës amtare</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Resident population by mother tongue</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:StyleID="s39">
+    <Cell><Data ss:Type="String">TIRANË</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+   </Row>
+   <Row ss:Height="72">
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Gjuha amtare Mother tongue</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">749365</Data></Cell>
+    <Cell ss:StyleID="s42" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Shqip Albanian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">744889</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">99.402694281158048</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Greqisht Greek</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">893</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.11916756186904913</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Maqedonisht Macedonian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">340</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">4.5371748080041102E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rome Roma</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">885</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.11809999132598933</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rumanisht Aromanian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">176</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.3486551947315394E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Turqisht Turkish</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">472</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">6.2986662040527649E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Italisht Italian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">198</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.6422370940729814E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Serbokroatisht Serbo-Croatian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">6.6723158941236907E-4</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">876</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.11689897446504707</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">631</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">8.420462658384098E-2</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>31</ActiveRow>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Vlorë">
+  <Table ss:ExpandedColumnCount="24" ss:ExpandedRowCount="16" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s38" ss:DefaultRowHeight="12">
+   <Column ss:StyleID="s38" ss:Width="252"/>
+   <Column ss:StyleID="s38" ss:Width="57.75"/>
+   <Column ss:StyleID="s38" ss:Width="101.25"/>
+   <Row>
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Popullsia banuese sipas gjuhës amtare</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:MergeAcross="2" ss:StyleID="s37"><Data ss:Type="String">1.1.14 Resident population by mother tongue</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:StyleID="s39">
+    <Cell><Data ss:Type="String">VLORË</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+    <Cell ss:StyleID="s38"/>
+   </Row>
+   <Row ss:Height="48">
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Gjuha amtare Mother tongue</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">175640</Data></Cell>
+    <Cell ss:StyleID="s42" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Shqip Albanian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">165595</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">94.280915508995676</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Greqisht Greek</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">9412</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">5.358688225916648</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Maqedonisht Macedonian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.9854247324071961E-3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rome Roma</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">15</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">8.5401958551582779E-3</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Rumanisht Aromanian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">361</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.20553404691414254</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Turqisht Turkish</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">29</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.6511045319972672E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Italisht Italian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">41</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.3343202004099294E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Serbokroatisht Serbo-Croatian</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">50</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.8467319517194261E-2</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">130</Data></Cell>
+    <Cell ss:StyleID="s43" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">7.4015030744705071E-2</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>18</ActiveRow>
+     <ActiveCol>5</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <ss:DocumentProperties xmlns="urn:schemas-microsoft-com:office">
+   <ss:Author>usersas1</ss:Author>
+   <ss:LastAuthor>usersas1</ss:LastAuthor>
+   <ss:Created>2013-05-07T09:10:02</ss:Created>
+   <ss:LastSaved>2013-05-07T09:10:02</ss:LastSaved>
+   <ss:Company>SAS Institute Inc. http://www.sas.com</ss:Company>
+   <ss:Version>9.03.01M1P11022011</ss:Version>
+  </ss:DocumentProperties>
+</Workbook>

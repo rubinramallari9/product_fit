@@ -1,0 +1,2572 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>Saber Hasmujaj</LastAuthor>
+  <LastSaved>2024-10-31T12:53:58Z</LastSaved>
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>12225</WindowHeight>
+  <WindowWidth>28800</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <ActiveSheet>11</ActiveSheet>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:Family="Swiss" ss:Size="11" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s16" ss:Name="Comma">
+   <NumberFormat ss:Format="_(* #,##0.00_);_(* \(#,##0.00\);_(* &quot;-&quot;??_);_(@_)"/>
+  </Style>
+  <Style ss:ID="m2083749915840">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083749915860">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083749915880">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083749915900">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836619424">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836619444">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836619464">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836619484">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083754024144">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083754024164">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083754024184">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083754024204">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083651687872">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083651687892">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083651687912">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083651687932">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836954400">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836954420">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836954440">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836954460">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836957520">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836957540">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836957560">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836957580">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836950032">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836950052">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836950072">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836950092">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836946704">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836946724">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836946744">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836946764">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836949616">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836949636">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836949656">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836949676">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836952112">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836952132">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836952152">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836952172">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836957728">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836957748">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836957768">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836957788">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836953152">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836953172">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836953192">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2083836953212">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62">
+   <Alignment ss:Vertical="Center"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s63">
+   <Alignment ss:Vertical="Center"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="13"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s64">
+   <Alignment ss:Vertical="Center"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="13"
+    ss:Color="#000000" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s65">
+   <Alignment ss:Vertical="Center"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s73">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s80">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s88" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior/>
+   <NumberFormat ss:Format="_(* #,##0_);_(* \(#,##0\);_(* &quot;-&quot;??_);_(@_)"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s89" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat ss:Format="_(* #,##0_);_(* \(#,##0\);_(* &quot;-&quot;??_);_(@_)"/>
+   <Protection/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Berat">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="14" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="117.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="240"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.27 Njësitë Ekonomike Famljare private sipas llojit të banesës, statusit të pronësisë dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by type of housing, tenure status and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Berat | </Font></B><I><Font
+        html:Color="#000000">Prefecture Berat</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m2083749915840"><ss:Data
+      ss:Type="String" xmlns="http://www.w3.org/TR/REC-html40"><B>Lloji i banesës dhe statusi i pronësisë &#10;</B><I>Type of housing and tenure status</I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m2083749915860"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri i anëtarëve të NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="3" ss:StyleID="s73"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej&#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083749915880"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">36280</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">142</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">5038</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">13592</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">17508</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">32898</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">125</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">4481</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">12548</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">15744</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1217</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">171</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">309</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">734</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2165</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">14</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">386</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">735</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1030</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083749915900"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Banesa të zakonshme &#10;</B><I>Conventional dwelling</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">36265</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">142</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">5031</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">13585</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">17507</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">32894</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">125</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">4480</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">12545</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">15744</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1217</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">171</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">309</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">734</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2154</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">14</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">380</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">731</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1029</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Diber">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="14" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="117.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="240"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.27 Njësitë Ekonomike Famljare private sipas llojit të banesës, statusit të pronësisë dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by type of housing, tenure status and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Dibër | </Font></B><I><Font
+        html:Color="#000000">Prefecture Dibër</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m2083836619424"><ss:Data
+      ss:Type="String" xmlns="http://www.w3.org/TR/REC-html40"><B>Lloji i banesës dhe statusi i pronësisë &#10;</B><I>Type of housing and tenure status</I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m2083836619444"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri i anëtarëve të NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="3" ss:StyleID="s73"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej&#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083836619464"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">25128</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">973</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3724</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">5637</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">14794</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">20372</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">691</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2831</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">4666</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">12184</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">927</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">32</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">120</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">176</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">599</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">3829</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">773</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">795</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2011</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083836619484"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Banesa të zakonshme &#10;</B><I>Conventional dwelling</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">25111</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">970</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3718</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">5633</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">14790</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">20367</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">691</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2829</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">4665</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">12182</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">927</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">32</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">120</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">176</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">599</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">3817</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">247</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">769</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">792</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2009</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Durres">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="14" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="117.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="240"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.27 Njësitë Ekonomike Famljare private sipas llojit të banesës, statusit të pronësisë dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by type of housing, tenure status and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Durrës | </Font></B><I><Font
+        html:Color="#000000">Prefecture Durrës</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m2083754024144"><ss:Data
+      ss:Type="String" xmlns="http://www.w3.org/TR/REC-html40"><B>Lloji i banesës dhe statusi i pronësisë &#10;</B><I>Type of housing and tenure status</I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m2083754024164"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri i anëtarëve të NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="3" ss:StyleID="s73"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej&#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083754024184"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">68645</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">9202</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">18452</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">12587</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">28404</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">57226</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">7133</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">15617</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">10226</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">24250</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">5364</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">741</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1216</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1256</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2151</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">6055</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1328</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1619</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1105</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2003</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083754024204"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Banesa të zakonshme &#10;</B><I>Conventional dwelling</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">68580</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">9192</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">18440</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">12578</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">28370</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">57202</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">7130</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">15611</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">10220</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">24241</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">5359</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">741</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1216</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1256</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2146</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">6019</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1321</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1613</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1102</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1983</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Elbasan">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="14" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="117.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="240"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.27 Njësitë Ekonomike Famljare private sipas llojit të banesës, statusit të pronësisë dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by type of housing, tenure status and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Elbasan | </Font></B><I><Font
+        html:Color="#000000">Prefecture Elbasan</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m2083651687872"><ss:Data
+      ss:Type="String" xmlns="http://www.w3.org/TR/REC-html40"><B>Lloji i banesës dhe statusi i pronësisë &#10;</B><I>Type of housing and tenure status</I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m2083651687892"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri i anëtarëve të NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="3" ss:StyleID="s73"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej&#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083651687912"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">70166</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">7651</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">18897</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">15280</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">28338</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">60848</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">6389</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">16636</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">13157</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">24666</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">3095</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">390</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">682</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">762</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1261</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">6223</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">872</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1579</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1361</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2411</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083651687932"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Banesa të zakonshme &#10;</B><I>Conventional dwelling</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">70143</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">7643</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">18892</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">15275</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">28333</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">60834</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">6384</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">16633</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">13154</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">24663</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">3095</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">390</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">682</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">762</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1261</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">6214</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">869</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1577</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1359</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2409</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Fier">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="14" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="117.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="240"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.27 Njësitë Ekonomike Famljare private sipas llojit të banesës, statusit të pronësisë dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by type of housing, tenure status and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Fier | </Font></B><I><Font
+        html:Color="#000000">Prefecture Fier</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m2083836954400"><ss:Data
+      ss:Type="String" xmlns="http://www.w3.org/TR/REC-html40"><B>Lloji i banesës dhe statusi i pronësisë &#10;</B><I>Type of housing and tenure status</I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m2083836954420"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri i anëtarëve të NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="3" ss:StyleID="s73"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej&#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083836954440"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">81417</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">10828</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">30212</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">15071</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">25306</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">71500</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">9215</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">27093</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">12987</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">22205</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">3588</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">462</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">907</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">973</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1246</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">6329</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1151</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2212</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1111</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1855</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083836954460"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Banesa të zakonshme &#10;</B><I>Conventional dwelling</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">81397</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">10821</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">30206</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">15070</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">25300</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">71490</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">9212</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">27089</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">12986</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">22203</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">3588</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">462</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">907</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">973</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1246</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">6319</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1147</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2210</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1111</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1851</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Gjirokaster">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="14" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="117.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="240"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.27 Njësitë Ekonomike Famljare private sipas llojit të banesës, statusit të pronësisë dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by type of housing, tenure status and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Gjirokastër | </Font></B><I><Font
+        html:Color="#000000">Prefecture Gjirokastër</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m2083836957520"><ss:Data
+      ss:Type="String" xmlns="http://www.w3.org/TR/REC-html40"><B>Lloji i banesës dhe statusi i pronësisë &#10;</B><I>Type of housing and tenure status</I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m2083836957540"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri i anëtarëve të NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="3" ss:StyleID="s73"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej&#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083836957560"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">21759</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3561</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">8306</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">4120</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">5772</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">19341</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">3116</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">7651</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">3594</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">4980</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1070</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">150</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">242</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">304</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">374</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1348</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">295</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">413</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">222</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">418</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083836957580"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Banesa të zakonshme &#10;</B><I>Conventional dwelling</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">21742</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3559</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">8295</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">4119</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">5769</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">19328</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">3115</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">7641</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">3593</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">4979</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1069</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">149</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">242</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">304</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">374</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1345</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">295</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">412</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">222</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">416</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Korce">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="14" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="117.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="240"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.27 Njësitë Ekonomike Famljare private sipas llojit të banesës, statusit të pronësisë dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by type of housing, tenure status and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Korçë | </Font></B><I><Font
+        html:Color="#000000">Prefecture Korçë</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m2083836950032"><ss:Data
+      ss:Type="String" xmlns="http://www.w3.org/TR/REC-html40"><B>Lloji i banesës dhe statusi i pronësisë &#10;</B><I>Type of housing and tenure status</I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m2083836950052"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri i anëtarëve të NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="3" ss:StyleID="s73"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej&#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083836950072"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">55879</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">7853</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">16338</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">11660</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">20028</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">48484</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">6441</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">14550</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">10101</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">17392</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2424</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">347</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">557</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">630</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">890</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">4971</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1065</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1231</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">929</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1746</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083836950092"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Banesa të zakonshme &#10;</B><I>Conventional dwelling</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">55869</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">7849</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">16336</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">11660</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">20024</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">48480</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">6440</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">14548</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">10101</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">17391</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2424</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">347</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">557</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">630</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">890</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">4965</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1062</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1231</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">929</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1743</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Kukes">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="14" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="117.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="240"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.27 Njësitë Ekonomike Famljare private sipas llojit të banesës, statusit të pronësisë dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by type of housing, tenure status and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Kukës | </Font></B><I><Font
+        html:Color="#000000">Prefecture Kukës</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m2083836946704"><ss:Data
+      ss:Type="String" xmlns="http://www.w3.org/TR/REC-html40"><B>Lloji i banesës dhe statusi i pronësisë &#10;</B><I>Type of housing and tenure status</I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m2083836946724"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri i anëtarëve të NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="3" ss:StyleID="s73"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej&#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083836946744"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">16045</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1128</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3612</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2757</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">8548</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">12997</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">855</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2935</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2272</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">6935</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">634</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">56</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">135</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">115</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">328</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2414</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">217</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">542</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">370</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1285</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083836946764"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Banesa të zakonshme &#10;</B><I>Conventional dwelling</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">16038</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1127</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3609</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2757</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">8545</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">12996</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">855</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2934</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2272</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">6935</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">632</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">56</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">134</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">115</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">327</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2410</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">216</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">541</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">370</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1283</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Lezhe">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="14" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="117.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="240"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.27 Njësitë Ekonomike Famljare private sipas llojit të banesës, statusit të pronësisë dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by type of housing, tenure status and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Lezhë | </Font></B><I><Font
+        html:Color="#000000">Prefecture Lezhë</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m2083836949616"><ss:Data
+      ss:Type="String" xmlns="http://www.w3.org/TR/REC-html40"><B>Lloji i banesës dhe statusi i pronësisë &#10;</B><I>Type of housing and tenure status</I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m2083836949636"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri i anëtarëve të NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="3" ss:StyleID="s73"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej&#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083836949656"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">30573</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3900</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">9254</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">5527</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">11892</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">25784</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">3124</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">7989</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">4624</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">10047</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2210</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">246</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">495</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">491</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">978</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2579</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">530</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">770</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">412</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">867</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083836949676"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Banesa të zakonshme &#10;</B><I>Conventional dwelling</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">30530</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3896</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">9241</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">5520</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">11873</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">25771</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">3123</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">7984</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">4620</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">10044</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2208</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">246</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">494</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">491</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">977</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2551</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">527</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">763</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">409</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">852</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Shkoder">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="14" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="117.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="240"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.27 Njësitë Ekonomike Famljare private sipas llojit të banesës, statusit të pronësisë dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by type of housing, tenure status and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Shkodër | </Font></B><I><Font
+        html:Color="#000000">Prefecture Shkodër</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m2083836952112"><ss:Data
+      ss:Type="String" xmlns="http://www.w3.org/TR/REC-html40"><B>Lloji i banesës dhe statusi i pronësisë &#10;</B><I>Type of housing and tenure status</I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m2083836952132"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri i anëtarëve të NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="3" ss:StyleID="s73"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej&#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083836952152"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">48679</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">7599</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">14760</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">8329</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">17991</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">41355</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">6144</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">12799</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">7123</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">15289</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1836</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">324</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">436</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">385</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">691</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">5488</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1131</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1525</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">821</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">2011</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083836952172"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Banesa të zakonshme &#10;</B><I>Conventional dwelling</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">48633</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">7591</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">14754</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">8323</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">17965</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">41339</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">6140</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">12795</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">7121</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">15283</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1835</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">323</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">436</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">385</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">691</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">5459</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1128</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1523</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">817</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1991</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Tirane">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="14" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="117.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="240"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.27 Njësitë Ekonomike Famljare private sipas llojit të banesës, statusit të pronësisë dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by type of housing, tenure status and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Tiranë | </Font></B><I><Font
+        html:Color="#000000">Prefecture Tiranë</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m2083836957728"><ss:Data
+      ss:Type="String" xmlns="http://www.w3.org/TR/REC-html40"><B>Lloji i banesës dhe statusi i pronësisë &#10;</B><I>Type of housing and tenure status</I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m2083836957748"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri i anëtarëve të NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="3" ss:StyleID="s73"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej&#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083836957768"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">247466</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">40437</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">66937</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">49378</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">90714</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">186870</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">26262</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">50031</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">36721</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">73856</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">39572</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">9300</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">11404</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">8726</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">10142</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">21024</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">4875</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">5502</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">3931</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">6716</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083836957788"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Banesa të zakonshme &#10;</B><I>Conventional dwelling</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">247331</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">40412</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">66911</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">49358</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">90650</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">186839</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">26257</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">50026</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">36714</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">73842</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">39553</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">9299</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">11397</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">8723</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">10134</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">20939</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">4856</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">5488</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">3921</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">6674</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Vlore">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="14" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="117.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="240"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.27 Njësitë Ekonomike Famljare private sipas llojit të banesës, statusit të pronësisë dhe numrit të anëtarëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Private households by type of housing, tenure status and number of household members</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Vlorë | </Font></B><I><Font
+        html:Color="#000000">Prefecture Vlorë</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m2083836953152"><ss:Data
+      ss:Type="String" xmlns="http://www.w3.org/TR/REC-html40"><B>Lloji i banesës dhe statusi i pronësisë &#10;</B><I>Type of housing and tenure status</I></ss:Data></Cell>
+    <Cell ss:MergeAcross="4" ss:StyleID="m2083836953172"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Numri i anëtarëve të NjEF &#10;</Font></B><I><Font
+        html:Color="#000000">Number of household members</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="3" ss:StyleID="s73"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej&#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">4+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083836953192"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">53913</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">10005</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">19614</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">9680</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">14614</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">45712</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">8309</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">17267</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">7988</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">12148</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">4671</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">774</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1196</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1126</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1575</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">3530</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">922</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1151</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">566</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">891</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m2083836953212"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Banesa të zakonshme &#10;</B><I>Conventional dwelling</I></ss:Data></Cell>
+    <Cell ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Gjithsej &#10;</B><I>Total</I></ss:Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">53892</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">10000</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">19605</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">9678</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">14609</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Pronar ose në proces të marrjes së aktit ligjor &#10;</B><I>Owner or in process of acquiring legal act</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">45707</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">8308</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">17264</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">7988</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">12147</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Qiramarrës &#10;</B><I>Tenant</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">4671</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">774</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1196</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1126</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1575</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s80"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B>Marrëveshje tjetër banimi &#10;</B><I>Other tenure status</I></ss:Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">3514</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">918</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">1145</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">564</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">887</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>7</ActiveRow>
+     <ActiveCol>1</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <ss:DocumentProperties xmlns="urn:schemas-microsoft-com:office">
+   <ss:Author>Administrator</ss:Author>
+   <ss:LastAuthor>Administrator</ss:LastAuthor>
+   <ss:Created>2024-10-21T11:23:04</ss:Created>
+   <ss:LastSaved>2024-10-21T11:23:04</ss:LastSaved>
+   <ss:Company>SAS Institute Inc. http://www.sas.com</ss:Company>
+   <ss:Version>9.04.01M8P01182023</ss:Version>
+  </ss:DocumentProperties>
+</Workbook>

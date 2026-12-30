@@ -1,0 +1,341 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Version>11.9999</Version>
+ </DocumentProperties>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>10005</WindowHeight>
+  <WindowWidth>10005</WindowWidth>
+  <WindowTopX>120</WindowTopX>
+  <WindowTopY>135</WindowTopY>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:Family="Swiss" ss:Size="11" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s21">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s22">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s36">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s37">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s38">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s39">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s40">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s41">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="#,##0"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s42">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s43">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="#,##0"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s44">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Sheet1">
+  <Table ss:ExpandedColumnCount="10" ss:ExpandedRowCount="16" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s21" ss:DefaultRowHeight="12">
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="102.75"/>
+   <Column ss:StyleID="s21" ss:Width="57.75" ss:Span="8"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s22">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">1.4.1 Njësitë Ekonomike Familjare sipas grupmoshës së personit të referencës, zonës urbane dhe rurale dhe gjinisë së personit të referencës</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s22">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">1.4.1 Households by age group of the reference person, urban and rural area and sex of the reference person</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15"/>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="2" ss:StyleID="s36"><Data ss:Type="String">Zona urbane dhe rurale dhe grupmosha e personit të referencës  Urban and rural are and age group of the reference person</Data></Cell>
+    <Cell ss:MergeAcross="8" ss:StyleID="s37"><Data ss:Type="String">Zona urbane dhe rurale dhe gjinia                                                                                                                                                                  Urban and rural area and sex</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="22.5">
+    <Cell ss:Index="2" ss:MergeAcross="2" ss:StyleID="s38"><Data ss:Type="String">Gjithsej                                                         Total </Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="s38"><Data ss:Type="String">Urbane                                                             Urban</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="s38"><Data ss:Type="String">Rurale                                                           Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s39"><Data ss:Type="String">Gjithsej                                                         Total </Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="String">Meshkuj Male</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="String">Femra Female</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="String">Meshkuj Male</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="String">Femra Female</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="String">Meshkuj Male</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="String">Femra Female</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27">
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Gjithsej                      Total</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">722262</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">619525</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">102737</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">409309</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">338563</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">70746</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">312953</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">280962</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">31991</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27">
+    <Cell ss:StyleID="s42"><Data ss:Type="String">nën 15                          under 15</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">174</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">116</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">58</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">83</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">55</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">28</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">91</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">61</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">30</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s42"><Data ss:Type="String">15-19</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">3313</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">2297</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">1016</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">2093</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">1282</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">811</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">1220</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">1015</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">205</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s42"><Data ss:Type="String">20-29</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">34040</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">27123</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">6917</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">20432</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">15283</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">5149</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">13608</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">11840</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">1768</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s42"><Data ss:Type="String">30-39</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">96993</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">86506</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">10487</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">53479</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">46558</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">6921</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">43514</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">39948</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">3566</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s42"><Data ss:Type="String">40-49</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">168424</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">152241</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">16183</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">91749</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">81245</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">10504</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">76675</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">70996</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">5679</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s42"><Data ss:Type="String">50-59</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">184501</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">164972</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">19529</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">104990</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">91371</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">13619</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">79511</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">73601</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">5910</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s42"><Data ss:Type="String">60-69</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">127632</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">108077</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">19555</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">72858</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">59144</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">13714</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">54774</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">48933</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">5841</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s42"><Data ss:Type="String">70-79</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">83489</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">63136</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">20353</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">49045</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">34940</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">14105</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">34444</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">28196</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">6248</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s42"><Data ss:Type="String">80+</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">23696</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">15057</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">8639</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">14580</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">8685</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">5895</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="Number">9116</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">6372</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">2744</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>1</ActiveRow>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <ss:DocumentProperties xmlns="urn:schemas-microsoft-com:office">
+   <ss:Author>usersas1</ss:Author>
+   <ss:LastAuthor>usersas1</ss:LastAuthor>
+   <ss:Created>2012-11-30T10:06:30</ss:Created>
+   <ss:LastSaved>2012-11-30T10:06:30</ss:LastSaved>
+   <ss:Company>SAS Institute Inc. http://www.sas.com</ss:Company>
+   <ss:Version>9.03.01M0P06072011</ss:Version>
+  </ss:DocumentProperties>
+</Workbook>

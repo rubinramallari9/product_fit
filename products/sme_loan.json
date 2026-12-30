@@ -1,0 +1,63 @@
+{
+  "id": "sme_loan",
+  "name": "Kredi për biznes të vogël (SME loan)",
+  "description": "Example business profile. The loan terms are placeholders: replace them with the bank's real terms.",
+  "loan": {
+    "amount": 5000000,
+    "down_payment_pct": 0,
+    "annual_rate_pct": 8.0,
+    "term_months": 48
+  },
+  "defaults": [
+    "business",
+    "trade",
+    "agriculture"
+  ],
+  "dimensions": {
+    "enterprise_size": {
+      "criteria": [
+        {
+          "indicator": "enterprises",
+          "weight": 0.25,
+          "direction": "higher",
+          "why": "size of the market"
+        },
+        {
+          "indicator": "turnover_per_enterprise",
+          "weight": 0.25,
+          "direction": "higher",
+          "why": "can carry the loan"
+        },
+        {
+          "indicator": "value_added_per_employee",
+          "weight": 0.3,
+          "direction": "higher",
+          "why": "productive"
+        },
+        {
+          "indicator": "employed",
+          "weight": 0.2,
+          "direction": "higher",
+          "why": "economic weight"
+        }
+      ],
+      "exclude": [
+        "Large (250+)"
+      ]
+    },
+    "legal_form": {
+      "criteria": [
+        {
+          "indicator": "active_units",
+          "weight": 1,
+          "direction": "higher",
+          "why": "size of the market"
+        }
+      ],
+      "exclude": [
+        "Public enterprises and administration",
+        "NGOs and international organisations"
+      ]
+    }
+  }
+}

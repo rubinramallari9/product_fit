@@ -1,0 +1,143 @@
+{
+  "id": "consumer_loan",
+  "name": "Kredi konsumatore (consumer loan)",
+  "description": "Example profile. The loan terms and the payment limit are placeholders: replace them with the bank's real product terms and credit policy.",
+  "loan": {
+    "amount": 500000,
+    "down_payment_pct": 0,
+    "annual_rate_pct": 11.0,
+    "term_months": 36,
+    "max_payment_to_income_pct": 40
+  },
+  "eligibility": {
+    "age_min": 21,
+    "age_max_at_maturity": 75
+  },
+  "defaults": [
+    "retail"
+  ],
+  "dimensions": {
+    "age_band": {
+      "weight_in_joint": 0.5,
+      "criteria": [
+        {
+          "indicator": "population",
+          "weight": 0.2,
+          "direction": "higher",
+          "why": "size of the market"
+        },
+        {
+          "indicator": "employment_rate",
+          "weight": 0.25,
+          "direction": "higher",
+          "why": "steady income to repay"
+        },
+        {
+          "indicator": "headship_rate",
+          "weight": 0.15,
+          "direction": "higher",
+          "why": "manages the household budget"
+        },
+        {
+          "indicator": "internet_users_share",
+          "weight": 0.1,
+          "direction": "higher",
+          "why": "can apply online"
+        },
+        {
+          "indicator": "unemployment_rate",
+          "weight": 0.15,
+          "direction": "lower",
+          "why": "repayment risk"
+        },
+        {
+          "indicator": "poverty_risk",
+          "weight": 0.15,
+          "direction": "lower",
+          "why": "repayment risk"
+        }
+      ]
+    },
+    "qark": {
+      "weight_in_joint": 0.5,
+      "income_indicator": "household_consumption",
+      "criteria": [
+        {
+          "indicator": "population",
+          "weight": 0.25,
+          "direction": "higher",
+          "why": "size of the market"
+        },
+        {
+          "indicator": "household_consumption",
+          "weight": 0.3,
+          "direction": "higher",
+          "why": "household spending capacity"
+        },
+        {
+          "indicator": "gdp_per_capita",
+          "weight": 0.25,
+          "direction": "higher",
+          "why": "local income level"
+        },
+        {
+          "indicator": "enterprises_per_1000",
+          "weight": 0.2,
+          "direction": "higher",
+          "why": "local jobs and businesses"
+        }
+      ]
+    },
+    "gender": {
+      "income_indicator": "avg_gross_wage",
+      "criteria": [
+        {
+          "indicator": "employment_rate",
+          "weight": 0.3,
+          "direction": "higher",
+          "why": "steady income"
+        },
+        {
+          "indicator": "avg_gross_wage",
+          "weight": 0.3,
+          "direction": "higher",
+          "why": "ability to pay"
+        },
+        {
+          "indicator": "borrowers_per_100_adults",
+          "weight": 0.2,
+          "direction": "higher",
+          "why": "already uses bank credit"
+        },
+        {
+          "indicator": "unemployment_rate",
+          "weight": 0.2,
+          "direction": "lower",
+          "why": "repayment risk"
+        }
+      ]
+    },
+    "occupation": {
+      "income_indicator": "avg_gross_wage",
+      "criteria": [
+        {
+          "indicator": "avg_gross_wage",
+          "weight": 1,
+          "direction": "higher",
+          "why": "ability to pay"
+        }
+      ]
+    },
+    "household_type": {
+      "income_indicator": "household_consumption",
+      "criteria": [
+        {
+          "indicator": "household_consumption",
+          "weight": 1,
+          "direction": "higher",
+          "why": "household spending capacity"
+        }
+      ]
+    }
+  }
+}

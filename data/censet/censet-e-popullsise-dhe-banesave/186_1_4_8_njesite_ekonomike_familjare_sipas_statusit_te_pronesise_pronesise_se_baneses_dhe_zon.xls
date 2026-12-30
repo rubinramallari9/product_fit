@@ -1,0 +1,2446 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>insteto</LastAuthor>
+  <Created>2013-05-17T14:06:47Z</Created>
+  <LastSaved>2013-05-22T10:23:07Z</LastSaved>
+  <Version>11.9999</Version>
+ </DocumentProperties>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>10005</WindowHeight>
+  <WindowWidth>10005</WindowWidth>
+  <WindowTopX>120</WindowTopX>
+  <WindowTopY>135</WindowTopY>
+  <TabRatio>979</TabRatio>
+  <ActiveSheet>11</ActiveSheet>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:Family="Swiss" ss:Size="11" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s16" ss:Name="Comma">
+   <NumberFormat ss:Format="_(* #,##0.00_);_(* \(#,##0.00\);_(* &quot;-&quot;??_);_(@_)"/>
+  </Style>
+  <Style ss:ID="m37759096">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37759106">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37759616">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37759626">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37776124">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37776134">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37780420">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37780430">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37784528">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37784538">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37788652">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37788662">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37792844">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37792854">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37797216">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37797226">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37801512">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37801522">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37805808">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37805818">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37810104">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37810114">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37813376">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37813386">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s58">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s59">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s64">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s66">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s69">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s70">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s80">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s87">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s88">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat ss:Format="#,##0"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s89" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat ss:Format="#,##0"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s91">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat ss:Format="#,##0"/>
+   <Protection/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="BERAT">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="20" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s64" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s64" ss:Width="252"/>
+   <Column ss:StyleID="s64" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Njësitë Ekonomike Familjare sipas statusit të pronësisë, pronësisë së banesës dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Private households by tenure status, ownership of occupied dwelling and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s59">
+    <Cell><Data ss:Type="String">BERAT</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m37759096"><Data ss:Type="String">Statusi i pronësisë dhe pronësia e banesës                                                                                    Tenure status and ownership of occupied dwelling</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m37759106"><Data ss:Type="String">Zona urbane dhe rurale                                                                          Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Rurale                                                           Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">38493</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">19023</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">19470</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Pronar ose në proces të marrjes së aktit ligjor                                                                   Owning or in process of acquiring legal act</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">36698</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">17573</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">19125</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Qiramarres, ku pronari eshte:                                                               Renting dwelling where the owner is</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1053</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">936</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">117</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave State</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">84</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">81</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik Private person</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">880</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">789</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">91</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private Private company</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">37</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">35</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">12</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër Other</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">40</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">26</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">14</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Jeton falas ku pronar është:                                                         Living free of rent in dwelling, where the owner is:</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">742</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">514</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">228</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave  State</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">57</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">52</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">5</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik  Private person</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">594</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">409</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">185</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private  Private company</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar  Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">18</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">15</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër  Other</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">66</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">32</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">34</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>6</ActiveRow>
+     <ActiveCol>1</ActiveCol>
+     <RangeSelection>R7C2:R20C4</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="DIBER">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="20" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s64" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s64" ss:Width="252"/>
+   <Column ss:StyleID="s64" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Njësitë Ekonomike Familjare sipas statusit të pronësisë, pronësisë së banesës dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Private households by tenure status, ownership of occupied dwelling and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s59">
+    <Cell><Data ss:Type="String">DIBER</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m37759616"><Data ss:Type="String">Statusi i pronësisë dhe pronësia e banesës                                                               Tenure status and ownership of occupied dwelling</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m37759626"><Data ss:Type="String">Zona urbane dhe rurale                                              Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Rurale                                                          Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">29573</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">8631</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">20942</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.75">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Pronar ose në proces të marrjes së aktit ligjor                                              Owning or in process of acquiring legal act</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">26813</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">7798</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">19015</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Qiramarres, ku pronari eshte:                                         Renting dwelling where the owner is</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">798</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">576</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">222</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">Enti shtetëror i banesave &#10;State</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">36</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">33</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">Person fizik &#10;Private person</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">672</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">515</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">157</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">Kompani private &#10;Private company</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">0</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">Ish-pronar &#10;Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">54</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">23</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">31</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">Tjetër &#10;Other</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">36</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">31</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Jeton falas ku pronar është:                                                                 Living free of rent in dwelling, where the owner is:</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1962</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">257</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1705</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave  State</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">62</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">52</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">10</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik  Private person</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1303</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">127</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1176</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private  Private company</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar  Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">426</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">12</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">414</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër  Other</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">164</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">62</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">102</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>6</ActiveRow>
+     <ActiveCol>1</ActiveCol>
+     <RangeSelection>R7C2:R20C4</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="DURRES">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="21" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s64" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s64" ss:Width="252"/>
+   <Column ss:StyleID="s64" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Njësitë Ekonomike Familjare sipas statusit të pronësisë, pronësisë së banesës dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Private households by tenure status, ownership of occupied dwelling and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s59">
+    <Cell><Data ss:Type="String">DURRES</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m37776124"><Data ss:Type="String">Statusi i pronësisë dhe pronësia e banesës                                                                                 Tenure status and ownership of occupied dwelling</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m37776134"><Data ss:Type="String">Zona urbane dhe rurale                                                                           Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Rurale                                                             Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">66650</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">50869</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">15781</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Pronar ose në proces të marrjes së aktit ligjor                                                            Owning or in process of acquiring legal act</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">60918</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">46453</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">14465</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Qiramarres, ku pronari eshte:                                                              Renting dwelling where the owner is</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3361</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3166</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">195</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave State</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">253</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">248</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">5</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik Private person</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2691</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2536</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">155</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private Private company</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">50</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">49</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">182</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">179</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër Other</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">185</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">154</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">31</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Jeton falas ku pronar është:                                                       Living free of rent in dwelling, where the owner is:</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2371</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1250</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1121</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave  State</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">125</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">113</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">12</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik  Private person</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1704</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">816</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">888</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private  Private company</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">38</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">33</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">5</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar  Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">145</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">134</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">11</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër  Other</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">359</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">154</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">205</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s87"/>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>28</ActiveRow>
+     <ActiveCol>1</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="ELBASAN">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="20" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s64" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s64" ss:Width="252"/>
+   <Column ss:StyleID="s64" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Njësitë Ekonomike Familjare sipas statusit të pronësisë, pronësisë së banesës dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Private households by tenure status, ownership of occupied dwelling and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s59">
+    <Cell><Data ss:Type="String">ELBASAN</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m37780420"><Data ss:Type="String">Statusi i pronësisë dhe pronësia e banesës                                                                     Tenure status and ownership of occupied dwelling</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m37780430"><Data ss:Type="String">Zona urbane dhe rurale                                                                  Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Rurale                                    Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">73044</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">31564</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">41480</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Pronar ose në proces të marrjes së aktit ligjor                                                              Owning or in process of acquiring legal act</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">68044</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">28806</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">39238</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Qiramarres, ku pronari eshte:                                                                   Renting dwelling where the owner is</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2368</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2096</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">272</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave State</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">158</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">140</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">18</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik Private person</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2081</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1853</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">228</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private Private company</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">27</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">27</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="String">-</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">27</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">24</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër Other</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">75</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">52</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">23</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Jeton falas ku pronar është:                                                                       Living free of rent in dwelling, where the owner is:</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2632</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">662</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1970</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave  State</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">268</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">115</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">153</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik  Private person</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1825</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">463</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1362</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private  Private company</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">39</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">38</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar  Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">45</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">11</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">34</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër  Other</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">455</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">72</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">383</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>19</ActiveRow>
+     <ActiveCol>7</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="FIER">
+  <Table ss:ExpandedColumnCount="48" ss:ExpandedRowCount="20" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s64" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s64" ss:Width="252"/>
+   <Column ss:StyleID="s64" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Njësitë Ekonomike Familjare sipas statusit të pronësisë, pronësisë së banesës dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Private households by tenure status, ownership of occupied dwelling and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s59">
+    <Cell><Data ss:Type="String">FIER</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m37784528"><Data ss:Type="String">Statusi i pronësisë dhe pronësia e banesës                                                                            Tenure status and ownership of occupied dwelling</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m37784538"><Data ss:Type="String">Zona urbane dhe rurale                                                               Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Rurale                                                                        Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">82074</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">35149</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">46925</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Pronar ose në proces të marrjes së aktit ligjor                                                             Owning or in process of acquiring legal act</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">76063</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">32091</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">43972</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Qiramarres, ku pronari eshte:                                                            Renting dwelling where the owner is</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2570</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2296</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">274</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave State</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">82</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">74</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik Private person</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2323</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2076</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">247</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private Private company</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">45</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">45</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="String">-</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">16</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">11</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">5</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër Other</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">104</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">90</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">14</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Jeton falas ku pronar është:                                                         Living free of rent in dwelling, where the owner is:</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3441</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">762</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2679</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave  State</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">112</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">33</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">79</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik  Private person</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2911</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">513</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2398</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private  Private company</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar  Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">17</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">8</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">9</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër  Other</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">394</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">204</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">190</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>30</ActiveRow>
+     <ActiveCol>31</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="GJIROKASTER">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="20" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s64" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s64" ss:Width="252"/>
+   <Column ss:StyleID="s64" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Njësitë Ekonomike Familjare sipas statusit të pronësisë, pronësisë së banesës dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Private households by tenure status, ownership of occupied dwelling and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s59">
+    <Cell><Data ss:Type="String">GJIROKASTER</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m37788652"><Data ss:Type="String">Statusi i pronësisë dhe pronësia e banesës                                                                                         Tenure status and ownership of occupied dwelling</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m37788662"><Data ss:Type="String">Zona urbane dhe rurale                                                                          Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Rurale                                                                   Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">21287</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">11269</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">10018</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Pronar ose në proces të marrjes së aktit ligjor                                                          Owning or in process of acquiring legal act</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">19688</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">10138</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">9550</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Qiramarres, ku pronari eshte:                                                          Renting dwelling where the owner is</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1022</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">900</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">122</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave State</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">28</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">24</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">4</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik Private person</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">937</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">833</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">104</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private Private company</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">11</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">10</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">10</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">8</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër Other</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">36</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">25</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">11</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Jeton falas ku pronar është:                                                                        Living free of rent in dwelling, where the owner is:</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">577</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">231</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">346</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave  State</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">29</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">15</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">14</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik  Private person</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">385</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">168</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">217</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private  Private company</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar  Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">11</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">4</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër  Other</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">149</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">40</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">109</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>25</ActiveRow>
+     <ActiveCol>6</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="KORÇE">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="20" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s64" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s64" ss:Width="252"/>
+   <Column ss:StyleID="s64" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Njësitë Ekonomike Familjare sipas statusit të pronësisë, pronësisë së banesës dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Private households by tenure status, ownership of occupied dwelling and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s59">
+    <Cell><Data ss:Type="String">KORCE</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m37792844"><Data ss:Type="String">Statusi i pronësisë dhe pronësia e banesës                                                                            Tenure status and ownership of occupied dwelling</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m37792854"><Data ss:Type="String">Zona urbane dhe rurale                                                                                Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Rurale                                                 Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">60171</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">26178</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">33993</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Pronar ose në proces të marrjes së aktit ligjor                                                              Owning or in process of acquiring legal act</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">56342</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">23488</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">32854</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Qiramarres, ku pronari eshte:                                                        Renting dwelling where the owner is</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2046</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1811</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">235</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave State</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">225</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">214</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">11</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik Private person</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1675</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1485</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">190</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private Private company</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">35</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">33</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">46</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">34</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">12</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër Other</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">65</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">45</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">20</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Jeton falas ku pronar është:                                                Living free of rent in dwelling, where the owner is:</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1783</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">879</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">904</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave  State</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">146</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">114</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">32</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik  Private person</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1321</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">586</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">735</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private  Private company</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">12</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">11</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar  Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">78</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">53</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">25</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër  Other</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">226</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">115</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">111</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>4</ActiveRow>
+     <ActiveCol>6</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="KUKES">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="19" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s64" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s64" ss:Width="252"/>
+   <Column ss:StyleID="s64" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Njësitë Ekonomike Familjare sipas statusit të pronësisë, pronësisë së banesës dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Private households by tenure status, ownership of occupied dwelling and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s59">
+    <Cell><Data ss:Type="String">KUKES</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m37797216"><Data ss:Type="String">Statusi i pronësisë dhe pronësia e banesës                                                                 Tenure status and ownership of occupied dwelling</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m37797226"><Data ss:Type="String">Zona urbane dhe rurale                                           Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Rurale                                      Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">17126</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">6416</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">10710</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Pronar ose në proces të marrjes së aktit ligjor                                                                      Owning or in process of acquiring legal act</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">14959</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">5686</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">9273</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Qiramarres, ku pronari eshte:                                                             Renting dwelling where the owner is</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">677</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">509</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">168</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave State</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">28</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">25</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik Private person</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">577</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">454</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">123</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">28</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">16</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">12</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër Other</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">44</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">14</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">30</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Jeton falas ku pronar është:                                                            Living free of rent in dwelling, where the owner is:</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1490</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">221</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1269</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave  State</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">32</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">21</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">11</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik  Private person</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1062</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">157</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">905</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private  Private company</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">39</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="String">-</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">39</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar  Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">136</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">14</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">122</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër  Other</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">221</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">29</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">192</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>27</ActiveRow>
+     <ActiveCol>5</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="LEZHE">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="20" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s64" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s64" ss:Width="252"/>
+   <Column ss:StyleID="s64" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Njësitë Ekonomike Familjare sipas statusit të pronësisë, pronësisë së banesës dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Private households by tenure status, ownership of occupied dwelling and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s59">
+    <Cell><Data ss:Type="String">LEZHE</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m37801512"><Data ss:Type="String">Statusi i pronësisë dhe pronësia e banesës                                                                              Tenure status and ownership of occupied dwelling</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m37801522"><Data ss:Type="String">Zona urbane dhe rurale                                                      Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Rurale                                                           Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">32236</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">17924</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">14312</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Pronar ose në proces të marrjes së aktit ligjor                                                               Owning or in process of acquiring legal act</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">28715</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">15636</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">13079</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Qiramarres, ku pronari eshte:                                                    Renting dwelling where the owner is</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1721</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1537</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">184</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave State</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">105</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">94</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">11</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik Private person</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1474</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1324</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">150</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private Private company</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">20</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">19</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">48</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">45</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër Other</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">74</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">55</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">19</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Jeton falas ku pronar është:                                                                   Living free of rent in dwelling, where the owner is:</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1800</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">751</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1049</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave  State</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">115</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">87</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">28</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik  Private person</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1296</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">494</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">802</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private  Private company</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">9</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="String">-</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">9</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar  Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">71</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">36</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">35</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër  Other</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">309</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">134</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">175</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>26</ActiveRow>
+     <ActiveCol>10</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="SHKODER">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="20" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s64" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s64" ss:Width="252"/>
+   <Column ss:StyleID="s64" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Njësitë Ekonomike Familjare sipas statusit të pronësisë, pronësisë së banesës dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Private households by tenure status, ownership of occupied dwelling and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s59">
+    <Cell><Data ss:Type="String">SHKODER</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m37805808"><Data ss:Type="String">Statusi i pronësisë dhe pronësia e banesës                                                                Tenure status and ownership of occupied dwelling</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m37805818"><Data ss:Type="String">Zona urbane dhe rurale                                                           Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Rurale                                           Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">54429</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">25718</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">28711</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Pronar ose në proces të marrjes së aktit ligjor                                                           Owning or in process of acquiring legal act</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">48027</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">22923</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">25104</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Qiramarres, ku pronari eshte:                                                                     Renting dwelling where the owner is</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1618</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1418</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">200</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave State</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">96</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">92</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">4</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik Private person</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1356</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1202</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">154</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private Private company</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">20</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">18</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">55</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">45</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">10</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër Other</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">91</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">61</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">30</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Jeton falas ku pronar është:                                                                Living free of rent in dwelling, where the owner is:</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">4784</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1377</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3407</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave  State</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">156</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">106</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">50</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik  Private person</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3001</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1041</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1960</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private  Private company</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">28</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">26</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar  Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">363</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">89</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">274</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër  Other</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1236</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">139</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1097</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>20</ActiveRow>
+     <ActiveCol>6</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="TIRANE">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="20" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s64" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s64" ss:Width="252"/>
+   <Column ss:StyleID="s64" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Njësitë Ekonomike Familjare sipas statusit të pronësisë, pronësisë së banesës dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Private households by tenure status, ownership of occupied dwelling and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s59">
+    <Cell><Data ss:Type="String">TIRANE</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m37810104"><Data ss:Type="String">Statusi i pronësisë dhe pronësia e banesës                                                                                Tenure status and ownership of occupied dwelling</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m37810114"><Data ss:Type="String">Zona urbane dhe rurale                                                   Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Rurale                                               Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">196218</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">143048</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">53170</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Pronar ose në proces të marrjes së aktit ligjor                                                                                  Owning or in process of acquiring legal act</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">170229</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">122746</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">47483</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Qiramarres, ku pronari eshte:                                                                                    Renting dwelling where the owner is</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">19761</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">16607</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">3154</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave State</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">780</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">723</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">57</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik Private person</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">17703</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">14957</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">2746</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private Private company</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">468</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">239</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">229</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">301</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">267</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">34</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër Other</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">509</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">421</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">88</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Jeton falas ku pronar është:                                                                        Living free of rent in dwelling, where the owner is:</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">6228</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">3695</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">2533</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave  State</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">348</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">279</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">69</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik  Private person</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">4585</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">2797</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">1788</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private  Private company</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">38</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">25</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">13</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar  Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">185</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">172</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">13</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">Tjetër  Other</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">1072</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">422</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="Number">650</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>15</ActiveRow>
+     <ActiveCol>11</ActiveCol>
+     <RangeSelection>R16C12:R17C12</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="VLORE">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="20" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s64" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s64" ss:Width="252"/>
+   <Column ss:StyleID="s64" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Njësitë Ekonomike Familjare sipas statusit të pronësisë, pronësisë së banesës dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s58">
+    <Cell><Data ss:Type="String">1.4.8 Private households by tenure status, ownership of occupied dwelling and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s59">
+    <Cell><Data ss:Type="String">VLORE</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m37813376"><Data ss:Type="String">Statusi i pronësisë dhe pronësia e banesës                                                                          Tenure status and ownership of occupied dwelling</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m37813386"><Data ss:Type="String">Zona urbane dhe rurale                                                        Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Rurale                                                 Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">50961</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">33520</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">17441</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Pronar ose në proces të marrjes së aktit ligjor                                                          Owning or in process of acquiring legal act</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">45136</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">28853</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">16283</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Qiramarres, ku pronari eshte:                                                                               Renting dwelling where the owner is</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3824</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3521</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">303</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave State</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">164</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">153</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">11</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik Private person</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3438</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3174</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">264</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private Private company</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">70</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">66</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">4</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">60</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">57</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër Other</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">92</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">71</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">21</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Jeton falas ku pronar është:                                                                          Living free of rent in dwelling, where the owner is:</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">2001</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1146</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">855</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Enti shtetëror i banesave  State</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">83</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">72</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">11</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Person fizik  Private person</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">1658</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">922</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">736</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Kompani private  Private company</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">45</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">21</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">24</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Ish-pronar  Ex-owner</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">94</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">67</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">27</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Tjetër  Other</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">121</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">64</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="Number">57</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>16</ActiveRow>
+     <ActiveCol>5</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <ss:DocumentProperties xmlns="urn:schemas-microsoft-com:office">
+   <ss:Author>usersas1</ss:Author>
+   <ss:LastAuthor>usersas1</ss:LastAuthor>
+   <ss:Created>2013-04-30T13:02:37</ss:Created>
+   <ss:LastSaved>2013-04-30T13:02:37</ss:LastSaved>
+   <ss:Company>SAS Institute Inc. http://www.sas.com</ss:Company>
+   <ss:Version>9.03.01M0P06072011</ss:Version>
+  </ss:DocumentProperties>
+</Workbook>

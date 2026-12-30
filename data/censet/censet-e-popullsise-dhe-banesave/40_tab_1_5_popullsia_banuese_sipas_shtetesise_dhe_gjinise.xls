@@ -1,0 +1,2368 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>12225</WindowHeight>
+  <WindowWidth>28800</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <ActiveSheet>11</ActiveSheet>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:Family="Swiss" ss:Size="11" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s16" ss:Name="Comma">
+   <NumberFormat ss:Format="_-* #,##0.00_-;\-* #,##0.00_-;_-* &quot;-&quot;??_-;_-@_-"/>
+  </Style>
+  <Style ss:ID="m1998125673792">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998125673812">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998125696464">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998125696484">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998125690432">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998125690452">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998125685856">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998125685876">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998125697504">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998125697524">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998124704960">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998124704980">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998124693520">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998124693540">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998125533760">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998125533780">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998125532512">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998125532532">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998124968128">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998124968148">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998123764800">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998123764820">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998175150080">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="m1998175150100">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s62">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:Family="Swiss" ss:Size="11" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s63">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="13"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s64">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="13"
+    ss:Color="#000000" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s65">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s66">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s76">
+   <Alignment ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s78" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Color="#000000"
+    ss:Bold="1"/>
+   <NumberFormat ss:Format="_-* #,##0_-;\-* #,##0_-;_-* &quot;-&quot;??_-;_-@_-"/>
+  </Style>
+  <Style ss:ID="s79" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Color="#000000"/>
+   <NumberFormat ss:Format="_-* #,##0_-;\-* #,##0_-;_-* &quot;-&quot;??_-;_-@_-"/>
+  </Style>
+  <Style ss:ID="s80">
+   <Alignment ss:Vertical="Center"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="9"
+    ss:Color="#000000" ss:Bold="1" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s81">
+   <Alignment ss:Vertical="Center"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="9"
+    ss:Color="#000000" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Berat">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="23" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="177"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.5 Popullsia banuese sipas shtetësisë dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by citizenship and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Berat </Font></B><Font
+       html:Color="#000000">| </Font><I><Font html:Color="#000000">Prefecture Berat</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1998125673792"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetësia &#10;</Font></B><I><Font
+        html:Color="#000000">Country of citizenship</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m1998125673812"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj </Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra </Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">140956</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">69842</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">71114</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shqipëri &#10;</Font></B><I><Font
+        html:Color="#000000">Albania</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">140639</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">69697</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">70942</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Francë &#10;</Font></B><I><Font
+        html:Color="#000000">France</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">45</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">24</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">21</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjermani &#10;</Font></B><I><Font
+        html:Color="#000000">Germany</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Greqi &#10;</Font></B><I><Font
+        html:Color="#000000">Greece</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">89</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">36</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">53</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Itali &#10;</Font></B><I><Font
+        html:Color="#000000">Italy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">46</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">20</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">26</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Maqedoni e Veriut &#10;</Font></B><I><Font
+        html:Color="#000000">North Macedonia</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mbretëri e Bashkuar &#10;</Font></B><I><Font
+        html:Color="#000000">United Kingdom</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetet e Bashkuara të Amerikës &#10;</Font></B><I><Font
+        html:Color="#000000">United States of America</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">10</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kosovë &#10;</Font></B><I><Font
+        html:Color="#000000">Kosovo</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">22</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15</Data></Cell>
+   </Row>
+   <Row ss:Height="30">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtet tjetër</Font></B><I><Font
+        html:Color="#000000"> &#10;Other country</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">73</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">36</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">37</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pa shtetësi &#10;</Font></B><I><Font
+        html:Color="#000000">Stateless</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+   </Row>
+   <Row ss:Index="22" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"/>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Diber">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="23" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="177"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.5 Popullsia banuese sipas shtetësisë dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by citizenship and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Dibër</Font></B><Font
+       html:Color="#000000"> | </Font><I><Font html:Color="#000000">Prefecture Dibër</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1998125696464"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetësia &#10;</Font></B><I><Font
+        html:Color="#000000">Country of citizenship</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m1998125696484"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj </Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra </Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">107178</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">54051</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">53127</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shqipëri &#10;</Font></B><I><Font
+        html:Color="#000000">Albania</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">106975</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">53972</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">53003</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Francë &#10;</Font></B><I><Font
+        html:Color="#000000">France</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">29</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">17</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjermani &#10;</Font></B><I><Font
+        html:Color="#000000">Germany</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Greqi &#10;</Font></B><I><Font
+        html:Color="#000000">Greece</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">57</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">26</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">31</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Itali &#10;</Font></B><I><Font
+        html:Color="#000000">Italy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">30</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">13</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">17</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Maqedoni e Veriut &#10;</Font></B><I><Font
+        html:Color="#000000">North Macedonia</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">18</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">13</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mbretëri e Bashkuar &#10;</Font></B><I><Font
+        html:Color="#000000">United Kingdom</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetet e Bashkuara të Amerikës &#10;</Font></B><I><Font
+        html:Color="#000000">United States of America</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kosovë &#10;</Font></B><I><Font
+        html:Color="#000000">Kosovo</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11</Data></Cell>
+   </Row>
+   <Row ss:Height="30">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtet tjetër</Font></B><I><Font
+        html:Color="#000000"> &#10;Other country</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">37</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">16</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">21</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pa shtetësi &#10;</Font></B><I><Font
+        html:Color="#000000">Stateless</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+   </Row>
+   <Row ss:Index="22" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">Shënim ( .. nënkupton se nuk ka vlera)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><I><Font html:Color="#000000">Note (..</Font><Font
+        html:Face="Calibri" x:Family="Roman" html:Color="#000000"> </Font><Font
+        html:Color="#000000">implies that there are no values)</Font></I></ss:Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Durres">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="23" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="177"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.5 Popullsia banuese sipas shtetësisë dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by citizenship and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Durrës</Font></B><Font
+       html:Color="#000000"> | </Font><I><Font html:Color="#000000">Prefecture Durrës</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1998125690432"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetësia &#10;</Font></B><I><Font
+        html:Color="#000000">Country of citizenship</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m1998125690452"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj </Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra </Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">226863</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">113856</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">113007</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shqipëri &#10;</Font></B><I><Font
+        html:Color="#000000">Albania</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">223215</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">111460</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">111755</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Francë &#10;</Font></B><I><Font
+        html:Color="#000000">France</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">62</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">33</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">29</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjermani &#10;</Font></B><I><Font
+        html:Color="#000000">Germany</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">32</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">18</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">14</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Greqi &#10;</Font></B><I><Font
+        html:Color="#000000">Greece</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">147</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">76</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">71</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Itali &#10;</Font></B><I><Font
+        html:Color="#000000">Italy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">413</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">233</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">180</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Maqedoni e Veriut &#10;</Font></B><I><Font
+        html:Color="#000000">North Macedonia</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">36</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">21</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mbretëri e Bashkuar &#10;</Font></B><I><Font
+        html:Color="#000000">United Kingdom</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">20</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">10</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">10</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetet e Bashkuara të Amerikës &#10;</Font></B><I><Font
+        html:Color="#000000">United States of America</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">42</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">16</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">26</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kosovë &#10;</Font></B><I><Font
+        html:Color="#000000">Kosovo</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">101</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">47</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">54</Data></Cell>
+   </Row>
+   <Row ss:Height="30">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtet tjetër</Font></B><I><Font
+        html:Color="#000000"> &#10;Other country</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2777</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1929</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">848</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pa shtetësi &#10;</Font></B><I><Font
+        html:Color="#000000">Stateless</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">18</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">13</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+   </Row>
+   <Row ss:Index="22" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"/>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Elbasan">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="23" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="177"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.5 Popullsia banuese sipas shtetësisë dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by citizenship and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Elbasan</Font></B><Font
+       html:Color="#000000"> | </Font><I><Font html:Color="#000000">Prefecture Elbasan</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1998125685856"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetësia &#10;</Font></B><I><Font
+        html:Color="#000000">Country of citizenship</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m1998125685876"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj </Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra </Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">232580</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">116575</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">116005</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shqipëri &#10;</Font></B><I><Font
+        html:Color="#000000">Albania</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">232109</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">116337</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">115772</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Francë &#10;</Font></B><I><Font
+        html:Color="#000000">France</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">47</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">27</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">20</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjermani &#10;</Font></B><I><Font
+        html:Color="#000000">Germany</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">21</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">14</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Greqi &#10;</Font></B><I><Font
+        html:Color="#000000">Greece</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">113</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">53</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">60</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Itali &#10;</Font></B><I><Font
+        html:Color="#000000">Italy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">62</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">33</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">29</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Maqedoni e Veriut &#10;</Font></B><I><Font
+        html:Color="#000000">North Macedonia</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">23</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mbretëri e Bashkuar &#10;</Font></B><I><Font
+        html:Color="#000000">United Kingdom</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetet e Bashkuara të Amerikës &#10;</Font></B><I><Font
+        html:Color="#000000">United States of America</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">24</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kosovë &#10;</Font></B><I><Font
+        html:Color="#000000">Kosovo</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">30</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">16</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">14</Data></Cell>
+   </Row>
+   <Row ss:Height="30">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtet tjetër</Font></B><I><Font
+        html:Color="#000000"> &#10;Other country</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">131</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">70</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">61</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pa shtetësi &#10;</Font></B><I><Font
+        html:Color="#000000">Stateless</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3</Data></Cell>
+   </Row>
+   <Row ss:Index="22" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"/>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Fier">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="23" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="177"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.5 Popullsia banuese sipas shtetësisë dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by citizenship and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Fier </Font></B><Font
+       html:Color="#000000">|</Font><I><Font html:Color="#000000"> Prefecture Fier</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1998125697504"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetësia &#10;</Font></B><I><Font
+        html:Color="#000000">Country of citizenship</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m1998125697524"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj </Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra </Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">240377</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">120780</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">119597</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shqipëri &#10;</Font></B><I><Font
+        html:Color="#000000">Albania</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">239800</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">120470</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">119330</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Francë &#10;</Font></B><I><Font
+        html:Color="#000000">France</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">64</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">33</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">31</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjermani &#10;</Font></B><I><Font
+        html:Color="#000000">Germany</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">17</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Greqi &#10;</Font></B><I><Font
+        html:Color="#000000">Greece</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">172</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">87</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">85</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Itali &#10;</Font></B><I><Font
+        html:Color="#000000">Italy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">117</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">66</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">51</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Maqedoni e Veriut &#10;</Font></B><I><Font
+        html:Color="#000000">North Macedonia</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">14</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">10</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mbretëri e Bashkuar &#10;</Font></B><I><Font
+        html:Color="#000000">United Kingdom</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetet e Bashkuara të Amerikës &#10;</Font></B><I><Font
+        html:Color="#000000">United States of America</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">25</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">19</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kosovë &#10;</Font></B><I><Font
+        html:Color="#000000">Kosovo</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">41</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">18</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">23</Data></Cell>
+   </Row>
+   <Row ss:Height="30">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtet tjetër</Font></B><I><Font
+        html:Color="#000000"> &#10;Other country</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">105</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">55</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">50</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pa shtetësi &#10;</Font></B><I><Font
+        html:Color="#000000">Stateless</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">10</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+   </Row>
+   <Row ss:Index="22" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"/>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Gjirokaster">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="23" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="177"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.5 Popullsia banuese sipas shtetësisë dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by citizenship and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Gjirokastër |</Font></B><Font
+       html:Color="#000000"> </Font><I><Font html:Color="#000000">Prefecture Gjirokastër</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1998124704960"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetësia &#10;</Font></B><I><Font
+        html:Color="#000000">Country of citizenship</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m1998124704980"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj </Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra </Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">60013</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">30233</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">29780</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shqipëri &#10;</Font></B><I><Font
+        html:Color="#000000">Albania</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">58941</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">29697</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">29244</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Francë &#10;</Font></B><I><Font
+        html:Color="#000000">France</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">19</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">13</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjermani &#10;</Font></B><I><Font
+        html:Color="#000000">Germany</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Greqi &#10;</Font></B><I><Font
+        html:Color="#000000">Greece</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">995</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">495</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">500</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Itali &#10;</Font></B><I><Font
+        html:Color="#000000">Italy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">13</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Maqedoni e Veriut &#10;</Font></B><I><Font
+        html:Color="#000000">North Macedonia</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mbretëri e Bashkuar &#10;</Font></B><I><Font
+        html:Color="#000000">United Kingdom</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetet e Bashkuara të Amerikës &#10;</Font></B><I><Font
+        html:Color="#000000">United States of America</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kosovë &#10;</Font></B><I><Font
+        html:Color="#000000">Kosovo</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3</Data></Cell>
+   </Row>
+   <Row ss:Height="30">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtet tjetër</Font></B><I><Font
+        html:Color="#000000"> &#10;Other country</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">17</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pa shtetësi &#10;</Font></B><I><Font
+        html:Color="#000000">Stateless</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:Index="22" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">Shënim ( .. nënkupton se nuk ka vlera)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><I><Font html:Color="#000000">Note (..</Font><Font
+        html:Face="Calibri" x:Family="Roman" html:Color="#000000"> </Font><Font
+        html:Color="#000000">implies that there are no values)</Font></I></ss:Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Korce">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="23" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="177"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.5 Popullsia banuese sipas shtetësisë dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by citizenship and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Korçë |</Font></B><Font
+       html:Color="#000000"> </Font><I><Font html:Color="#000000">Prefecture Korçë</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1998124693520"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetësia &#10;</Font></B><I><Font
+        html:Color="#000000">Country of citizenship</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m1998124693540"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj </Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra </Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">173091</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">87295</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">85796</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shqipëri &#10;</Font></B><I><Font
+        html:Color="#000000">Albania</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">172504</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">87010</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">85494</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Francë &#10;</Font></B><I><Font
+        html:Color="#000000">France</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">53</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">22</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">31</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjermani &#10;</Font></B><I><Font
+        html:Color="#000000">Germany</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">17</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Greqi &#10;</Font></B><I><Font
+        html:Color="#000000">Greece</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">239</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">111</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">128</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Itali &#10;</Font></B><I><Font
+        html:Color="#000000">Italy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">36</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">20</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">16</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Maqedoni e Veriut &#10;</Font></B><I><Font
+        html:Color="#000000">North Macedonia</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">64</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">31</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">33</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mbretëri e Bashkuar &#10;</Font></B><I><Font
+        html:Color="#000000">United Kingdom</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetet e Bashkuara të Amerikës &#10;</Font></B><I><Font
+        html:Color="#000000">United States of America</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">60</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">34</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">26</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kosovë &#10;</Font></B><I><Font
+        html:Color="#000000">Kosovo</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">23</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11</Data></Cell>
+   </Row>
+   <Row ss:Height="30">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtet tjetër</Font></B><I><Font
+        html:Color="#000000"> &#10;Other country</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">81</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">37</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">44</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pa shtetësi &#10;</Font></B><I><Font
+        html:Color="#000000">Stateless</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2</Data></Cell>
+   </Row>
+   <Row ss:Index="22" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"/>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Kukes">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="23" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="177"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.5 Popullsia banuese sipas shtetësisë dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by citizenship and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Kukës |</Font></B><Font
+       html:Color="#000000"> </Font><I><Font html:Color="#000000">Prefecture Kukës</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1998125533760"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetësia &#10;</Font></B><I><Font
+        html:Color="#000000">Country of citizenship</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m1998125533780"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj </Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra </Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">61998</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">31121</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">30877</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shqipëri &#10;</Font></B><I><Font
+        html:Color="#000000">Albania</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">61848</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">31051</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">30797</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Francë &#10;</Font></B><I><Font
+        html:Color="#000000">France</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">19</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjermani &#10;</Font></B><I><Font
+        html:Color="#000000">Germany</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Greqi &#10;</Font></B><I><Font
+        html:Color="#000000">Greece</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">..</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Itali &#10;</Font></B><I><Font
+        html:Color="#000000">Italy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">16</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Maqedoni e Veriut &#10;</Font></B><I><Font
+        html:Color="#000000">North Macedonia</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mbretëri e Bashkuar &#10;</Font></B><I><Font
+        html:Color="#000000">United Kingdom</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">14</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetet e Bashkuara të Amerikës &#10;</Font></B><I><Font
+        html:Color="#000000">United States of America</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kosovë &#10;</Font></B><I><Font
+        html:Color="#000000">Kosovo</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">52</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">23</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">29</Data></Cell>
+   </Row>
+   <Row ss:Height="30">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtet tjetër</Font></B><I><Font
+        html:Color="#000000"> &#10;Other country</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">22</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pa shtetësi &#10;</Font></B><I><Font
+        html:Color="#000000">Stateless</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2</Data></Cell>
+   </Row>
+   <Row ss:Index="22" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">Shënim ( .. nënkupton se nuk ka vlera)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><I><Font html:Color="#000000">Note (..</Font><Font
+        html:Face="Calibri" x:Family="Roman" html:Color="#000000"> </Font><Font
+        html:Color="#000000">implies that there are no values)</Font></I></ss:Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Lezhe">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="23" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="177"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.5 Popullsia banuese sipas shtetësisë dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by citizenship and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Lezhë |</Font></B><Font
+       html:Color="#000000"> </Font><I><Font html:Color="#000000">Prefecture Lezhë</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1998125532512"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetësia &#10;</Font></B><I><Font
+        html:Color="#000000">Country of citizenship</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m1998125532532"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj </Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra </Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">99384</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">49665</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">49719</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shqipëri &#10;</Font></B><I><Font
+        html:Color="#000000">Albania</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">98805</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">49387</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">49418</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Francë &#10;</Font></B><I><Font
+        html:Color="#000000">France</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">38</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">16</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">22</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjermani &#10;</Font></B><I><Font
+        html:Color="#000000">Germany</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Greqi &#10;</Font></B><I><Font
+        html:Color="#000000">Greece</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">54</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">28</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">26</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Itali &#10;</Font></B><I><Font
+        html:Color="#000000">Italy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">96</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">43</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">53</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Maqedoni e Veriut &#10;</Font></B><I><Font
+        html:Color="#000000">North Macedonia</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mbretëri e Bashkuar &#10;</Font></B><I><Font
+        html:Color="#000000">United Kingdom</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetet e Bashkuara të Amerikës &#10;</Font></B><I><Font
+        html:Color="#000000">United States of America</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kosovë &#10;</Font></B><I><Font
+        html:Color="#000000">Kosovo</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">48</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">18</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">30</Data></Cell>
+   </Row>
+   <Row ss:Height="30">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtet tjetër</Font></B><I><Font
+        html:Color="#000000"> &#10;Other country</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">302</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">154</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">148</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pa shtetësi &#10;</Font></B><I><Font
+        html:Color="#000000">Stateless</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+   </Row>
+   <Row ss:Index="22" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"/>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Shkoder">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="23" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="177"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.5 Popullsia banuese sipas shtetësisë dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by citizenship and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Shkodër |</Font></B><Font
+       html:Color="#000000"> </Font><I><Font html:Color="#000000">Prefecture Shkodër</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1998124968128"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetësia &#10;</Font></B><I><Font
+        html:Color="#000000">Country of citizenship</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m1998124968148"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj </Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra </Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">154479</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">76392</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">78087</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shqipëri &#10;</Font></B><I><Font
+        html:Color="#000000">Albania</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">153895</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">76082</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">77813</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Francë &#10;</Font></B><I><Font
+        html:Color="#000000">France</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">50</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">26</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">24</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjermani &#10;</Font></B><I><Font
+        html:Color="#000000">Germany</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">60</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">32</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">28</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Greqi &#10;</Font></B><I><Font
+        html:Color="#000000">Greece</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">40</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">25</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Itali &#10;</Font></B><I><Font
+        html:Color="#000000">Italy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">117</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">64</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">53</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Maqedoni e Veriut &#10;</Font></B><I><Font
+        html:Color="#000000">North Macedonia</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mbretëri e Bashkuar &#10;</Font></B><I><Font
+        html:Color="#000000">United Kingdom</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetet e Bashkuara të Amerikës &#10;</Font></B><I><Font
+        html:Color="#000000">United States of America</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">59</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">38</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">21</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kosovë &#10;</Font></B><I><Font
+        html:Color="#000000">Kosovo</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">58</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">31</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">27</Data></Cell>
+   </Row>
+   <Row ss:Height="30">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtet tjetër</Font></B><I><Font
+        html:Color="#000000"> &#10;Other country</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">166</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">79</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">87</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pa shtetësi &#10;</Font></B><I><Font
+        html:Color="#000000">Stateless</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">10</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4</Data></Cell>
+   </Row>
+   <Row ss:Index="22" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"/>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Tirane">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="23" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="177"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.5 Popullsia banuese sipas shtetësisë dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by citizenship and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Tiranë |</Font></B><Font
+       html:Color="#000000"> </Font><I><Font html:Color="#000000">Prefecture Tiranë</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1998123764800"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetësia &#10;</Font></B><I><Font
+        html:Color="#000000">Country of citizenship</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m1998123764820"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj </Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra </Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">758513</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">367428</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">391085</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shqipëri &#10;</Font></B><I><Font
+        html:Color="#000000">Albania</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">752759</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">364426</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">388333</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Francë &#10;</Font></B><I><Font
+        html:Color="#000000">France</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">293</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">139</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">154</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjermani &#10;</Font></B><I><Font
+        html:Color="#000000">Germany</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">197</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">96</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">101</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Greqi &#10;</Font></B><I><Font
+        html:Color="#000000">Greece</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">642</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">317</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">325</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Itali &#10;</Font></B><I><Font
+        html:Color="#000000">Italy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1066</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">600</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">466</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Maqedoni e Veriut &#10;</Font></B><I><Font
+        html:Color="#000000">North Macedonia</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">153</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">74</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">79</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mbretëri e Bashkuar &#10;</Font></B><I><Font
+        html:Color="#000000">United Kingdom</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">192</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">101</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">91</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetet e Bashkuara të Amerikës &#10;</Font></B><I><Font
+        html:Color="#000000">United States of America</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">620</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">311</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">309</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kosovë &#10;</Font></B><I><Font
+        html:Color="#000000">Kosovo</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">614</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">316</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">298</Data></Cell>
+   </Row>
+   <Row ss:Height="30">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtet tjetër</Font></B><I><Font
+        html:Color="#000000"> &#10;Other country</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1871</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">997</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">874</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pa shtetësi &#10;</Font></B><I><Font
+        html:Color="#000000">Stateless</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">106</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">51</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">55</Data></Cell>
+   </Row>
+   <Row ss:Index="22" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"/>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Vlore">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="23" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="177"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.5 Popullsia banuese sipas shtetësisë dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by citizenship and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Vlorë</Font></B><Font
+       html:Color="#000000"> | </Font><I><Font html:Color="#000000">Prefecture Vlorë</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m1998175150080"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetësia &#10;</Font></B><I><Font
+        html:Color="#000000">Country of citizenship</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m1998175150100"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej </Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj </Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra </Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">146681</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">73210</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">73471</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shqipëri &#10;</Font></B><I><Font
+        html:Color="#000000">Albania</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">145413</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">72563</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">72850</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Francë &#10;</Font></B><I><Font
+        html:Color="#000000">France</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">53</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">29</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">24</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjermani &#10;</Font></B><I><Font
+        html:Color="#000000">Germany</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">16</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Greqi &#10;</Font></B><I><Font
+        html:Color="#000000">Greece</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">526</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">271</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">255</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Itali &#10;</Font></B><I><Font
+        html:Color="#000000">Italy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">191</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">116</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">75</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Maqedoni e Veriut &#10;</Font></B><I><Font
+        html:Color="#000000">North Macedonia</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mbretëri e Bashkuar &#10;</Font></B><I><Font
+        html:Color="#000000">United Kingdom</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">24</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">13</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtetet e Bashkuara të Amerikës &#10;</Font></B><I><Font
+        html:Color="#000000">United States of America</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">69</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">31</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">38</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Kosovë &#10;</Font></B><I><Font
+        html:Color="#000000">Kosovo</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">86</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">44</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">42</Data></Cell>
+   </Row>
+   <Row ss:Height="30">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Shtet tjetër</Font></B><I><Font
+        html:Color="#000000"> &#10;Other country</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">269</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">126</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">143</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Pa shtetësi &#10;</Font></B><I><Font
+        html:Color="#000000">Stateless</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">25</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">19</Data></Cell>
+   </Row>
+   <Row ss:Index="22" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"/>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Selected/>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <ss:DocumentProperties xmlns="urn:schemas-microsoft-com:office">
+   <ss:Author>Administrator</ss:Author>
+   <ss:LastAuthor>Administrator</ss:LastAuthor>
+   <ss:Created>2024-10-17T15:06:28</ss:Created>
+   <ss:LastSaved>2024-10-17T15:06:28</ss:LastSaved>
+   <ss:Company>SAS Institute Inc. http://www.sas.com</ss:Company>
+   <ss:Version>9.04.01M8P01182023</ss:Version>
+  </ss:DocumentProperties>
+</Workbook>

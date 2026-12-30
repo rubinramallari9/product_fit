@@ -1,0 +1,2821 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>insruho</LastAuthor>
+  <LastSaved>2013-05-18T08:54:08Z</LastSaved>
+  <Version>12.00</Version>
+ </DocumentProperties>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>10005</WindowHeight>
+  <WindowWidth>10005</WindowWidth>
+  <WindowTopX>120</WindowTopX>
+  <WindowTopY>135</WindowTopY>
+  <TabRatio>911</TabRatio>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:CharSet="238" x:Family="Swiss" ss:Size="11"
+    ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37822688">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37822708">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37822728">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37822748">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37823136">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37823156">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37823176">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37823196">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37823584">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37823604">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37823624">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37823644">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37824256">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37824276">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37824296">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37824316">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37824704">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37824724">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37824744">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37824764">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37825152">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37825172">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37825192">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37825212">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37825600">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37825620">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37825640">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37825660">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37826048">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37826068">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37826088">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37826108">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m48455680">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m48455700">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m48455720">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m48455740">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m48456128">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m48456148">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m48456168">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m48456188">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m48456576">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m48456596">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m48456616">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m48456636">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m48457024">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m48457044">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m48457064">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m48457084">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s124">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s125">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s132">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s134">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat ss:Format="#,##0"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s138">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="BERAT">
+  <Table ss:ExpandedColumnCount="6" ss:ExpandedRowCount="19" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s125" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s125" ss:Width="252"/>
+   <Column ss:StyleID="s125" ss:Width="57.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Bërthamat familjare me të paktën një fëmije sipas llojit të bërthamës familjare dhe numrit të fëmijëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Family nuclei with at least one child type of family nucleus and number of children</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">BERAT</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m37822688"><Data ss:Type="String">Lloji I bërthamës familjare Type of family nucleus</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m37822708"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m37822728"><Data ss:Type="String">Bërthama familiare sipas numrit të fëmijëve Family nuclei by number of child(ren)</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m37822748"><Data ss:Type="String">Numri gjithsej i anëtarëve të bërthamës familjare Total number of family nuclei members</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s132"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="String">3+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Gjithsej/Total Nucleus</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">28306</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">11120</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">12125</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">5061</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">105248</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë nën 5 vjeç Married or cohabiting couple with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">5381</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2000</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2182</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1199</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">21043</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 5-17 vjeç Married or cohabiting couple with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">12285</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2400</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">6799</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3086</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">50522</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 18-24 vjeç e lart Married or cohabiting couple with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">5007</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2842</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1793</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">372</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">17608</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 25 vjeç e lart Married or cohabiting couple with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2576</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2140</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">391</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">45</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">8212</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë nën 5 vjeç Lone mother with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">378</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">194</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">131</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">53</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1010</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 5-17 vjeç Lone mother with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">960</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">316</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">448</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">196</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2793</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 18-24 vjeç Lone mother with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">442</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">267</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">133</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">42</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1112</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 25 vjeç e lart Lone mother with at least one child 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">841</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">698</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">121</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">22</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1848</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë nën 5 vjeç Lone father with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">54</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">20</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">10</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">152</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 5-17 vjeç Lone father with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">139</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">58</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">59</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">22</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">384</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 18-24 vjeç Lone father with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">94</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">59</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">11</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">236</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 25 vjeç e lart Lone father with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">149</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">122</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">328</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Zoom>70</Zoom>
+   <Selected/>
+   <TopRowVisible>2</TopRowVisible>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>6</ActiveRow>
+     <RangeSelection>R7C1:R19C1</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="DIBER">
+  <Table ss:ExpandedColumnCount="6" ss:ExpandedRowCount="19" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s125" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s125" ss:Width="252"/>
+   <Column ss:StyleID="s125" ss:Width="57.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Bërthamat familjare me të paktën një fëmije sipas llojit të bërthamës familjare dhe numrit të fëmijëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Family nuclei with at least one child type of family nucleus and number of children</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">DIBËR</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m37823136"><Data ss:Type="String">Lloji I bërthamës familjare Type of family nucleus</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m37823156"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m37823176"><Data ss:Type="String">Bërthama familiare sipas numrit të fëmijëve Family nuclei by number of child(ren)</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m37823196"><Data ss:Type="String">Numri gjithsej i anëtarëve të bërthamës familjare Total number of family nuclei members</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s132"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="String">3+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Gjithsej/Total Nucleus</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">26113</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">6702</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">9122</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">10289</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">110929</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë nën 5 vjeç Married or cohabiting couple with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">6132</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1718</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1966</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2448</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">26743</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 5-17 vjeç Married or cohabiting couple with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">12134</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1145</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">4598</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">6391</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">57091</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 18-24 vjeç e lart Married or cohabiting couple with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3685</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1487</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1420</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">778</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">14311</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 25 vjeç e lart Married or cohabiting couple with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1662</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1210</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">362</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">90</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">5555</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë nën 5 vjeç Lone mother with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">310</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">138</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">98</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">74</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">906</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 5-17 vjeç Lone mother with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">773</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">166</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">308</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">299</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2611</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 18-24 vjeç Lone mother with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">450</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">199</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">157</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">94</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1283</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 25 vjeç e lart Lone mother with at least one child 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">642</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">480</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">126</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">36</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1489</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë nën 5 vjeç Lone father with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">46</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">14</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">15</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">149</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 5-17 vjeç Lone father with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">99</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">28</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">32</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">39</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">334</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 18-24 vjeç Lone father with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">63</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">31</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">19</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">13</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">175</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 25 vjeç e lart Lone father with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">117</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">86</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">21</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">10</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">282</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Zoom>70</Zoom>
+   <TopRowVisible>2</TopRowVisible>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>2</ActiveRow>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="DURRES">
+  <Table ss:ExpandedColumnCount="6" ss:ExpandedRowCount="19" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s125" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s125" ss:Width="252"/>
+   <Column ss:StyleID="s125" ss:Width="57.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Bërthamat familjare me të paktën një fëmije sipas llojit të bërthamës familjare dhe numrit të fëmijëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Family nuclei with at least one child type of family nucleus and number of children</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">DURRËS</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m37823584"><Data ss:Type="String">Lloji I bërthamës familjare Type of family nucleus</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m37823604"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m37823624"><Data ss:Type="String">Bërthama familiare sipas numrit të fëmijëve Family nuclei by number of child(ren)</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m37823644"><Data ss:Type="String">Numri gjithsej i anëtarëve të bërthamës familjare Total number of family nuclei members</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s132"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="String">3+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Gjithsej/Total Nucleus</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">51370</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">17058</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">21470</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">12842</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">199640</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë nën 5 vjeç Married or cohabiting couple with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">11319</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3807</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">4283</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3229</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">45861</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 5-17 vjeç Married or cohabiting couple with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">21254</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3019</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">10735</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">7500</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">91927</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 18-24 vjeç e lart Married or cohabiting couple with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">8525</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3839</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3720</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">966</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">31481</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 25 vjeç e lart Married or cohabiting couple with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">4412</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3458</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">840</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">114</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">14327</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë nën 5 vjeç Lone mother with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">759</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">340</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">258</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">161</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2151</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 5-17 vjeç Lone mother with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1842</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">510</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">794</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">538</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">5757</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 18-24 vjeç Lone mother with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">939</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">469</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">350</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">120</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2512</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 25 vjeç e lart Lone mother with at least one child 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1422</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1158</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">223</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">41</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3163</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë nën 5 vjeç Lone father with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">137</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">50</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">49</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">38</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">406</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 5-17 vjeç Lone father with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">288</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">87</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">107</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">94</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">901</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 18-24 vjeç Lone father with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">192</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">94</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">73</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">25</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">517</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 25 vjeç e lart Lone father with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">281</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">227</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">38</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">16</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">637</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Zoom>70</Zoom>
+   <TopRowVisible>2</TopRowVisible>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>6</ActiveRow>
+     <RangeSelection>R7C1:R19C1</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="ELBASAN">
+  <Table ss:ExpandedColumnCount="6" ss:ExpandedRowCount="19" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s125" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s125" ss:Width="252"/>
+   <Column ss:StyleID="s125" ss:Width="57.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Bërthamat familjare me të paktën një fëmije sipas llojit të bërthamës familjare dhe numrit të fëmijëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Family nuclei with at least one child type of family nucleus and number of children</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">ELBASAN</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m37824256"><Data ss:Type="String">Lloji I bërthamës familjare Type of family nucleus</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m37824276"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m37824296"><Data ss:Type="String">Bërthama familiare sipas numrit të fëmijëve Family nuclei by number of child(ren)</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m37824316"><Data ss:Type="String">Numri gjithsej i anëtarëve të bërthamës familjare Total number of family nuclei members</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s132"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="String">3+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Gjithsej/Total Nucleus</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">58301</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">19287</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">24252</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">14762</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">227533</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë nën 5 vjeç Married or cohabiting couple with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">12312</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">4412</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">4632</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3268</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">49242</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 5-17 vjeç Married or cohabiting couple with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">25164</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3446</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">12673</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">9045</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">109447</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 18-24 vjeç e lart Married or cohabiting couple with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">10104</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">4726</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">4021</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1357</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">37377</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 25 vjeç e lart Married or cohabiting couple with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">4557</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3582</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">842</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">133</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">14804</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë nën 5 vjeç Lone mother with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">853</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">412</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">300</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">141</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2343</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 5-17 vjeç Lone mother with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1940</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">552</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">899</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">489</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">5921</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 18-24 vjeç Lone mother with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1053</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">543</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">380</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">130</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2781</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 25 vjeç e lart Lone mother with at least one child 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1445</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1134</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">265</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">46</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3256</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë nën 5 vjeç Lone father with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">92</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">31</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">34</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">27</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">284</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 5-17 vjeç Lone father with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">273</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">106</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">79</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">88</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">852</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 18-24 vjeç Lone father with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">228</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">119</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">84</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">25</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">596</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 25 vjeç e lart Lone father with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">280</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">224</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">43</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">13</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">630</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Zoom>70</Zoom>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>6</ActiveRow>
+     <RangeSelection>R7C1:R19C1</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="FIER">
+  <Table ss:ExpandedColumnCount="6" ss:ExpandedRowCount="19" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s125" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s125" ss:Width="252"/>
+   <Column ss:StyleID="s125" ss:Width="57.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Bërthamat familjare me të paktën një fëmije sipas llojit të bërthamës familjare dhe numrit të fëmijëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Family nuclei with at least one child type of family nucleus and number of children</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">FIER</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m37824704"><Data ss:Type="String">Lloji I bërthamës familjare Type of family nucleus</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m37824724"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m37824744"><Data ss:Type="String">Bërthama familiare sipas numrit të fëmijëve Family nuclei by number of child(ren)</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m37824764"><Data ss:Type="String">Numri gjithsej i anëtarëve të bërthamës familjare Total number of family nuclei members</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s132"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="String">3+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Gjithsej/Total Nucleus</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">60976</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">22675</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">26584</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">11717</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">229463</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë nën 5 vjeç Married or cohabiting couple with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">11975</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">4222</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">4952</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2801</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">47238</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 5-17 vjeç Married or cohabiting couple with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">26490</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">4807</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">14600</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">7083</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">109838</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 18-24 vjeç e lart Married or cohabiting couple with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">10582</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">5760</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3995</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">827</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">37539</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 25 vjeç e lart Married or cohabiting couple with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">5700</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">4594</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">961</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">145</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">18378</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë nën 5 vjeç Lone mother with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">886</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">392</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">332</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">162</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2460</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 5-17 vjeç Lone mother with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2065</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">643</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">960</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">462</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">6116</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 18-24 vjeç Lone mother with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">862</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">482</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">306</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">74</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2199</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 25 vjeç e lart Lone mother with at least one child 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1470</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1205</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">229</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">36</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3250</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë nën 5 vjeç Lone father with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">104</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">42</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">34</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">28</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">305</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 5-17 vjeç Lone father with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">344</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">154</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">113</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">77</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">985</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 18-24 vjeç Lone father with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">164</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">95</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">53</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">16</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">420</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 25 vjeç e lart Lone father with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">334</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">279</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">49</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">735</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Zoom>70</Zoom>
+   <TopRowVisible>2</TopRowVisible>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>6</ActiveRow>
+     <RangeSelection>R7C1:R19C1</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="GJIROKASTER">
+  <Table ss:ExpandedColumnCount="6" ss:ExpandedRowCount="19" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s125" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s125" ss:Width="252"/>
+   <Column ss:StyleID="s125" ss:Width="57.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Bërthamat familjare me të paktën një fëmije sipas llojit të bërthamës familjare dhe numrit të fëmijëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Family nuclei with at least one child type of family nucleus and number of children</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">GJIROKASTËR</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m37825152"><Data ss:Type="String">Lloji I bërthamës familjare Type of family nucleus</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m37825172"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m37825192"><Data ss:Type="String">Bërthama familiare sipas numrit të fëmijëve Family nuclei by number of child(ren)</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m37825212"><Data ss:Type="String">Numri gjithsej i anëtarëve të bërthamës familjare Total number of family nuclei members</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s132"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="String">3+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Gjithsej/Total Nucleus</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">13791</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">5901</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">5916</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1974</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">50228</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë nën 5 vjeç Married or cohabiting couple with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2440</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">967</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1011</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">462</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">9392</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 5-17 vjeç Married or cohabiting couple with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">5782</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1343</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3252</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1187</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">23250</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 18-24 vjeç e lart Married or cohabiting couple with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2377</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1249</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">957</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">171</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">8459</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 25 vjeç e lart Married or cohabiting couple with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1705</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1357</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">310</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">38</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">5508</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë nën 5 vjeç Lone mother with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">83</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">54</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">22</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">202</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 5-17 vjeç Lone mother with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">310</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">161</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">110</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">39</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">817</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 18-24 vjeç Lone mother with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">207</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">106</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">77</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">539</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 25 vjeç e lart Lone mother with at least one child 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">560</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">461</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">90</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">9</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1231</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë nën 5 vjeç Lone father with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">35</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">16</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">10</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">9</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">101</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 5-17 vjeç Lone father with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">107</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">45</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">42</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">20</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">304</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 18-24 vjeç Lone father with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">66</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">42</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">19</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">164</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 25 vjeç e lart Lone father with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">119</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">16</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">261</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Zoom>70</Zoom>
+   <TopRowVisible>2</TopRowVisible>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>6</ActiveRow>
+     <RangeSelection>R7C1:R19C1</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="KORCE">
+  <Table ss:ExpandedColumnCount="6" ss:ExpandedRowCount="19" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s125" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s125" ss:Width="252"/>
+   <Column ss:StyleID="s125" ss:Width="57.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Bërthamat familjare me të paktën një fëmije sipas llojit të bërthamës familjare dhe numrit të fëmijëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Family nuclei with at least one child type of family nucleus and number of children</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">KORÇË</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m37825600"><Data ss:Type="String">Lloji I bërthamës familjare Type of family nucleus</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m37825620"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m37825640"><Data ss:Type="String">Bërthama familiare sipas numrit të fëmijëve Family nuclei by number of child(ren)</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m37825660"><Data ss:Type="String">Numri gjithsej i anëtarëve të bërthamës familjare Total number of family nuclei members</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s132"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="String">3+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Gjithsej/Total Nucleus</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">43035</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">16804</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">19800</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">6431</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">158721</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë nën 5 vjeç Married or cohabiting couple with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">8639</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3346</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3705</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1588</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">33227</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 5-17 vjeç Married or cohabiting couple with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">17883</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3179</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">10819</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3885</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">73047</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 18-24 vjeç e lart Married or cohabiting couple with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">7699</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3974</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3207</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">518</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">27411</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 25 vjeç e lart Married or cohabiting couple with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">4338</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3559</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">704</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">75</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">13881</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë nën 5 vjeç Lone mother with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">332</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">191</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">104</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">37</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">856</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 5-17 vjeç Lone mother with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1118</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">415</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">541</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">162</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3142</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 18-24 vjeç Lone mother with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">756</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">424</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">280</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">52</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1906</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 25 vjeç e lart Lone mother with at least one child 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1436</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1211</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">201</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3128</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë nën 5 vjeç Lone father with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">51</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">26</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">12</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">13</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">144</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 5-17 vjeç Lone father with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">310</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">131</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">119</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">60</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">888</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 18-24 vjeç Lone father with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">180</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">108</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">61</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">11</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">445</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 25 vjeç e lart Lone father with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">293</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">240</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">47</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">646</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Zoom>70</Zoom>
+   <TopRowVisible>2</TopRowVisible>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>6</ActiveRow>
+     <RangeSelection>R7C1:R19C1</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="KUKES">
+  <Table ss:ExpandedColumnCount="6" ss:ExpandedRowCount="19" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s125" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s125" ss:Width="252"/>
+   <Column ss:StyleID="s125" ss:Width="57.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Bërthamat familjare me të paktën një fëmije sipas llojit të bërthamës familjare dhe numrit të fëmijëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Family nuclei with at least one child type of family nucleus and number of children</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">KUKËS</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m37826048"><Data ss:Type="String">Lloji I bërthamës familjare Type of family nucleus</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m37826068"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m37826088"><Data ss:Type="String">Bërthama familiare sipas numrit të fëmijëve Family nuclei by number of child(ren)</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m37826108"><Data ss:Type="String">Numri gjithsej i anëtarëve të bërthamës familjare Total number of family nuclei members</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s132"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="String">3+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Gjithsej/Total Nucleus</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">15146</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3210</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">4282</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">7654</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">69514</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë nën 5 vjeç Married or cohabiting couple with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3814</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">868</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1100</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1846</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">17778</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 5-17 vjeç Married or cohabiting couple with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">7219</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">581</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1960</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">4678</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">36678</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 18-24 vjeç e lart Married or cohabiting couple with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1775</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">539</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">641</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">595</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">7446</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 25 vjeç e lart Married or cohabiting couple with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">878</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">611</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">189</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">78</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2997</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë nën 5 vjeç Lone mother with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">151</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">72</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">43</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">36</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">449</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 5-17 vjeç Lone mother with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">429</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">91</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">114</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">224</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1609</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 18-24 vjeç Lone mother with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">285</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">93</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">106</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">86</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">913</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 25 vjeç e lart Lone mother with at least one child 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">392</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">284</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">77</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">31</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">937</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë nën 5 vjeç Lone father with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">37</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">10</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">12</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">15</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">138</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 5-17 vjeç Lone father with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">75</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">16</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">42</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">304</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 18-24 vjeç Lone father with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">47</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">12</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">15</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">20</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">162</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 25 vjeç e lart Lone father with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">44</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">32</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">9</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">103</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Zoom>70</Zoom>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="LEZHE">
+  <Table ss:ExpandedColumnCount="6" ss:ExpandedRowCount="19" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s125" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s125" ss:Width="252"/>
+   <Column ss:StyleID="s125" ss:Width="57.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Bërthamat familjare me të paktën një fëmije sipas llojit të bërthamës familjare dhe numrit të fëmijëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Family nuclei with at least one child type of family nucleus and number of children</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">LEZHË</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m48455680"><Data ss:Type="String">Lloji I bërthamës familjare Type of family nucleus</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m48455700"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m48455720"><Data ss:Type="String">Bërthama familiare sipas numrit të fëmijëve Family nuclei by number of child(ren)</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m48455740"><Data ss:Type="String">Numri gjithsej i anëtarëve të bërthamës familjare Total number of family nuclei members</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s132"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="String">3+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Gjithsej/Total Nucleus</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">25150</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">7645</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">9058</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">8447</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">102076</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë nën 5 vjeç Married or cohabiting couple with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">5345</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1602</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1844</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1899</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">22621</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 5-17 vjeç Married or cohabiting couple with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">10846</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1351</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">4416</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">5079</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">49452</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 18-24 vjeç e lart Married or cohabiting couple with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3696</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1608</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1444</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">644</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">14040</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 25 vjeç e lart Married or cohabiting couple with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2106</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1572</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">419</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">115</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">6989</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë nën 5 vjeç Lone mother with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">313</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">138</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">102</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">73</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">900</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 5-17 vjeç Lone mother with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1010</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">231</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">388</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">391</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3338</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 18-24 vjeç Lone mother with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">536</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">256</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">180</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1513</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 25 vjeç e lart Lone mother with at least one child 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">867</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">673</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">148</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">46</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1997</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë nën 5 vjeç Lone father with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">49</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">8</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">19</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">22</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">172</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 5-17 vjeç Lone father with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">114</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">30</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">34</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">50</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">390</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 18-24 vjeç Lone father with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">86</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">46</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">26</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">14</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">233</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 25 vjeç e lart Lone father with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">182</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">130</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">38</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">14</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">431</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Zoom>70</Zoom>
+   <TopRowVisible>5</TopRowVisible>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>4</ActiveRow>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="SHKODER">
+  <Table ss:ExpandedColumnCount="6" ss:ExpandedRowCount="19" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s125" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s125" ss:Width="252"/>
+   <Column ss:StyleID="s125" ss:Width="57.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Bërthamat familjare me të paktën një fëmije sipas llojit të bërthamës familjare dhe numrit të fëmijëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Family nuclei with at least one child type of family nucleus and number of children</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">SHKODËR</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m48456128"><Data ss:Type="String">Lloji I bërthamës familjare Type of family nucleus</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m48456148"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m48456168"><Data ss:Type="String">Bërthama familiare sipas numrit të fëmijëve Family nuclei by number of child(ren)</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m48456188"><Data ss:Type="String">Numri gjithsej i anëtarëve të bërthamës familjare Total number of family nuclei members</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s132"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="String">3+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Gjithsej/Total Nucleus</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">39584</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">12499</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">14642</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">12443</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">159419</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë nën 5 vjeç Married or cohabiting couple with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">8001</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2178</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2675</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3148</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">34701</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 5-17 vjeç Married or cohabiting couple with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">17146</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2114</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">7380</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">7652</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">77448</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 18-24 vjeç e lart Married or cohabiting couple with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">6385</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3058</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2581</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">746</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">23479</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 25 vjeç e lart Married or cohabiting couple with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3502</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2740</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">653</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">109</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">11399</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë nën 5 vjeç Lone mother with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">278</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">107</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">108</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">63</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">826</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 5-17 vjeç Lone mother with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1248</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">322</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">503</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">423</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">4040</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 18-24 vjeç Lone mother with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">818</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">422</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">304</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">92</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2149</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 25 vjeç e lart Lone mother with at least one child 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1462</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1153</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">245</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">64</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3319</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë nën 5 vjeç Lone father with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">90</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">23</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">30</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">37</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">306</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 5-17 vjeç Lone father with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">224</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">78</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">70</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">76</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">721</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 18-24 vjeç Lone father with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">163</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">83</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">54</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">26</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">444</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 25 vjeç e lart Lone father with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">267</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">221</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">39</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">587</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Zoom>70</Zoom>
+   <TopRowVisible>2</TopRowVisible>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>6</ActiveRow>
+     <RangeSelection>R7C1:R19C1</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="TIRANE">
+  <Table ss:ExpandedColumnCount="6" ss:ExpandedRowCount="19" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s125" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s125" ss:Width="252"/>
+   <Column ss:StyleID="s125" ss:Width="57.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Bërthamat familjare me të paktën një fëmije sipas llojit të bërthamës familjare dhe numrit të fëmijëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Family nuclei with at least one child type of family nucleus and number of children</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">TIRANË</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m48456576"><Data ss:Type="String">Lloji I bërthamës familjare Type of family nucleus</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m48456596"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m48456616"><Data ss:Type="String">Bërthama familiare sipas numrit të fëmijëve Family nuclei by number of child(ren)</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m48456636"><Data ss:Type="String">Numri gjithsej i anëtarëve të bërthamës familjare Total number of family nuclei members</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s132"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="String">3+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Gjithsej/Total Nucleus</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">148937</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">53171</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">64882</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">30884</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">565831</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë nën 5 vjeç Married or cohabiting couple with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">33832</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">12962</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">13207</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">7663</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">132658</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 5-17 vjeç Married or cohabiting couple with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">57367</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">9114</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">30764</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">17489</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">243418</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 18-24 vjeç e lart Married or cohabiting couple with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">24810</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">9962</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">11876</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2972</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">92943</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 25 vjeç e lart Married or cohabiting couple with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">15554</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">11510</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3509</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">535</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">51330</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë nën 5 vjeç Lone mother with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1625</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">812</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">530</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">283</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">4450</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 5-17 vjeç Lone mother with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">4629</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1646</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1951</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1032</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">13621</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 18-24 vjeç Lone mother with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3018</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1429</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1184</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">405</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">8183</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 25 vjeç e lart Lone mother with at least one child 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">5445</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">4207</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1049</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">189</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">12352</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë nën 5 vjeç Lone father with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">364</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">128</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">157</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">79</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1076</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 5-17 vjeç Lone father with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">690</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">275</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">259</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">156</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2019</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 18-24 vjeç Lone father with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">552</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">304</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">191</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">57</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1419</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 25 vjeç e lart Lone father with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1051</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">822</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">205</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2362</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Zoom>70</Zoom>
+   <TopRowVisible>2</TopRowVisible>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>6</ActiveRow>
+     <RangeSelection>R7C1:R19C1</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="VLORE">
+  <Table ss:ExpandedColumnCount="6" ss:ExpandedRowCount="19" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s125" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s125" ss:Width="252"/>
+   <Column ss:StyleID="s125" ss:Width="57.75" ss:Span="4"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Bërthamat familjare me të paktën një fëmije sipas llojit të bërthamës familjare dhe numrit të fëmijëve</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s124">
+    <Cell><Data ss:Type="String">1.4.6 Family nuclei with at least one child type of family nucleus and number of children</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">VLORË</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m48457024"><Data ss:Type="String">Lloji I bërthamës familjare Type of family nucleus</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m48457044"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m48457064"><Data ss:Type="String">Bërthama familiare sipas numrit të fëmijëve Family nuclei by number of child(ren)</Data></Cell>
+    <Cell ss:MergeDown="1" ss:StyleID="m48457084"><Data ss:Type="String">Numri gjithsej i anëtarëve të bërthamës familjare Total number of family nuclei members</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s132"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s132"><Data ss:Type="String">3+</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Gjithsej/Total Nucleus</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">33541</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">12539</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">14088</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">6914</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">126144</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë nën 5 vjeç Married or cohabiting couple with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">6892</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2504</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2729</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1659</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">27135</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 5-17 vjeç Married or cohabiting couple with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">13676</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2261</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">7290</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">4125</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">57366</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 18-24 vjeç e lart Married or cohabiting couple with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">5498</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2696</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2258</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">544</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">19925</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="68.0625">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Çift i martuar ose që bashkëjeton me të paktën një fëmijë të moshës 25 vjeç e lart Married or cohabiting couple with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3647</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2862</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">673</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">112</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">11855</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë nën 5 vjeç Lone mother with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">337</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">154</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">123</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">60</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">944</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 5-17 vjeç Lone mother with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1065</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">346</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">467</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">252</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">3155</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 18-24 vjeç Lone mother with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">511</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">286</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">183</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">42</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1294</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Nënë e vetme me të paktën një fëmijë 25 vjeç e lart Lone mother with at least one child 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">1207</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">991</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">186</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">30</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">2666</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë nën 5 vjeç Lone father with at least one child under 5</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">75</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">45</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">13</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">196</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 5-17 vjeç Lone father with at least one child aged 5-17</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">234</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">89</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">91</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">54</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">685</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 18-24 vjeç Lone father with at least one child aged 18-24</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">141</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">81</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">45</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">15</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">362</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s138"><Data ss:Type="String">Baba i vetëm me të paktën një fëmijë 25 vjeç e lart Lone father with at least one child aged 25 and over</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">258</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">224</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">26</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">8</Data></Cell>
+    <Cell ss:StyleID="s134"><Data ss:Type="Number">561</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Zoom>85</Zoom>
+   <TopRowVisible>6</TopRowVisible>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>6</ActiveRow>
+     <RangeSelection>R7C1:R19C1</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <ss:DocumentProperties xmlns="urn:schemas-microsoft-com:office">
+   <ss:Author>usersas1</ss:Author>
+   <ss:LastAuthor>usersas1</ss:LastAuthor>
+   <ss:Created>2013-03-25T15:13:02</ss:Created>
+   <ss:LastSaved>2013-03-25T15:13:02</ss:LastSaved>
+   <ss:Company>SAS Institute Inc. http://www.sas.com</ss:Company>
+   <ss:Version>9.03.01M0P06072011</ss:Version>
+  </ss:DocumentProperties>
+</Workbook>

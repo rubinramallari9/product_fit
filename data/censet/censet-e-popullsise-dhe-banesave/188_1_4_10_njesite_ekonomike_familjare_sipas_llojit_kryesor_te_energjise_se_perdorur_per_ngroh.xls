@@ -1,0 +1,1811 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>inserdh</LastAuthor>
+  <Created>2013-05-17T14:24:28Z</Created>
+  <LastSaved>2013-05-17T17:46:55Z</LastSaved>
+  <Version>11.9999</Version>
+ </DocumentProperties>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>10005</WindowHeight>
+  <WindowWidth>10005</WindowWidth>
+  <WindowTopX>120</WindowTopX>
+  <WindowTopY>135</WindowTopY>
+  <TabRatio>879</TabRatio>
+  <ActiveSheet>11</ActiveSheet>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:CharSet="238" x:Family="Swiss" ss:Size="11"
+    ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s16" ss:Name="Comma">
+   <NumberFormat
+    ss:Format="_-* #,##0.00_L_e_k_-;\-* #,##0.00_L_e_k_-;_-* &quot;-&quot;??_L_e_k_-;_-@_-"/>
+  </Style>
+  <Style ss:ID="m30612096">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m30612106">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m30636072">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m30636082">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m30640368">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m30640378">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m30644664">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m30644674">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m30648960">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m30648970">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m30653256">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m30653266">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m30657552">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m30657562">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m30661848">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m30661858">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m30666148">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m30666158">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m30670448">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m30670458">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m80482384">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m80482394">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m80486684">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m80486694">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s48">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s49">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s54">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s56">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s58" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat
+    ss:Format="_-* #,##0_L_e_k_-;\-* #,##0_L_e_k_-;_-* &quot;-&quot;??_L_e_k_-;_-@_-"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s59">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s60">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="BERAT">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="12" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s54" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s54" ss:Width="252"/>
+   <Column ss:StyleID="s54" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Njësitë Ekonomike Familjare sipas llojit kryesor të energjisë së përdorur për ngrohje dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Private households by main type of energy used for heating and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s49">
+    <Cell><Data ss:Type="String">BERAT</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s59"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m30612096"><Data ss:Type="String">Lloji kryesor i energjisë së përdorur për ngrohje &#10;Main type of energy used for heating</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m30612106"><Data ss:Type="String">Zona urbane dhe rurale &#10;Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s56"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Rurale                                                                   Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gjithsej &#10;Total</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">38493</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">19023</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">19470</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Dru &#10;Wood</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">23655</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">6824</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">16831</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Energji elektrike nga rrjeti &#10;Electricity from the grid</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">3183</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">2918</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">265</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gaz &#10;Gas</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">9016</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">7146</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">1870</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Lloj tjetër energjie(panel diellor,qymyr,nafte,etj) &#10;Other type of energy(solar panel,coal,oil,other)</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">110</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">69</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">41</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Pa ngrohje &#10;No heating</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">2529</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">2066</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">463</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>8</ActiveRow>
+     <ActiveCol>6</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="DIBER">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="12" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s54" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s54" ss:Width="252"/>
+   <Column ss:StyleID="s54" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Njësitë Ekonomike Familjare sipas llojit kryesor të energjisë së përdorur për ngrohje dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Private households by main type of energy used for heating and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s49">
+    <Cell><Data ss:Type="String">DIBER</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s59"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m30636072"><Data ss:Type="String">Lloji kryesor i energjisë së përdorur për ngrohje &#10;Main type of energy used for heating</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m30636082"><Data ss:Type="String">Zona urbane dhe rurale &#10;Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s56"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Rurale                                                      Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gjithsej &#10;Total</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">29573</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">8631</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">20942</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Dru &#10;Wood</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">28244</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">7478</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">20766</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Energji elektrike nga rrjeti &#10;Electricity from the grid</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">231</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">204</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">27</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gaz &#10;Gas</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">908</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">872</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">36</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Lloj tjetër energjie(panel diellor,qymyr,nafte,etj) &#10;Other type of energy(solar panel,coal,oil,other)</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">38</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">13</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">25</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Pa ngrohje &#10;No heating</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">152</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">64</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">88</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>13</ActiveRow>
+     <ActiveCol>6</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="DURRES">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="12" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s54" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s54" ss:Width="252"/>
+   <Column ss:StyleID="s54" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Njësitë Ekonomike Familjare sipas llojit kryesor të energjisë së përdorur për ngrohje dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Private households by main type of energy used for heating and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s49">
+    <Cell><Data ss:Type="String">DURRES</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s59"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m30640368"><Data ss:Type="String">Lloji kryesor i energjisë së përdorur për ngrohje &#10;Main type of energy used for heating</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m30640378"><Data ss:Type="String">Zona urbane dhe rurale &#10;Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s56"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Rurale                                                    Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gjithsej &#10;Total</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">66650</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">50869</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">15781</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Dru &#10;Wood</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">31380</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">18355</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">13025</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Energji elektrike nga rrjeti &#10;Electricity from the grid</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">7630</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">7346</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">284</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gaz &#10;Gas</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">24166</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">22103</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">2063</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Lloj tjetër energjie(panel diellor,qymyr,nafte,etj) &#10;Other type of energy(solar panel,coal,oil,other)</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">199</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">51</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Pa ngrohje &#10;No heating</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">3224</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">2866</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">358</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>10</ActiveRow>
+     <ActiveCol>7</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="ELBASAN">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="12" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s54" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s54" ss:Width="252"/>
+   <Column ss:StyleID="s54" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Njësitë Ekonomike Familjare sipas llojit kryesor të energjisë së përdorur për ngrohje dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Private households by main type of energy used for heating and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s49">
+    <Cell><Data ss:Type="String">ELBASAN</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s59"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m30644664"><Data ss:Type="String">Lloji kryesor i energjisë së përdorur për ngrohje &#10;Main type of energy used for heating</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m30644674"><Data ss:Type="String">Zona urbane dhe rurale &#10;Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s56"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Rurale                                                                      Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gjithsej &#10;Total</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">73044</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">31564</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">41480</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Dru &#10;Wood</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">56004</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">15750</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">40254</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Energji elektrike nga rrjeti &#10;Electricity from the grid</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">4883</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">4646</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">237</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gaz &#10;Gas</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">9655</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">9095</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">560</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Lloj tjetër energjie(panel diellor,qymyr,nafte,etj) &#10;Other type of energy(solar panel,coal,oil,other)</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">203</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">125</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">78</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Pa ngrohje &#10;No heating</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">2299</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">1948</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">351</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>9</ActiveRow>
+     <ActiveCol>5</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="FIER">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="12" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s54" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s54" ss:Width="252"/>
+   <Column ss:StyleID="s54" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Njësitë Ekonomike Familjare sipas llojit kryesor të energjisë së përdorur për ngrohje dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Private households by main type of energy used for heating and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s49">
+    <Cell><Data ss:Type="String">FIER</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s59"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m30648960"><Data ss:Type="String">Lloji kryesor i energjisë së përdorur për ngrohje &#10;Main type of energy used for heating</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m30648970"><Data ss:Type="String">Zona urbane dhe rurale &#10;Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s56"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Rurale                                  Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gjithsej &#10;Total</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">82074</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">35149</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">46925</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Dru &#10;Wood</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">42574</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">6537</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">36037</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Energji elektrike nga rrjeti &#10;Electricity from the grid</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">10434</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">8653</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">1781</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gaz &#10;Gas</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">19242</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">14289</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">4953</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Lloj tjetër energjie(panel diellor,qymyr,nafte,etj) &#10;Other type of energy(solar panel,coal,oil,other)</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">365</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">221</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">144</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Pa ngrohje &#10;No heating</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">9459</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">5449</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">4010</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>9</ActiveRow>
+     <ActiveCol>6</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="GJIROKASTER">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="12" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s54" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s54" ss:Width="252"/>
+   <Column ss:StyleID="s54" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Njësitë Ekonomike Familjare sipas llojit kryesor të energjisë së përdorur për ngrohje dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Private households by main type of energy used for heating and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s49">
+    <Cell><Data ss:Type="String">GJIROKASTER</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s59"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m30653256"><Data ss:Type="String">Lloji kryesor i energjisë së përdorur për ngrohje &#10;Main type of energy used for heating</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m30653266"><Data ss:Type="String">Zona urbane dhe rurale &#10;Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s56"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Rurale                                                      Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gjithsej &#10;Total</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">21287</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">11269</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">10018</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Dru &#10;Wood</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">14397</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">4942</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">9455</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Energji elektrike nga rrjeti &#10;Electricity from the grid</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">4323</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">4001</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">322</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gaz &#10;Gas</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">1681</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">1599</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">82</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Lloj tjetër energjie(panel diellor,qymyr,nafte,etj) &#10;Other type of energy(solar panel,coal,oil,other)</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">168</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">128</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">40</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Pa ngrohje &#10;No heating</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">718</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">599</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">119</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>9</ActiveRow>
+     <ActiveCol>10</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="KORÇE">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="12" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s54" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s54" ss:Width="252"/>
+   <Column ss:StyleID="s54" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Njësitë Ekonomike Familjare sipas llojit kryesor të energjisë së përdorur për ngrohje dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Private households by main type of energy used for heating and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s49">
+    <Cell><Data ss:Type="String">KORCE</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s59"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m30657552"><Data ss:Type="String">Lloji kryesor i energjisë së përdorur për ngrohje &#10;Main type of energy used for heating</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m30657562"><Data ss:Type="String">Zona urbane dhe rurale &#10;Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s56"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Rurale                                                 Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gjithsej &#10;Total</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">60171</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">26178</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">33993</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Dru &#10;Wood</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">57977</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">24248</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">33729</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Energji elektrike nga rrjeti &#10;Electricity from the grid</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">588</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">548</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">40</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gaz &#10;Gas</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">1008</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">964</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">44</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Lloj tjetër energjie(panel diellor,qymyr,nafte,etj) &#10;Other type of energy(solar panel,coal,oil,other)</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">239</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">170</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">69</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Pa ngrohje &#10;No heating</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">359</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">248</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">111</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>19</ActiveRow>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="KUKES">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="12" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s54" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s54" ss:Width="252"/>
+   <Column ss:StyleID="s54" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Njësitë Ekonomike Familjare sipas llojit kryesor të energjisë së përdorur për ngrohje dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Private households by main type of energy used for heating and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s49">
+    <Cell><Data ss:Type="String">KUKES</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s59"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m30661848"><Data ss:Type="String">Lloji kryesor i energjisë së përdorur për ngrohje &#10;Main type of energy used for heating</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m30661858"><Data ss:Type="String">Zona urbane dhe rurale &#10;Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s56"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Rurale                                             Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gjithsej &#10;Total</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">17126</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">6416</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">10710</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Dru &#10;Wood</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">16037</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">5630</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">10407</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Energji elektrike nga rrjeti &#10;Electricity from the grid</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">687</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">496</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">191</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gaz &#10;Gas</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">217</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">209</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Lloj tjetër energjie(panel diellor,qymyr,nafte,etj) &#10;Other type of energy(solar panel,coal,oil,other)</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">37</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">20</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">17</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Pa ngrohje &#10;No heating</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">148</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">61</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">87</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>10</ActiveRow>
+     <ActiveCol>8</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="LEZHE">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="12" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s54" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s54" ss:Width="252"/>
+   <Column ss:StyleID="s54" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Njësitë Ekonomike Familjare sipas llojit kryesor të energjisë së përdorur për ngrohje dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Private households by main type of energy used for heating and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s49">
+    <Cell><Data ss:Type="String">LEZHE</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s59"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m30666148"><Data ss:Type="String">Lloji kryesor i energjisë së përdorur për ngrohje &#10;Main type of energy used for heating</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m30666158"><Data ss:Type="String">Zona urbane dhe rurale &#10;Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s56"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Rurale                                                          Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gjithsej &#10;Total</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">32236</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">17924</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">14312</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Dru &#10;Wood</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">22445</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">9577</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">12868</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Energji elektrike nga rrjeti &#10;Electricity from the grid</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">2041</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">1818</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">223</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gaz &#10;Gas</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">6753</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">5844</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">909</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Lloj tjetër energjie(panel diellor,qymyr,nafte,etj) &#10;Other type of energy(solar panel,coal,oil,other)</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">95</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">52</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">43</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Pa ngrohje &#10;No heating</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">902</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">633</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">269</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>10</ActiveRow>
+     <ActiveCol>7</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="SHKODER">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="12" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s54" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s54" ss:Width="252"/>
+   <Column ss:StyleID="s54" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Njësitë Ekonomike Familjare sipas llojit kryesor të energjisë së përdorur për ngrohje dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Private households by main type of energy used for heating and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s49">
+    <Cell><Data ss:Type="String">SHKODER</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s59"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m30670448"><Data ss:Type="String">Lloji kryesor i energjisë së përdorur për ngrohje &#10;Main type of energy used for heating</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m30670458"><Data ss:Type="String">Zona urbane dhe rurale &#10;Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s56"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Rurale                                                                                Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gjithsej &#10;Total</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">54429</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">25718</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">28711</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Dru &#10;Wood</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">43091</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">15581</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">27510</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Energji elektrike nga rrjeti &#10;Electricity from the grid</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">2142</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">1994</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">148</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gaz &#10;Gas</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">8001</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">7349</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">652</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Lloj tjetër energjie(panel diellor,qymyr,nafte,etj) &#10;Other type of energy(solar panel,coal,oil,other)</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">146</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">90</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">56</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Pa ngrohje &#10;No heating</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">1049</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">704</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">345</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>9</ActiveRow>
+     <ActiveCol>7</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="TIRANE">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="12" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s54" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s54" ss:Width="252"/>
+   <Column ss:StyleID="s54" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Njësitë Ekonomike Familjare sipas llojit kryesor të energjisë së përdorur për ngrohje dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Private households by main type of energy used for heating and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s49">
+    <Cell><Data ss:Type="String">TIRANE</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s59"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m80482384"><Data ss:Type="String">Lloji kryesor i energjisë së përdorur për ngrohje &#10;Main type of energy used for heating</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m80482394"><Data ss:Type="String">Zona urbane dhe rurale &#10;Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s56"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Rurale                                                    Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gjithsej &#10;Total</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">196218</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">143048</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">53170</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Dru &#10;Wood</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">60901</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">27365</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">33536</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Energji elektrike nga rrjeti &#10;Electricity from the grid</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">63534</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">55893</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">7641</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gaz &#10;Gas</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">56899</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">47495</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">9404</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Lloj tjetër energjie(panel diellor,qymyr,nafte,etj) &#10;Other type of energy(solar panel,coal,oil,other)</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">1057</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">864</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">193</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Pa ngrohje &#10;No heating</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">13827</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">11431</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">2396</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>10</ActiveRow>
+     <ActiveCol>7</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="VLORE">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="12" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s54" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s54" ss:Width="252"/>
+   <Column ss:StyleID="s54" ss:Width="57.75" ss:Span="2"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Njësitë Ekonomike Familjare sipas llojit kryesor të energjisë së përdorur për ngrohje dhe zonës urbane dhe rurale</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s48">
+    <Cell><Data ss:Type="String">1.4.10 Private households by main type of energy used for heating and urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s49">
+    <Cell><Data ss:Type="String">VLORE</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s59"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+    <Cell ss:StyleID="s54"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="45">
+    <Cell ss:MergeDown="1" ss:StyleID="m80486684"><Data ss:Type="String">Lloji kryesor i energjisë së përdorur për ngrohje &#10;Main type of energy used for heating</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m80486694"><Data ss:Type="String">Zona urbane dhe rurale &#10;Urban and rural area</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s56"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Urbane Urban</Data></Cell>
+    <Cell ss:StyleID="s56"><Data ss:Type="String">Rurale                                                            Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gjithsej &#10;Total</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">50961</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">33520</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">17441</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Dru &#10;Wood</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">18277</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">6280</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">11997</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Energji elektrike nga rrjeti &#10;Electricity from the grid</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">11344</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">9709</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">1635</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Gaz &#10;Gas</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">12775</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">10980</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">1795</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="51">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Lloj tjetër energjie(panel diellor,qymyr,nafte,etj) &#10;Other type of energy(solar panel,coal,oil,other)</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">276</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">174</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">102</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:StyleID="s60"><Data ss:Type="String">Pa ngrohje &#10;No heating</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">8289</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">6377</Data></Cell>
+    <Cell ss:StyleID="s58"><Data ss:Type="Number">1912</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>10</ActiveRow>
+     <ActiveCol>7</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <ss:DocumentProperties xmlns="urn:schemas-microsoft-com:office">
+   <ss:Author>usersas1</ss:Author>
+   <ss:LastAuthor>usersas1</ss:LastAuthor>
+   <ss:Created>2013-04-02T10:08:21</ss:Created>
+   <ss:LastSaved>2013-04-02T10:08:21</ss:LastSaved>
+   <ss:Company>SAS Institute Inc. http://www.sas.com</ss:Company>
+   <ss:Version>9.03.01M0P06072011</ss:Version>
+  </ss:DocumentProperties>
+</Workbook>

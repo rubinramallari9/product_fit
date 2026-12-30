@@ -1,0 +1,3426 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>insisgo</LastAuthor>
+  <LastSaved>2013-05-17T14:08:42Z</LastSaved>
+  <Version>12.00</Version>
+ </DocumentProperties>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>10005</WindowHeight>
+  <WindowWidth>10005</WindowWidth>
+  <WindowTopX>120</WindowTopX>
+  <WindowTopY>135</WindowTopY>
+  <TabRatio>952</TabRatio>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:CharSet="238" x:Family="Swiss" ss:Size="11"
+    ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37134048">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37134068">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37134088">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37134108">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37134128">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37761248">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37761268">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37761288">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37761308">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37761328">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37761696">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37761716">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37761736">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37761756">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37761776">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37762144">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37762164">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37762184">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37762204">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37762224">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37762592">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37762612">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37762632">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37762652">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37762672">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37763040">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37763060">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37763080">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37763100">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37763120">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37763488">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37763508">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37763528">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37763548">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37763568">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37763936">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37763956">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37763976">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37763996">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37764016">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37764384">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37764404">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37764424">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37764444">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37764464">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37764832">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37764852">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37764872">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37764892">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m37764912">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m47296736">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m47296756">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m47296776">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m47296796">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m47296816">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m47297184">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m47297204">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m47297224">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m47297244">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m47297264">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s167">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s168">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s169">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s177">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#BBBBBB" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s180">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat ss:Format="#,##0"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s188">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s223">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s308">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="#,##0"/>
+   <Protection/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Berat">
+  <Table ss:ExpandedColumnCount="30" ss:ExpandedRowCount="23" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s168" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s168" ss:Width="180" ss:Span="1"/>
+   <Column ss:Index="3" ss:StyleID="s168" ss:Width="66" ss:Span="2"/>
+   <Column ss:Index="6" ss:StyleID="s168" ss:AutoFitWidth="0" ss:Width="69"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10  Popullsia banuese shqiptare që ka jetuar ndonjëherë jashtë shtetit dhe është kthyer pas 1 Janarit 2001 sipas gjinisë, vendbanimit të mëparshëm dhe periudhës së kthimit</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10   Albanian resident population ever residing abroad returned after 1 January 2001 by sex, country of previous residence and the period of returning</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0" ss:StyleID="s169">
+    <Cell ss:StyleID="s168"><Data ss:Type="String">BERAT</Data></Cell>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m37134048"><Data
+      ss:Type="String">Gjinia dhe vendbanimi i mëparshëm                                                         Sex and country of previous residence</Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m37134068"><Data ss:Type="String">Periudha e kthimit                                                     Period of returning</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s177"><Data ss:Type="String">Gjithesj Total</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2001-2004</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2005-2008</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2009-2011*</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="20.25">
+    <Cell ss:MergeDown="3" ss:StyleID="m37134088"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">6735</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1096</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1565</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">4074</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">5372</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">781</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1183</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3408</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">910</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">166</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">244</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">500</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">453</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">149</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">138</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">166</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37134108"><Data ss:Type="String">Meshkuj Male</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">5080</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">783</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1188</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3109</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">4090</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">548</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">898</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2644</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">679</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">134</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">196</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">349</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">311</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">101</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">94</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">116</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37134128"><Data ss:Type="String">Femra Female</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1655</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">313</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">377</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">965</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1282</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">233</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">285</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">764</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">231</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">32</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">48</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">151</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">142</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">48</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">44</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">50</Data></Cell>
+   </Row>
+   <Row ss:Index="22" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) deri ne 1 Tetor 2011</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) until 1 October 2011</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Diber">
+  <Table ss:ExpandedColumnCount="40" ss:ExpandedRowCount="22" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s168" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s168" ss:Width="180" ss:Span="1"/>
+   <Column ss:Index="3" ss:StyleID="s168" ss:Width="66" ss:Span="2"/>
+   <Column ss:Index="6" ss:StyleID="s168" ss:AutoFitWidth="0" ss:Width="75"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10  Popullsia banuese shqiptare që ka jetuar ndonjëherë jashtë shtetit dhe është kthyer pas 1 Janarit 2001 sipas gjinisë, vendbanimit të mëparshëm dhe periudhës së kthimit</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10   Albanian resident population ever residing abroad returned after 1 January 2001 by sex, country of previous residence and the period of returning</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0" ss:StyleID="s169">
+    <Cell ss:StyleID="s168"><Data ss:Type="String">DIBER</Data></Cell>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m37761248"><Data
+      ss:Type="String">Gjinia dhe vendbanimi i mëparshëm                                                         Sex and country of previous residence</Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m37761268"><Data ss:Type="String">Periudha e kthimit                                                     Period of returning</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s177"><Data ss:Type="String">Gjithesj Total</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2001-2004</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2005-2008</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2009-2011*</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37761288"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3589</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">357</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">746</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2486</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1994</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">129</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">368</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1497</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1204</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">115</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">270</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">819</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">391</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">113</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">108</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">170</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37761308"><Data ss:Type="String">Meshkuj Male</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3156</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">311</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">678</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2167</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1743</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">114</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">338</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1291</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1081</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">108</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">248</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">725</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">332</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">89</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">92</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">151</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37761328"><Data ss:Type="String">Femra Female</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">433</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">46</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">68</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">319</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">251</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">15</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">30</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">206</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">123</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">22</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">94</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">59</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">24</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">16</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">19</Data></Cell>
+   </Row>
+   <Row ss:Index="21" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) deri ne 1 Tetor 2011</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) until 1 October 2011</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>6</ActiveRow>
+     <RangeSelection>R7C1:R18C2</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Durres">
+  <Table ss:ExpandedColumnCount="30" ss:ExpandedRowCount="22" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s168" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s168" ss:Width="180" ss:Span="1"/>
+   <Column ss:Index="3" ss:StyleID="s168" ss:Width="66" ss:Span="2"/>
+   <Column ss:Index="6" ss:StyleID="s168" ss:AutoFitWidth="0" ss:Width="73.5"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10  Popullsia banuese shqiptare që ka jetuar ndonjëherë jashtë shtetit dhe është kthyer pas 1 Janarit 2001 sipas gjinisë, vendbanimit të mëparshëm dhe periudhës së kthimit</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10   Albanian resident population ever residing abroad returned after 1 January 2001 by sex, country of previous residence and the period of returning</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0" ss:StyleID="s169">
+    <Cell ss:StyleID="s168"><Data ss:Type="String">DURRES</Data></Cell>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m37761696"><Data
+      ss:Type="String">Gjinia dhe vendbanimi i mëparshëm                                                         Sex and country of previous residence</Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m37761716"><Data ss:Type="String">Periudha e kthimit                                                     Period of returning</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s177"><Data ss:Type="String">Gjithesj Total</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2001-2004</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2005-2008</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2009-2011*</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37761736"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">11498</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2269</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3230</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">5999</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">4871</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">933</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1196</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2742</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">5428</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">963</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1603</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2862</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1199</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">373</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">431</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">395</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37761756"><Data ss:Type="String">Meshkuj Male</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">8146</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1653</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2357</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">4136</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3551</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">662</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">893</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1996</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3784</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">751</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1171</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1862</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">811</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">240</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">293</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">278</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37761776"><Data ss:Type="String">Femra Female</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3352</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">616</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">873</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1863</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1320</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">271</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">303</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">746</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1644</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">212</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">432</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1000</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">388</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">133</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">138</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">117</Data></Cell>
+   </Row>
+   <Row ss:Index="21" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) deri ne 1 Tetor 2011</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) until 1 October 2011</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>24</ActiveRow>
+     <ActiveCol>1</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Elbasan">
+  <Table ss:ExpandedColumnCount="42" ss:ExpandedRowCount="22" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s168" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s168" ss:Width="180" ss:Span="1"/>
+   <Column ss:Index="3" ss:StyleID="s168" ss:Width="66" ss:Span="2"/>
+   <Column ss:Index="6" ss:StyleID="s168" ss:AutoFitWidth="0" ss:Width="68.25"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10  Popullsia banuese shqiptare që ka jetuar ndonjëherë jashtë shtetit dhe është kthyer pas 1 Janarit 2001 sipas gjinisë, vendbanimit të mëparshëm dhe periudhës së kthimit</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10   Albanian resident population ever residing abroad returned after 1 January 2001 by sex, country of previous residence and the period of returning</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0" ss:StyleID="s169">
+    <Cell ss:StyleID="s168"><Data ss:Type="String">ELBASAN</Data></Cell>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m37762144"><Data
+      ss:Type="String">Gjinia dhe vendbanimi i mëparshëm                                                         Sex and country of previous residence</Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m37762164"><Data ss:Type="String">Periudha e kthimit                                                     Period of returning</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s177"><Data ss:Type="String">Gjithesj Total</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2001-2004</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2005-2008</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2009-2011*</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37762184"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">12085</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1738</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2682</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">7665</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">8990</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1218</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1750</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">6022</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2264</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">313</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">653</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1298</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">831</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">207</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">279</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">345</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37762204"><Data ss:Type="String">Meshkuj Male</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">8902</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1249</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2042</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">5611</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">6702</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">851</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1373</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">4478</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1624</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">481</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">893</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">576</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">148</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">188</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">240</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37762224"><Data ss:Type="String">Femra Female</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3183</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">489</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">640</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2054</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2288</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">367</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">377</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1544</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">640</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">63</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">172</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">405</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">255</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">59</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">91</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">105</Data></Cell>
+   </Row>
+   <Row ss:Index="21" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) deri ne 1 Tetor 2011</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) until 1 October 2011</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>6</ActiveRow>
+     <RangeSelection>R7C1:R18C2</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Fier">
+  <Table ss:ExpandedColumnCount="38" ss:ExpandedRowCount="22" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s168" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s168" ss:Width="180" ss:Span="1"/>
+   <Column ss:Index="3" ss:StyleID="s168" ss:Width="66" ss:Span="2"/>
+   <Column ss:Index="6" ss:StyleID="s168" ss:AutoFitWidth="0" ss:Width="78"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10  Popullsia banuese shqiptare që ka jetuar ndonjëherë jashtë shtetit dhe është kthyer pas 1 Janarit 2001 sipas gjinisë, vendbanimit të mëparshëm dhe periudhës së kthimit</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10   Albanian resident population ever residing abroad returned after 1 January 2001 by sex, country of previous residence and the period of returning</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0" ss:StyleID="s169">
+    <Cell ss:StyleID="s168"><Data ss:Type="String">FIER</Data></Cell>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m37762592"><Data
+      ss:Type="String">Gjinia dhe vendbanimi i mëparshëm                                                         Sex and country of previous residence</Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m37762612"><Data ss:Type="String">Periudha e kthimit                                                     Period of returning</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s177"><Data ss:Type="String">Gjithesj Total</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2001-2004</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2005-2008</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2009-2011*</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37762632"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">16515</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2618</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">4206</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">9691</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">12399</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1947</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2931</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">7521</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3277</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">457</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">978</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1842</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">839</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">214</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">297</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">328</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37762652"><Data ss:Type="String">Meshkuj Male</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">12354</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1891</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3233</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">7230</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">9322</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1345</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2280</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">5697</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2448</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">384</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">751</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1313</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">584</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">162</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">202</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">220</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37762672"><Data ss:Type="String">Femra Female</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">4161</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">727</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">973</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2461</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3077</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">602</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">651</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1824</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">829</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">73</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">227</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">529</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">255</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">52</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">95</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">108</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s223"/>
+    <Cell ss:StyleID="s223"/>
+   </Row>
+   <Row ss:Index="21" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) deri ne 1 Tetor 2011</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) until 1 October 2011</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>19</ActiveRow>
+     <ActiveCol>1</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Gjirokaster">
+  <Table ss:ExpandedColumnCount="69" ss:ExpandedRowCount="22" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s168" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s168" ss:Width="180" ss:Span="1"/>
+   <Column ss:Index="3" ss:StyleID="s168" ss:Width="66" ss:Span="2"/>
+   <Column ss:Index="6" ss:StyleID="s168" ss:AutoFitWidth="0" ss:Width="77.25"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10  Popullsia banuese shqiptare që ka jetuar ndonjëherë jashtë shtetit dhe është kthyer pas 1 Janarit 2001 sipas gjinisë, vendbanimit të mëparshëm dhe periudhës së kthimit</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10   Albanian resident population ever residing abroad returned after 1 January 2001 by sex, country of previous residence and the period of returning</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0" ss:StyleID="s169">
+    <Cell ss:StyleID="s168"><Data ss:Type="String">GJIROKASTER</Data></Cell>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m37763040"><Data
+      ss:Type="String">Gjinia dhe vendbanimi i mëparshëm                                                         Sex and country of previous residence</Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m37763060"><Data ss:Type="String">Periudha e kthimit                                                     Period of returning</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s177"><Data ss:Type="String">Gjithesj Total</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2001-2004</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2005-2008</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2009-2011*</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37763080"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">4550</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">946</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1234</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2370</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">4175</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">880</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1096</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2199</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">205</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">30</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">83</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">92</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">170</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">36</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">55</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">79</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37763100"><Data ss:Type="String">Meshkuj Male</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2840</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">555</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">820</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1465</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2580</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">507</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">721</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1352</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">151</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">24</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">62</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">65</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">109</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">24</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">37</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">48</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37763120"><Data ss:Type="String">Femra Female</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1710</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">391</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">414</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">905</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1595</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">373</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">375</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">847</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">54</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">21</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">27</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">61</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">12</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">18</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">31</Data></Cell>
+   </Row>
+   <Row ss:Index="21" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) deri ne 1 Tetor 2011</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) until 1 October 2011</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>6</ActiveRow>
+     <RangeSelection>R7C1:R18C2</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Korce">
+  <Table ss:ExpandedColumnCount="49" ss:ExpandedRowCount="23" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s168" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s168" ss:Width="180" ss:Span="1"/>
+   <Column ss:Index="3" ss:StyleID="s168" ss:Width="66" ss:Span="2"/>
+   <Column ss:Index="6" ss:StyleID="s168" ss:AutoFitWidth="0" ss:Width="68.25"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10  Popullsia banuese shqiptare që ka jetuar ndonjëherë jashtë shtetit dhe është kthyer pas 1 Janarit 2001 sipas gjinisë, vendbanimit të mëparshëm dhe periudhës së kthimit</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10   Albanian resident population ever residing abroad returned after 1 January 2001 by sex, country of previous residence and the period of returning</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0" ss:StyleID="s169">
+    <Cell ss:StyleID="s168"><Data ss:Type="String">KORCE</Data></Cell>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m37763488"><Data
+      ss:Type="String">Gjinia dhe vendbanimi i mëparshëm                                                         Sex and country of previous residence</Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m37763508"><Data ss:Type="String">Periudha e kthimit                                                     Period of returning</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s177"><Data ss:Type="String">Gjithesj Total</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2001-2004</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2005-2008</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2009-2011*</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37763528"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">12080</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2500</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2898</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">6682</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">10283</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2175</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2296</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">5812</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">755</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">111</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">262</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">382</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1042</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">214</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">340</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">488</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37763548"><Data ss:Type="String">Meshkuj Male</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">7890</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1563</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1973</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">4354</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">6755</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1358</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1574</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3823</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">543</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">79</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">189</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">275</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">592</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">126</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">210</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">256</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37763568"><Data ss:Type="String">Femra Female</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">4190</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">937</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">925</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2328</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3528</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">817</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">722</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1989</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">212</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">32</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">73</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">107</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">450</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">88</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">130</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">232</Data></Cell>
+   </Row>
+   <Row ss:Index="22" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) deri ne 1 Tetor 2011</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) until 1 October 2011</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>6</ActiveRow>
+     <RangeSelection>R7C1:R10C1</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Kukes">
+  <Table ss:ExpandedColumnCount="34" ss:ExpandedRowCount="22" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s168" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s168" ss:Width="180" ss:Span="1"/>
+   <Column ss:Index="3" ss:StyleID="s168" ss:Width="66" ss:Span="2"/>
+   <Column ss:Index="6" ss:StyleID="s168" ss:AutoFitWidth="0" ss:Width="79.5"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10  Popullsia banuese shqiptare që ka jetuar ndonjëherë jashtë shtetit dhe është kthyer pas 1 Janarit 2001 sipas gjinisë, vendbanimit të mëparshëm dhe periudhës së kthimit</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10   Albanian resident population ever residing abroad returned after 1 January 2001 by sex, country of previous residence and the period of returning</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0" ss:StyleID="s169">
+    <Cell ss:StyleID="s168"><Data ss:Type="String">KUKES</Data></Cell>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m37763936"><Data
+      ss:Type="String">Gjinia dhe vendbanimi i mëparshëm                                                         Sex and country of previous residence</Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m37763956"><Data ss:Type="String">Periudha e kthimit                                                     Period of returning</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s177"><Data ss:Type="String">Gjithesj Total</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2001-2004</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2005-2008</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2009-2011*</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37763976"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1116</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">193</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">260</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">663</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">456</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">44</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">90</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">322</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">222</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">24</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">47</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">151</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">438</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">125</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">123</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">190</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37763996"><Data ss:Type="String">Meshkuj Male</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">958</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">159</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">233</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">566</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">408</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">40</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">86</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">282</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">186</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">19</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">42</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">125</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">364</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">105</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">159</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37764016"><Data ss:Type="String">Femra Female</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">158</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">34</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">27</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">97</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">48</Data></Cell>
+    <Cell ss:StyleID="s308"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:StyleID="s308"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:StyleID="s308"><Data ss:Type="Number">40</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">36</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">26</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">74</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">25</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">18</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">31</Data></Cell>
+   </Row>
+   <Row ss:Index="21" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) deri ne 1 Tetor 2011</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) until 1 October 2011</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Lezhe">
+  <Table ss:ExpandedColumnCount="38" ss:ExpandedRowCount="22" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s168" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s168" ss:Width="180" ss:Span="1"/>
+   <Column ss:Index="3" ss:StyleID="s168" ss:Width="66" ss:Span="2"/>
+   <Column ss:Index="6" ss:StyleID="s168" ss:AutoFitWidth="0" ss:Width="65.25"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10  Popullsia banuese shqiptare që ka jetuar ndonjëherë jashtë shtetit dhe është kthyer pas 1 Janarit 2001 sipas gjinisë, vendbanimit të mëparshëm dhe periudhës së kthimit</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10   Albanian resident population ever residing abroad returned after 1 January 2001 by sex, country of previous residence and the period of returning</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0" ss:StyleID="s169">
+    <Cell ss:StyleID="s168"><Data ss:Type="String">LEZHE</Data></Cell>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m37764384"><Data
+      ss:Type="String">Gjinia dhe vendbanimi i mëparshëm                                                         Sex and country of previous residence</Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m37764404"><Data ss:Type="String">Periudha e kthimit                                                     Period of returning</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s177"><Data ss:Type="String">Gjithesj Total</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2001-2004</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2005-2008</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2009-2011*</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37764424"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">6837</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1097</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1767</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3973</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3773</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">593</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">878</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2302</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2504</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">320</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">696</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1488</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">560</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">184</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">193</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">183</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37764444"><Data ss:Type="String">Meshkuj Male</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">5003</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">807</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1344</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2852</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2758</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">427</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">669</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1662</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1849</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">252</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">541</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1056</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">396</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">128</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">134</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">134</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37764464"><Data ss:Type="String">Femra Female</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1834</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">290</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">423</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1121</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1015</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">166</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">209</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">640</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">655</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">68</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">155</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">432</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">164</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">56</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">59</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">49</Data></Cell>
+   </Row>
+   <Row ss:Index="21" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) deri ne 1 Tetor 2011</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) until 1 October 2011</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Shkoder">
+  <Table ss:ExpandedColumnCount="41" ss:ExpandedRowCount="22" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s168" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s168" ss:Width="180" ss:Span="1"/>
+   <Column ss:Index="3" ss:StyleID="s168" ss:Width="66" ss:Span="2"/>
+   <Column ss:Index="6" ss:StyleID="s168" ss:AutoFitWidth="0" ss:Width="72"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10  Popullsia banuese shqiptare që ka jetuar ndonjëherë jashtë shtetit dhe është kthyer pas 1 Janarit 2001 sipas gjinisë, vendbanimit të mëparshëm dhe periudhës së kthimit</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10   Albanian resident population ever residing abroad returned after 1 January 2001 by sex, country of previous residence and the period of returning</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0" ss:StyleID="s169">
+    <Cell ss:StyleID="s168"><Data ss:Type="String">SHKODER</Data></Cell>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m37764832"><Data
+      ss:Type="String">Gjinia dhe vendbanimi i mëparshëm                                                         Sex and country of previous residence</Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m37764852"><Data ss:Type="String">Periudha e kthimit                                                     Period of returning</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s177"><Data ss:Type="String">Gjithesj Total</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2001-2004</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2005-2008</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2009-2011*</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37764872"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">7893</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1495</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2240</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">4158</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2446</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">380</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">592</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1474</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3612</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">465</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1018</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2129</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1835</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">650</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">630</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">555</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37764892"><Data ss:Type="String">Meshkuj Male</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">5467</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1059</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1584</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2824</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1788</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">270</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">447</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1071</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2476</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">363</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">722</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1391</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1203</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">426</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">415</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">362</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m37764912"><Data ss:Type="String">Femra Female</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2426</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">436</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">656</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1334</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">658</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">110</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">145</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">403</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1136</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">102</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">296</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">738</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">632</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">224</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">215</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">193</Data></Cell>
+   </Row>
+   <Row ss:Index="21" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) deri ne 1 Tetor 2011</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) until 1 October 2011</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <TopRowVisible>2</TopRowVisible>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>7</ActiveRow>
+     <ActiveCol>1</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Tirane">
+  <Table ss:ExpandedColumnCount="45" ss:ExpandedRowCount="23" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s168" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s168" ss:Width="180" ss:Span="1"/>
+   <Column ss:Index="3" ss:StyleID="s168" ss:Width="66" ss:Span="2"/>
+   <Column ss:Index="6" ss:StyleID="s168" ss:AutoFitWidth="0" ss:Width="73.5"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10  Popullsia banuese shqiptare që ka jetuar ndonjëherë jashtë shtetit dhe është kthyer pas 1 Janarit 2001 sipas gjinisë, vendbanimit të mëparshëm dhe periudhës së kthimit</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10   Albanian resident population ever residing abroad returned after 1 January 2001 by sex, country of previous residence and the period of returning</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0" ss:StyleID="s169">
+    <Cell ss:StyleID="s168"><Data ss:Type="String">TIRANE</Data></Cell>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m47296736"><Data
+      ss:Type="String">Gjinia dhe vendbanimi i mëparshëm                                                         Sex and country of previous residence</Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m47296756"><Data ss:Type="String">Periudha e kthimit                                                     Period of returning</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s177"><Data ss:Type="String">Gjithesj Total</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2001-2004</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2005-2008</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2009-2011*</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m47296776"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">39320</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">10607</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">12100</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">16613</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">18257</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">5302</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">4964</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">7991</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">10588</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2112</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3439</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">5037</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">10475</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3193</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3697</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3585</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m47296796"><Data ss:Type="String">Meshkuj Male</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">25296</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">6828</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">7865</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">10603</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">11670</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3258</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3185</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">5227</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">7112</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1514</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2353</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3245</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">6514</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2056</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2327</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2131</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m47296816"><Data ss:Type="String">Femra Female</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">14024</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3779</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">4235</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">6010</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">6587</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2044</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1779</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2764</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3476</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">598</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1086</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1792</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3961</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1137</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1370</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1454</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s223"/>
+    <Cell ss:StyleID="s223"/>
+   </Row>
+   <Row ss:Index="22" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) deri ne 1 Tetor 2011</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) until 1 October 2011</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Vlore">
+  <Table ss:ExpandedColumnCount="28" ss:ExpandedRowCount="23" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s168" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s168" ss:Width="180" ss:Span="1"/>
+   <Column ss:Index="3" ss:StyleID="s168" ss:Width="66" ss:Span="2"/>
+   <Column ss:Index="6" ss:StyleID="s168" ss:AutoFitWidth="0" ss:Width="68.25"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10  Popullsia banuese shqiptare që ka jetuar ndonjëherë jashtë shtetit dhe është kthyer pas 1 Janarit 2001 sipas gjinisë, vendbanimit të mëparshëm dhe periudhës së kthimit</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s167">
+    <Cell><Data ss:Type="String">1.1.10   Albanian resident population ever residing abroad returned after 1 January 2001 by sex, country of previous residence and the period of returning</Data></Cell>
+   </Row>
+   <Row ss:Index="4" ss:AutoFitHeight="0" ss:StyleID="s169">
+    <Cell ss:StyleID="s168"><Data ss:Type="String">VLORE</Data></Cell>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+    <Cell ss:StyleID="s168"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="m47297184"><Data
+      ss:Type="String">Gjinia dhe vendbanimi i mëparshëm                                                         Sex and country of previous residence</Data></Cell>
+    <Cell ss:MergeAcross="3" ss:StyleID="m47297204"><Data ss:Type="String">Periudha e kthimit                                                     Period of returning</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:StyleID="s177"><Data ss:Type="String">Gjithesj Total</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2001-2004</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2005-2008</Data></Cell>
+    <Cell ss:StyleID="s177"><Data ss:Type="String">2009-2011*</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m47297224"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">17609</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3798</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">4954</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">8857</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">13401</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2957</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3608</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">6836</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3556</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">635</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1148</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1773</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">652</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">206</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">198</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">248</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m47297244"><Data ss:Type="String">Meshkuj Male</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">10920</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2372</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3154</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">5394</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">8001</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1752</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2190</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">4059</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2476</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">469</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">825</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1182</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">443</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">151</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">139</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">153</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:MergeDown="3" ss:StyleID="m47297264"><Data ss:Type="String">Femra Female</Data></Cell>
+    <Cell ss:StyleID="s188"><Data ss:Type="String">Gjithe vendet All countries</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">6689</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1426</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1800</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">3463</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Greqi Greece</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">5400</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1205</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1418</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">2777</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Itali Italy</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">1080</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">166</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">323</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">591</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:Index="2" ss:StyleID="s188"><Data ss:Type="String">Të tjera Others</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">209</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">55</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">59</Data></Cell>
+    <Cell ss:StyleID="s180"><Data ss:Type="Number">95</Data></Cell>
+   </Row>
+   <Row ss:Index="22" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) deri ne 1 Tetor 2011</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">(*) until 1 October 2011</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <ss:DocumentProperties xmlns="urn:schemas-microsoft-com:office">
+   <ss:Author>usersas1</ss:Author>
+   <ss:LastAuthor>usersas1</ss:LastAuthor>
+   <ss:Created>2013-03-25T14:33:46</ss:Created>
+   <ss:LastSaved>2013-03-25T14:33:46</ss:LastSaved>
+   <ss:Company>SAS Institute Inc. http://www.sas.com</ss:Company>
+   <ss:Version>9.03.01M0P06072011</ss:Version>
+  </ss:DocumentProperties>
+</Workbook>

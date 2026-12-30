@@ -1,0 +1,436 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Version>11.9999</Version>
+ </DocumentProperties>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>10005</WindowHeight>
+  <WindowWidth>10005</WindowWidth>
+  <WindowTopX>120</WindowTopX>
+  <WindowTopY>135</WindowTopY>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:Family="Swiss" ss:Size="11" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s21">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s22">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s37">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s38">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s39">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s40">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s41">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s42">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="#,##0"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s43">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="#,##0"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s44">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s47">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Sheet1">
+  <Table ss:ExpandedColumnCount="10" ss:ExpandedRowCount="24" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s21" ss:DefaultRowHeight="12">
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="150.75"/>
+   <Column ss:StyleID="s21" ss:Width="57.75" ss:Span="8"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s22">
+    <Cell ss:StyleID="s47"><Data ss:Type="String">1.4.2 Popullsia banuese në Njësitë Ekonomike Familjare sipas lidhjes me personin e referencës, zonës urbane dhe rurale dhe gjinisë së personit të referencës</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s22">
+    <Cell ss:StyleID="s47"><Data ss:Type="String">1.4.2 Resident population in private households by relationship to the reference person, urban and rural area and sex of the reference person</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s22"/>
+   <Row ss:AutoFitHeight="0" ss:Height="31.5">
+    <Cell ss:MergeDown="2" ss:StyleID="s37"><Data ss:Type="String">Lidhja me personin e referencës  Relationship to the reference person</Data></Cell>
+    <Cell ss:MergeAcross="8" ss:StyleID="s38"><Data ss:Type="String">Zona urbane dhe rurale dhe gjinia                                                                                                                                                                  Urban and rural area and sex</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:MergeAcross="2" ss:StyleID="s39"><Data ss:Type="String">Gjithsej                                                         Total </Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="s39"><Data ss:Type="String">Urbane                                                             Urban</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="s39"><Data ss:Type="String">Rurale                                                           Rural</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s40"><Data ss:Type="String">Gjithsej                                                         Total </Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Meshkuj Male</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Femra Female</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Meshkuj Male</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Femra Female</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Meshkuj Male</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">Femra Female</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:MergeDown="1" ss:StyleID="s41"><Data ss:Type="String">Gjithsej                                                 Total</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">2784539</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">1395749</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">1388790</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">1485184</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">737152</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">748032</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">1299355</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">658597</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">640758</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell ss:Index="2" ss:StyleID="s43"/>
+    <Cell ss:StyleID="s43"/>
+    <Cell ss:StyleID="s43"/>
+    <Cell ss:StyleID="s43"/>
+    <Cell ss:StyleID="s43"/>
+    <Cell ss:StyleID="s43"/>
+    <Cell ss:StyleID="s43"/>
+    <Cell ss:StyleID="s43"/>
+    <Cell ss:StyleID="s43"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="26.25">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Personi i referencës                Reference person</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">722262</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">619525</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">102737</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">409309</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">338563</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">70746</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">312953</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">280962</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">31991</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Burri/gruaja                                   Spouse</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">593662</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">15286</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">578376</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">322903</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">10383</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">312520</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">270759</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">4903</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">265856</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Bashkjetues                            Cohabiting partner</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">7714</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">1458</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">6256</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">4129</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">746</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">3383</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">3585</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">712</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">2873</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.75">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Djali/vajza                                            Child</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">1055995</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">625636</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">430359</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">550559</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">321572</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">228987</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">505436</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">304064</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">201372</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.75">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Nipi/mbesa(fëmija i djali/vajzës) Grandchild</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">139934</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">73678</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">66256</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">67527</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">35583</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">31944</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">72407</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">38095</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">34312</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="25.5">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Nëna/babai                                     Parent</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">96214</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">26415</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">69799</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">43660</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">11854</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">31806</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">52554</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">14561</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">37993</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="28.5">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Vëllai/motra                        Brother/sister</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">23897</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">12294</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">11603</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">12642</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">6013</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">6629</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">11255</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">6281</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">4974</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Nipi/mbesa(fëmija i vëllait/motrës) Nephew/niece</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">8905</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">4551</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">4354</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">4370</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">2253</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">2117</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">4535</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">2298</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">2237</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Kunati/kunata                          Brother/sister-in-law</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">5877</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">1678</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">4199</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">2554</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">751</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">1803</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">3323</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">927</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">2396</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Njerka/njerku  Stepmother/stepfather</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">672</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">215</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">457</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">329</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">119</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">210</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">343</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">96</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">247</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Gjyshi/gjyshja                          Grandparent</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">3016</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">789</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">2227</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">1362</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">336</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">1026</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">1654</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">453</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">1201</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Dhëndri/Nusja                       Son/Daughter in law</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">92604</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">2792</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">89812</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">44891</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">1742</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">43149</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">47713</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">1050</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">46663</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.75">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Vjehrri/Vjehrra                   Father/Mother in law</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">8253</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">1746</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">6507</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">4510</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">1009</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">3501</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">3743</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">737</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">3006</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.75">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Xhaxha/hallë/dajë/teze                          Uncle/aunt</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">1115</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">481</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">634</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">419</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">141</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">278</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">696</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">340</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">356</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Familjarë të tjerë                                               Other relative</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">2842</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">1004</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">1838</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">1608</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">614</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">994</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">1234</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">390</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">844</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Asnjë lidhje familjare                      Non-related person</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">21577</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">8201</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">13376</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">14412</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">5473</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">8939</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">7165</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">2728</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="Number">4437</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>1</ActiveRow>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <ss:DocumentProperties xmlns="urn:schemas-microsoft-com:office">
+   <ss:Author>usersas1</ss:Author>
+   <ss:LastAuthor>usersas1</ss:LastAuthor>
+   <ss:Created>2012-11-22T21:28:06</ss:Created>
+   <ss:LastSaved>2012-11-22T21:28:06</ss:LastSaved>
+   <ss:Company>SAS Institute Inc. http://www.sas.com</ss:Company>
+   <ss:Version>9.03.01M0P06072011</ss:Version>
+  </ss:DocumentProperties>
+</Workbook>

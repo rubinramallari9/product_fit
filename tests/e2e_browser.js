@@ -1,0 +1,97 @@
+// End-to-end check of the web app in a real browser.
+//
+// 1. .venv/bin/python web/server.py   2. open http://127.0.0.1:8765 (car loan loaded)
+// 3. paste this file into the DevTools console. It edits the profile in the page only (it never saves)
+//    and prints PASS/FAIL per step, plus any CSP violation or script error.
+(async () => {
+  const results = [], csp = [], errs = [];
+  document.addEventListener("securitypolicyviolation", (e) => csp.push(e.violatedDirective + " " + e.blockedURI));
+  window.addEventListener("error", (e) => errs.push(e.message));
+  const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
+  const wait = (ms = 450) => new Promise((r) => setTimeout(r, ms));
+  const until = async (fn, ms = 3000) => { const t = Date.now(); while (Date.now() - t < ms) { try { if (fn()) return true; } catch {} await wait(50); } return false; };
+  const ok = (name, cond, detail = "") => results.push(`${cond ? "PASS" : "FAIL"} ${name}${detail ? " — " + detail : ""}`);
+  const input = (el, v, ev = "input") => { el.value = v; el.dispatchEvent(new Event(ev, {bubbles: true})); };
+  const status = () => $("#status").dataset.state;
+  const kpi = (label) => $$(".kpi").find((k) => k.querySelector("dt").textContent === label)?.querySelector("dd").textContent;
+  try {
+    await until(() => status() === "ok");
+    ok("page loads and scores", $$("#summary tr[data-dim]").length === 33, $$("#summary tr[data-dim]").length + " rows");
+    ok("products listed", $$("#productSel option").length >= 4);
+    ok("heat map 6×12", $$("#heat tbody tr").length === 6 && $$("#heat tbody tr:first-child td").length === 12);
+    ok("7 default sets", $$("#defaultSets input").length === 7);
+    const pay0 = kpi("Monthly payment");
+    ok("monthly payment", pay0 === "24,046ALL", pay0);
+    input($("#lAmount"), "3000000"); await until(() => kpi("Monthly payment") !== pay0);
+    ok("typed amount 3,000,000 accepted", kpi("Monthly payment") === "48,091ALL" && $("#alert").hidden, kpi("Monthly payment"));
+    input($("#lAmount"), "1234567"); await until(() => kpi("Monthly payment") !== "48,091ALL");
+    ok("odd amount accepted", $("#alert").hidden && $("#lAmount").getAttribute("aria-invalid") === "false");
+    input($("#lTerm"), "0"); await until(() => status() === "error");
+    ok("invalid term shows an error", !$("#alert").hidden && /Term/.test($("#alert").textContent));
+    ok("invalid field is marked", $("#lTerm").getAttribute("aria-invalid") === "true");
+    input($("#lTerm"), "60"); await until(() => status() === "ok");
+    ok("error clears when fixed", $("#alert").hidden);
+    input($("#lAmount"), "1500000"); await until(() => kpi("Monthly payment") === "24,046ALL");
+    input($("#eMin"), "30"); await until(() => kpi("Eligible ages")?.startsWith("30"));
+    ok("eligibility updates ages", kpi("Eligible ages") === "30–65", kpi("Eligible ages"));
+    ok("18-24 band dropped", !$$("#heat tbody th").some((t) => t.textContent === "18-24"));
+    input($("#eMin"), "21"); await until(() => kpi("Eligible ages") === "21–65");
+    $('#summary tr[data-dim="qark"]').click(); await wait(150);
+    ok("summary row opens the attribute", $("#editor h3").textContent === "County (qark)");
+    const rows0 = $$("#ranking tbody tr").length, top = $("#ranking tbody tr .seg-name").textContent;
+    $("#ranking [data-ex]").click(); await until(() => $("#ranking .excluded"));
+    ok("exclude removes a segment", $$("#ranking tbody tr").length === rows0 - 1 && $("#ranking .excluded")?.textContent.includes(top), top);
+    ok("excluded county leaves the heat map", !$$("#heat thead th").some((t) => t.textContent === top));
+    $("#ranking [data-inc]").click(); await until(() => !$("#ranking .excluded"));
+    ok("restore brings it back", $$("#ranking tbody tr").length === rows0);
+    const last = $$("#ranking tbody tr").at(-1).querySelector(".seg-name").textContent;
+    input($$("#ranking .bonus").at(-1), "100", "change"); await until(() => $("#ranking tbody tr .seg-name").textContent === last);
+    ok("bonus moves a segment to the top", $("#ranking tbody tr .seg-name").textContent === last, last);
+    input($$("#ranking .bonus").find((b) => b.dataset.seg === last), "", "change"); await wait();
+    const nCrit = $$("#editor tr[data-i]").length;
+    $('#editor tr[data-i="0"] [data-dir="lower"]').click(); await wait();
+    ok("direction toggles", $('#editor tr[data-i="0"] [data-dir="lower"]').getAttribute("aria-pressed") === "true");
+    input($('#editor tr[data-i="0"] .cw'), "1"); await wait();
+    ok("weight and share update", $('#editor tr[data-i="0"] output').textContent === "1.00");
+    const add = $("#addCrit"); input(add, add.options[1].value, "change"); await wait();
+    ok("criterion added", $$("#editor tr[data-i]").length === nCrit + 1);
+    $$("#editor [data-remove]").at(-1).click(); await wait();
+    ok("criterion removed", $$("#editor tr[data-i]").length === nCrit);
+    ok("badge says custom", $("#specBadge").textContent === "Custom criteria");
+    $("#resetDim").click(); await wait();
+    ok("reset to defaults", $("#specBadge").textContent.startsWith("Default"));
+    $("#offDim").click(); await wait();
+    ok("attribute turned off", !$('#summary tr[data-dim="qark"]') && !!$('#attrNav [data-on="qark"]') && $("#heatPanel").hidden);
+    $('#attrNav [data-on="qark"]').click(); await wait();
+    ok("attribute turned back on", !!$('#summary tr[data-dim="qark"]') && !$("#heatPanel").hidden);
+    $('#attrNav [data-add="citizenship"]').click(); await wait();
+    ok("not-scored attribute added", !!$('#summary tr[data-dim="citizenship"]'));
+    const travel = $('#defaultSets input[value="travel"]'); travel.checked = true; travel.dispatchEvent(new Event("change", {bubbles: true})); await wait();
+    ok("default set adds its attributes", $$("#summary tr[data-dim]").length === 38, $$("#summary tr[data-dim]").length + " rows");
+    $('#genderSeg [data-g="total"]').focus();
+    $("#genderSeg").dispatchEvent(new KeyboardEvent("keydown", {key: "ArrowRight", bubbles: true})); await wait();
+    ok("arrow key picks Women", $('#genderSeg [data-g="female"]').getAttribute("aria-checked") === "true");
+    ok("gender attribute hidden for one gender", !$('#summary tr[data-dim="gender"]'));
+    $('#genderSeg [data-g="total"]').click(); await wait();
+    input($("#attrSelect"), "vehicle_fuel", "change"); await wait(150);
+    ok("attribute select works", $("#editor h3").textContent === "Car fuel");
+    input($("#pName"), '<img src=x onerror="window.pwned=1">Kredi'); await wait();
+    ok("markup in the name is shown as text", $("#prodTitle").textContent.startsWith("<img") && !$("#prodTitle img") && !window.pwned);
+    input($("#pId"), "Bad ID!");
+    ok("id is sanitised as you type", $("#pId").value === "bad_id_", $("#pId").value);
+    ok("unsaved marker", $("#saveProfileBtn").textContent.includes("•"));
+    $("#newBtn").click(); await until(() => status() === "ok" && $("#prodTitle").textContent === "New product"); await wait(300);
+    ok("new product scores with retail defaults", $$("#summary tr[data-dim]").length === 29, $$("#summary tr[data-dim]").length + " rows");
+    const sel = $("#productSel"); sel.value = "car_loan"; sel.dispatchEvent(new Event("change"));
+    await until(() => $("#prodTitle").textContent.startsWith("Kredi") && status() === "ok"); await wait(200);
+    ok("product reload discards edits", kpi("Monthly payment") === "24,046ALL" && !$("#saveProfileBtn").textContent.includes("•"));
+    for (let i = 1; i <= 15; i++) input($("#lAmount"), String(1000000 + i * 100000));
+    await until(() => status() === "ok" && kpi("Monthly payment") === "40,076ALL", 4000);
+    ok("rapid edits settle on the last value", kpi("Monthly payment") === "40,076ALL", kpi("Monthly payment"));
+    sel.dispatchEvent(new Event("change")); await until(() => status() === "ok");
+  } catch (e) { ok("script ran to the end", false, e.message); }
+  ok("no CSP violations", csp.length === 0, csp.join("; "));
+  ok("no script errors", errs.length === 0, errs.join("; "));
+  console.log(results.join("\n"));
+  console.log(`${results.filter((r) => r.startsWith("PASS")).length}/${results.length} passed`);
+})();

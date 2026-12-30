@@ -1,0 +1,1755 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Version>11.9999</Version>
+ </DocumentProperties>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>10005</WindowHeight>
+  <WindowWidth>10005</WindowWidth>
+  <WindowTopX>120</WindowTopX>
+  <WindowTopY>135</WindowTopY>
+  <TabRatio>923</TabRatio>
+  <ActiveSheet>11</ActiveSheet>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:Family="Swiss" ss:Size="11" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s21">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s23">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s24">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s25">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s26">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s27">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat ss:Format="#,##0"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s28">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s29">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat ss:Format="Fixed"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s30">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s31">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s32">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="Fixed"/>
+   <Protection/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="BERAT">
+  <Table ss:ExpandedColumnCount="15" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s21" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s21" ss:Width="252"/>
+   <Column ss:StyleID="s21" ss:Width="57.75" ss:Span="1"/>
+   <Row ss:AutoFitHeight="0" ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Popullsia banuese sipas përkatësisë fetare</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Resident population by religion affiliation</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="12"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s24">
+    <Cell><Data ss:Type="String">BERAT</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përkatësia fetare Religion affiliation</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">141944</Data></Cell>
+    <Cell ss:StyleID="s28" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Myslimanë Muslims</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">71226</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">50.178943808826013</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Bektashinj Bektashi</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">11681</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">8.2293016964436685</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Katolikë Catholics</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1631</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.1490446936820153</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ortodoks Orthodox</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">10624</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">7.484641830581074</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ungjillorë Evangelists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">71</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">5.0019726089161928E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjerë të krishterë  Other Christians</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">290</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.20430592346277407</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Besimtarë të pacilësuar* Believers without denomination*</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">11981</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">8.4406526517499856</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ateist Atheists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">4855</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.4203629600405794</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">52</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.6634165586428451E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Preferojnë të mos përgjigjem Prefer not to answer</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">27017</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">19.033562531702643</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">2516</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.7725300118356535</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>1</ActiveRow>
+     <RangeSelection>R2C1:R2C3</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="DIBER">
+  <Table ss:ExpandedColumnCount="15" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s21" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s21" ss:Width="252"/>
+   <Column ss:StyleID="s21" ss:Width="57.75" ss:Span="1"/>
+   <Row ss:AutoFitHeight="0" ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Popullsia banuese sipas përkatësisë fetare</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Resident population by religion affiliation</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s24">
+    <Cell><Data ss:Type="String">DIBËR</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përkatësia fetare Religion affiliation</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">137047</Data></Cell>
+    <Cell ss:StyleID="s28" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Myslimanë Muslims</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">111551</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">81.396163360015166</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Bektashinj Bektashi</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">5264</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.8410180449043025</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Katolikë Catholics</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">2799</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.0423650280560683</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ortodoks Orthodox</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">123</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">8.9750231672345984E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ungjillorë Evangelists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">16</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.1674826884207607E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjerë të krishterë  Other Christians</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">12</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">8.7561201631557051E-3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Besimtarë të pacilësuar* Believers without denomination*</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">5970</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">4.3561697811699638</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ateist Atheists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">929</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.67786963596430416</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.6483834013148774E-3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Preferojnë të mos përgjigjem Prefer not to answer</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">8502</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">6.2037111355958174</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1876</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.3688734521733419</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>1</ActiveRow>
+     <RangeSelection>R2C1:R2C3</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Durrës">
+  <Table ss:ExpandedColumnCount="31" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s21" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s21" ss:Width="252"/>
+   <Column ss:StyleID="s21" ss:Width="57.75" ss:Span="1"/>
+   <Row ss:AutoFitHeight="0" ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Popullsia banuese sipas përkatësisë fetare</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Resident population by religion affiliation</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s24">
+    <Cell><Data ss:Type="String">DURRËS</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përkatësia fetare Religion affiliation</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">262785</Data></Cell>
+    <Cell ss:StyleID="s28" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Myslimanë Muslims</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">177274</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">67.459710409650469</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Bektashinj Bektashi</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">4215</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.6039728294994009</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Katolikë Catholics</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">19322</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">7.3527788876838471</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ortodoks Orthodox</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">8675</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.3011777688985293</Data></Cell>
+    <Cell ss:Index="7"><Data ss:Type="String">d</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ungjillorë Evangelists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">325</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.12367524782616968</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjerë të krishterë  Other Christians</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">167</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">6.3550050421447193E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Besimtarë të pacilësuar* Believers without denomination*</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">9131</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.4747036550792476</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ateist Atheists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">2901</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.1039442890575946</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">41</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.5602108187301407E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Preferojnë të mos përgjigjem Prefer not to answer</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">33754</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">12.844720969613943</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">6980</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.6561637840820445</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>12</ActiveRow>
+     <ActiveCol>5</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Elbasan">
+  <Table ss:ExpandedColumnCount="27" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s21" ss:DefaultRowHeight="12">
+   <Column ss:StyleID="s21" ss:Width="252"/>
+   <Column ss:StyleID="s21" ss:Width="57.75" ss:Span="1"/>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Popullsia banuese sipas përkatësisë fetare</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Resident population by religion affiliation</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s24">
+    <Cell><Data ss:Type="String">ELBASAN</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="72">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përkatësia fetare Religion affiliation</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">295827</Data></Cell>
+    <Cell ss:StyleID="s28" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Myslimanë Muslims</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">190550</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">64.412646580602853</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Bektashinj Bektashi</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1515</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.51212363983003584</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Katolikë Catholics</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3054</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.0323601293999534</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ortodoks Orthodox</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">15295</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">5.1702515321454774</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ungjillorë Evangelists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">147</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">4.9691204656775755E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjerë të krishterë  Other Christians</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">95</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.2113363553698614E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="24">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Besimtarë të pacilësuar* Believers without denomination*</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">30161</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">10.195485875190567</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ateist Atheists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">9679</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.2718446930131462</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">8</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.7042832466272516E-3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Preferojnë të mos përgjigjem Prefer not to answer</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">39313</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">13.289185909332144</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">6010</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.0315927890287231</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>24</ActiveRow>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Fier">
+  <Table ss:ExpandedColumnCount="39" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s21" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s21" ss:Width="252"/>
+   <Column ss:StyleID="s21" ss:Width="57.75" ss:Span="1"/>
+   <Row ss:AutoFitHeight="0" ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Popullsia banuese sipas përkatësisë fetare</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Resident population by religion affiliation</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s24">
+    <Cell><Data ss:Type="String">FIER</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përkatësia fetare Religion affiliation</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">310331</Data></Cell>
+    <Cell ss:StyleID="s28" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Myslimanë Muslims</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">150559</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">48.515617195832839</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Bektashinj Bektashi</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3137</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.0108561503684774</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Katolikë Catholics</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">6149</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.9814327282804487</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ortodoks Orthodox</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">42695</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">13.757890768244231</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ungjillorë Evangelists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">331</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.1066603078648282</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjerë të krishterë  Other Christians</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">174</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">5.6069164859456518E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Besimtarë të pacilësuar* Believers without denomination*</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">22186</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">7.1491407561603575</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ateist Atheists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">11190</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.6058273263064273</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">58</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.8689721619818838E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Preferojnë të mos përgjigjem Prefer not to answer</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">64960</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">20.932488214197097</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">8892</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.8653276662660194</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>20</ActiveRow>
+     <ActiveCol>5</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Gjirokastër">
+  <Table ss:ExpandedColumnCount="29" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s21" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s21" ss:Width="252"/>
+   <Column ss:StyleID="s21" ss:Width="57.75" ss:Span="1"/>
+   <Row ss:AutoFitHeight="0" ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Popullsia banuese sipas përkatësisë fetare</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Resident population by religion affiliation</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s24">
+    <Cell><Data ss:Type="String">GJIROKASTËR</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përkatësia fetare Religion affiliation</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">72176</Data></Cell>
+    <Cell ss:StyleID="s28" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Myslimanë Muslims</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">27815</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">38.537741077366441</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Bektashinj Bektashi</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">6118</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">8.4765018842828646</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Katolikë Catholics</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1493</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.0685546442030591</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ortodoks Orthodox</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">12583</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">17.433772999334959</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ungjillorë Evangelists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">59</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">8.1744624251828865E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjerë të krishterë  Other Christians</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">50</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">6.9275105298160056E-2</Data></Cell>
+    <Cell ss:Index="9"><Data ss:Type="String">Gjirokastër</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Besimtarë të pacilësuar* Believers without denomination*</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">6050</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">8.3822877410773664</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ateist Atheists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">4550</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">6.3040345821325641</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">52</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">7.2046109510086456E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Preferojnë të mos përgjigjem Prefer not to answer</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">10945</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">15.164320549767234</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">2461</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.4097206827754376</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>6</ActiveRow>
+     <ActiveCol>2</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Korçë">
+  <Table ss:ExpandedColumnCount="31" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s21" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s21" ss:Width="252"/>
+   <Column ss:StyleID="s21" ss:Width="57.75" ss:Span="1"/>
+   <Row ss:AutoFitHeight="0" ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Popullsia banuese sipas përkatësisë fetare</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Resident population by religion affiliation</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s24">
+    <Cell><Data ss:Type="String">KORÇË</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përkatësia fetare Religion affiliation</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">220357</Data></Cell>
+    <Cell ss:StyleID="s28" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Myslimanë Muslims</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">129964</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">58.978838884174309</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Bektashinj Bektashi</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">4558</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.0684616327141865</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Katolikë Catholics</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">2492</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.1308921432039827</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ortodoks Orthodox</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">35814</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">16.252717181664302</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ungjillorë Evangelists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">660</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.2995139705114882</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjerë të krishterë  Other Christians</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">122</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">5.5364703640002358E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Besimtarë të pacilësuar* Believers without denomination*</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">15078</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">6.8425327990488158</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ateist Atheists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">4007</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.818412848241717</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">24</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.0891417109508661E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Preferojnë të mos përgjigjem Prefer not to answer</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">22595</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">10.253815399556174</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">5043</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.2885590201355073</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>12</ActiveRow>
+     <ActiveCol>5</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Kukës">
+  <Table ss:ExpandedColumnCount="39" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s21" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s21" ss:Width="252"/>
+   <Column ss:StyleID="s21" ss:Width="57.75" ss:Span="1"/>
+   <Row ss:AutoFitHeight="0" ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Popullsia banuese sipas përkatësisë fetare</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Resident population by religion affiliation</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s24">
+    <Cell><Data ss:Type="String">KUKËS</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përkatësia fetare Religion affiliation</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">85292</Data></Cell>
+    <Cell ss:StyleID="s28" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Myslimanë Muslims</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">71483</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">83.809735965858465</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Bektashinj Bektashi</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">4.6897716081226839E-3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Katolikë Catholics</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">2236</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.6215823289405806</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ortodoks Orthodox</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">22</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.5793743844674762E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ungjillorë Evangelists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">23</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.6966186746705433E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjerë të krishterë  Other Christians</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">31</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.6345729962950803E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Besimtarë të pacilësuar* Believers without denomination*</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">2095</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.4562678797542561</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ateist Atheists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">284</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.33297378417671059</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.5173287060920135E-3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Preferojnë të mos përgjigjem Prefer not to answer</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">6989</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">8.1942034422923609</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">2122</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.4879238381090842</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>1</ActiveRow>
+     <RangeSelection>R2C1:R2C3</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Lezhë">
+  <Table ss:ExpandedColumnCount="35" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s21" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s21" ss:Width="252"/>
+   <Column ss:StyleID="s21" ss:Width="57.75" ss:Span="1"/>
+   <Row ss:AutoFitHeight="0" ss:Height="14.25">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Popullsia banuese sipas përkatësisë fetare</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Resident population by religion affiliation</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s24">
+    <Cell><Data ss:Type="String">LEZHË</Data></Cell>
+    <Cell ss:Index="3" ss:StyleID="s30"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s31"/>
+    <Cell ss:StyleID="s31"/>
+    <Cell ss:StyleID="s31"/>
+    <Cell ss:StyleID="s31"/>
+    <Cell ss:StyleID="s31"/>
+    <Cell ss:StyleID="s31"/>
+    <Cell ss:StyleID="s31"/>
+    <Cell ss:StyleID="s31"/>
+    <Cell ss:StyleID="s31"/>
+    <Cell ss:StyleID="s31"/>
+    <Cell ss:StyleID="s31"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përkatësia fetare Religion affiliation</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">134027</Data></Cell>
+    <Cell ss:StyleID="s28" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Myslimanë Muslims</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">19845</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">14.806718049348266</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Bektashinj Bektashi</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">177</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.13206294254142822</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Katolikë Catholics</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">97014</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">72.383922642452632</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ortodoks Orthodox</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">333</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.24845740037455141</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ungjillorë Evangelists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">85</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">6.3420057152663273E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjerë të krishterë  Other Christians</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">17</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.2684011430532655E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Besimtarë të pacilësuar* Believers without denomination*</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1459</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.088586628067479</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ateist Atheists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">175</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.13057070590254202</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">9</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">6.7150648749878762E-3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Preferojnë të mos përgjigjem Prefer not to answer</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">10724</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">8.001372857707775</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">4189</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.1254896401471348</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>33</ActiveRow>
+     <ActiveCol>3</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Shkodër">
+  <Table ss:ExpandedColumnCount="25" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s21" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s21" ss:Width="252"/>
+   <Column ss:StyleID="s21" ss:Width="57.75" ss:Span="1"/>
+   <Row ss:AutoFitHeight="0" ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Popullsia banuese sipas përkatësisë fetare</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Resident population by religion affiliation</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s24">
+    <Cell><Data ss:Type="String">SHKODËR</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përkatësia fetare Religion affiliation</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">215347</Data></Cell>
+    <Cell ss:StyleID="s28" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Myslimanë Muslims</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">96568</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">44.842974362308276</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Bektashinj Bektashi</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">147</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">6.8261921456997304E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Katolikë Catholics</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">101617</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">47.187562399290449</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ortodoks Orthodox</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">813</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.3775302186703321</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ungjillorë Evangelists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">188</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">8.7300960774935335E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjerë të krishterë  Other Christians</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">38</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.7645938880040121E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Besimtarë të pacilësuar* Believers without denomination*</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">673</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.31251886490176317</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ateist Atheists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">304</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.14116751104032096</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">20</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">9.2873362526526941E-3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Preferojnë të mos përgjigjem Prefer not to answer</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">10632</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">4.9371479519101733</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">4347</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.0186025345140637</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>1</ActiveRow>
+     <RangeSelection>R2C1:R2C3</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Tiranë">
+  <Table ss:ExpandedColumnCount="28" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s21" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s21" ss:Width="252"/>
+   <Column ss:StyleID="s21" ss:Width="57.75" ss:Span="1"/>
+   <Row ss:AutoFitHeight="0" ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Popullsia banuese sipas përkatësisë fetare</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="12">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Resident population by religion affiliation</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s24">
+    <Cell><Data ss:Type="String">TIRANË</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përkatësia fetare Religion affiliation</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">749365</Data></Cell>
+    <Cell ss:StyleID="s28" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Myslimanë Muslims</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">466760</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">62.287403334823487</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Bektashinj Bektashi</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">19909</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.6567827427221715</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Katolikë Catholics</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">39745</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">5.3038239042389224</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ortodoks Orthodox</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">37890</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">5.056280984566933</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ungjillorë Evangelists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1783</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.23793478478445085</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjerë të krishterë  Other Christians</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">797</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">0.10635671535233163</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Besimtarë të pacilësuar* Believers without denomination*</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">29579</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.9472086366456929</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ateist Atheists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">20558</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.7433894030278969</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">270</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.6030505828267938E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Preferojnë të mos përgjigjem Prefer not to answer</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">113844</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">15.19206261301235</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">18230</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">2.4327263749974981</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>4</ActiveRow>
+     <ActiveCol>5</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Vlorë">
+  <Table ss:ExpandedColumnCount="33" ss:ExpandedRowCount="19" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s21" ss:DefaultRowHeight="12">
+   <Column ss:StyleID="s21" ss:Width="252"/>
+   <Column ss:StyleID="s21" ss:Width="57.75" ss:Span="1"/>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Popullsia banuese sipas përkatësisë fetare</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:MergeAcross="2" ss:StyleID="s23"><Data ss:Type="String">1.1.13 Resident population by religion affiliation</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s24">
+    <Cell><Data ss:Type="String">VLORË</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+    <Cell ss:StyleID="s21"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="72">
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përkatësia fetare Religion affiliation</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Popullsia banuese Resident population</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Përqindja e popullsisë banuese  Percentage of resident population</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">175640</Data></Cell>
+    <Cell ss:StyleID="s28" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Myslimanë Muslims</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">74013</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">42.139034388521978</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Bektashinj Bektashi</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">1903</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.0834661808244135</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Katolikë Catholics</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">3369</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">1.9181279890685494</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ortodoks Orthodox</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">24125</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">13.735481667046232</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ungjillorë Evangelists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">109</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">6.2058756547483482E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjerë të krishterë  Other Christians</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">126</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">7.1737645183329549E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="24">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Besimtarë të pacilësuar* Believers without denomination*</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">19267</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">10.969596902755637</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Ateist Atheists</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">10563</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">6.0140059212024592</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Të tjetër Others</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">60</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.4160783420633112E-2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">Preferojnë të mos përgjigjem Prefer not to answer</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">36749</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">20.922910498747438</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s26"><Data ss:Type="String">E pavlefshme /e papërcaktuar Not relevant/not stated</Data></Cell>
+    <Cell ss:StyleID="s27"><Data ss:Type="Number">5356</Data></Cell>
+    <Cell ss:StyleID="s29" ss:Formula="=RC[-1]/R6C2*100"><Data ss:Type="Number">3.0494192666818494</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="3" ss:StyleID="s32"/>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>3</ActiveRow>
+     <ActiveCol>3</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <ss:DocumentProperties xmlns="urn:schemas-microsoft-com:office">
+   <ss:Author>usersas1</ss:Author>
+   <ss:LastAuthor>usersas1</ss:LastAuthor>
+   <ss:Created>2013-05-07T09:05:47</ss:Created>
+   <ss:LastSaved>2013-05-07T09:05:47</ss:LastSaved>
+   <ss:Company>SAS Institute Inc. http://www.sas.com</ss:Company>
+   <ss:Version>9.03.01M1P11022011</ss:Version>
+  </ss:DocumentProperties>
+</Workbook>

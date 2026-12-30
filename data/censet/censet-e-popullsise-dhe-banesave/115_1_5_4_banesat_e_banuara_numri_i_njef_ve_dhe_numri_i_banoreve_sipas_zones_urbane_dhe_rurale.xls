@@ -1,0 +1,594 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>insteja</LastAuthor>
+  <LastSaved>2012-12-19T09:56:46Z</LastSaved>
+  <Version>11.9999</Version>
+ </DocumentProperties>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>10005</WindowHeight>
+  <WindowWidth>10005</WindowWidth>
+  <WindowTopX>120</WindowTopX>
+  <WindowTopY>135</WindowTopY>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:CharSet="238" x:Family="Swiss" ss:Size="11"
+    ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s16" ss:Name="Comma">
+   <NumberFormat ss:Format="_(* #,##0.00_);_(* \(#,##0.00\);_(* &quot;-&quot;??_);_(@_)"/>
+  </Style>
+  <Style ss:ID="m94902420">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:Rotate="90"
+    ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m94902430">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:Rotate="90"
+    ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m94902440">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:Rotate="90"
+    ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m94917546">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m94917556">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m94917566">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m94917576">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s21">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s22">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s23">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s24">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s25">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s27">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s28">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s44">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s46" ss:Parent="s16">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior/>
+   <NumberFormat ss:Format="_(* #,##0_);_(* \(#,##0\);_(* &quot;-&quot;??_);_(@_)"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s47">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s48" ss:Parent="s16">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat ss:Format="_(* #,##0_);_(* \(#,##0\);_(* &quot;-&quot;??_);_(@_)"/>
+   <Protection/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Sheet1">
+  <Table ss:ExpandedColumnCount="11" ss:ExpandedRowCount="24" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s21" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s22" ss:AutoFitWidth="0" ss:Width="62.25"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="219.75"/>
+   <Column ss:StyleID="s21" ss:Width="59.25"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="84.75"/>
+   <Column ss:StyleID="s21" ss:Width="67.5"/>
+   <Column ss:StyleID="s21" ss:Width="59.25"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="84.75"/>
+   <Column ss:StyleID="s21" ss:Width="67.5"/>
+   <Column ss:StyleID="s21" ss:Width="58.5"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="90"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="72.75"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s23">
+    <Cell ss:StyleID="s24"><Data ss:Type="String">1.5.4 Banesat e banuara, numri i NJEF-ve dhe numri I banorëve sipas zonës urbane dhe rurale, sistemit të furnizimit me ujë dhe llojit të banesës</Data></Cell>
+    <Cell ss:Index="3" ss:StyleID="s25"/>
+    <Cell ss:StyleID="s25"/>
+    <Cell ss:StyleID="s25"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s23">
+    <Cell ss:StyleID="s24"><Data ss:Type="String">1.5.4 Inhabited dwellings, number of private households and number of occupants by urban and rural area, water supply system and type of housing</Data></Cell>
+    <Cell ss:Index="3" ss:StyleID="s25"/>
+    <Cell ss:StyleID="s25"/>
+    <Cell ss:StyleID="s25"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s23">
+    <Cell ss:StyleID="s24"/>
+    <Cell ss:Index="3" ss:StyleID="s25"/>
+    <Cell ss:StyleID="s25"/>
+    <Cell ss:StyleID="s25"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="38.25">
+    <Cell ss:MergeAcross="1" ss:MergeDown="2" ss:StyleID="s27"><Data
+      ss:Type="String">Zona urbane dhe rurale, sistemi i furnizimit me ujë                                                                Urban and rural area, water supply system</Data></Cell>
+    <Cell ss:MergeAcross="8" ss:StyleID="m94917546"><Data ss:Type="String">Lloji i banesës, banesat e banuara, numri i NEF-ve dhe numri i banorëve                                                                                                                                                                                                      Type of housing, inhabited dwellings, number of private households and number of occupants</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="3" ss:MergeAcross="2" ss:StyleID="m94917556"><Data
+      ss:Type="String">Banesa të banuara gjithsej                                         All inhabited dwellings</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m94917566"><Data ss:Type="String">Banesë e zakonshme                                       Conventional dwelling</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m94917576"><Data ss:Type="String">Lloj tjetër banese                                                            Non-conventional dwelling</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="60">
+    <Cell ss:Index="3" ss:StyleID="s28"><Data ss:Type="String">Banesat e banuara  Inhabited dwellings</Data></Cell>
+    <Cell ss:StyleID="s28"><Data ss:Type="String">Numri i NJEF-ve                                      Number of private households</Data></Cell>
+    <Cell ss:StyleID="s28"><Data ss:Type="String">Numri i banorëve Number of occupants</Data></Cell>
+    <Cell ss:StyleID="s28"><Data ss:Type="String">Banesat e banuara  Inhabited dwellings</Data></Cell>
+    <Cell ss:StyleID="s28"><Data ss:Type="String">Numri i NJEF-ve                                      Number of private households</Data></Cell>
+    <Cell ss:StyleID="s28"><Data ss:Type="String">Numri i banorëve Number of occupants</Data></Cell>
+    <Cell ss:StyleID="s28"><Data ss:Type="String">Banesat e banuara  Inhabited dwellings</Data></Cell>
+    <Cell ss:StyleID="s28"><Data ss:Type="String">Numri i NJEF-ve                                      Number of private households</Data></Cell>
+    <Cell ss:StyleID="s28"><Data ss:Type="String">Numri i banorëve Number of occupants</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30" ss:StyleID="s22">
+    <Cell ss:MergeDown="5" ss:StyleID="m94902420"><Data ss:Type="String">Gjithsej                                                                           Total </Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Gjithsej                                                                                                                                                                     Total</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">709865</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">722262</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">2784539</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">706046</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">718380</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">2769100</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">3819</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">3882</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="Number">15439</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27">
+    <Cell ss:Index="2" ss:StyleID="s47"><Data ss:Type="String">Rrjet ujësjellësi brenda banesës                                                                                                           Piped water in the dwelling</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">468332</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">476116</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">1758456</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">466508</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">474268</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">1751336</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">1824</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">1848</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">7120</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s47"><Data ss:Type="String">Rrjet ujësjellësi jashtë banesës por në ndërtesë                                                                            Piped water outside the dwelling, but in the building</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">77798</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">79206</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">316124</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">77467</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">78867</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">314749</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">331</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">339</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">1375</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s47"><Data ss:Type="String">Rrjet ujësjellësi jashtë ndërtesës                                                                Piped water available outside the building</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">65002</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">66350</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">281432</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">64423</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">65756</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">278967</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">579</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">594</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">2465</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s47"><Data ss:Type="String">Sistem i llojit tjetër                                                                                                                                                      Other system of water supply</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">79753</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">81202</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">346985</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">79381</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">80822</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">345342</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">372</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">380</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">1643</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s47"><Data ss:Type="String">Pa asnjë lloj sistemi                                                                                                                                      No water supply system </Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">18980</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">19388</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">81542</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">18267</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">18667</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">78706</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">713</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">721</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">2836</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="5" ss:StyleID="m94902430"><Data ss:Type="String">Urbane                                                                           Urban</Data></Cell>
+    <Cell ss:StyleID="s47"><Data ss:Type="String">Gjithsej                                                                                                                                                                     Total</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">401495</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">409309</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">1485184</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">398879</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">406648</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">1474599</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">2616</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">2661</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">10585</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s47"><Data ss:Type="String">Rrjet ujësjellësi brenda banesës                                                                                                           Piped water in the dwelling</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">338740</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">344988</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">1224346</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">337409</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">343640</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">1219206</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">1331</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">1348</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">5140</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s47"><Data ss:Type="String">Rrjet ujësjellësi jashtë banesës por në ndërtesë                                                                            Piped water outside the dwelling, but in the building</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">26299</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">26935</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">102995</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">26079</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">26708</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">102084</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">220</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">227</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">911</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s47"><Data ss:Type="String">Rrjet ujësjellësi jashtë ndërtesës                                                                Piped water available outside the building</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">11851</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">12177</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">49945</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">11456</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">11776</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">48239</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">395</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">401</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">1706</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s47"><Data ss:Type="String">Sistem i llojit tjetër                                                                                                                                                      Other system of water supply</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">19609</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">20098</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">86615</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">19400</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">19881</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">85654</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">209</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">217</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">961</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s47"><Data ss:Type="String">Pa asnjë lloj sistemi                                                                                                                                      No water supply system </Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">4996</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">5111</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">21283</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">4535</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">4643</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">19416</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">461</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">468</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">1867</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="5" ss:StyleID="m94902440"><Data ss:Type="String">Rurale                                                                         Rural</Data></Cell>
+    <Cell ss:StyleID="s47"><Data ss:Type="String">Gjithsej                                                                                                                                                                     Total</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">308370</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">312953</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">1299355</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">307167</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">311732</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">1294501</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">1203</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">1221</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">4854</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s47"><Data ss:Type="String">Rrjet ujësjellësi brenda banesës                                                                                                           Piped water in the dwelling</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">129592</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">131128</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">534110</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">129099</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">130628</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">532130</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">493</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">500</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">1980</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s47"><Data ss:Type="String">Rrjet ujësjellësi jashtë banesës por në ndërtesë                                                                            Piped water outside the dwelling, but in the building</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">51499</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">52271</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">213129</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">51388</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">52159</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">212665</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">111</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">112</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">464</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s47"><Data ss:Type="String">Rrjet ujësjellësi jashtë ndërtesës                                                                Piped water available outside the building</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">53151</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">54173</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">231487</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">52967</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">53980</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">230728</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">184</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">193</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">759</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s47"><Data ss:Type="String">Sistem i llojit tjetër                                                                                                                                                      Other system of water supply</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">60144</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">61104</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">260370</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">59981</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">60941</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">259688</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">163</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">163</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">682</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s47"><Data ss:Type="String">Pa asnjë lloj sistemi                                                                                                                                      No water supply system </Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">13984</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">14277</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">60259</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">13732</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">14024</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">59290</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">252</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">253</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="Number">969</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Selected/>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <ss:DocumentProperties xmlns="urn:schemas-microsoft-com:office">
+   <ss:Author>usersas1</ss:Author>
+   <ss:LastAuthor>usersas1</ss:LastAuthor>
+   <ss:Created>2012-11-25T17:37:38</ss:Created>
+   <ss:LastSaved>2012-11-25T17:37:38</ss:LastSaved>
+   <ss:Company>SAS Institute Inc. http://www.sas.com</ss:Company>
+   <ss:Version>9.03.01M0P06072011</ss:Version>
+  </ss:DocumentProperties>
+</Workbook>

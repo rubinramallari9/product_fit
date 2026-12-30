@@ -1,0 +1,2343 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>Saber Hasmujaj</LastAuthor>
+  <LastSaved>2024-10-30T16:18:04Z</LastSaved>
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>12225</WindowHeight>
+  <WindowWidth>28800</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <ActiveSheet>11</ActiveSheet>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:Family="Swiss" ss:Size="11" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s16" ss:Name="Comma">
+   <NumberFormat ss:Format="_(* #,##0.00_);_(* \(#,##0.00\);_(* &quot;-&quot;??_);_(@_)"/>
+  </Style>
+  <Style ss:ID="m2753575824816">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575824836">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575831056">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575831076">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575830016">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575830036">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575830640">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575830660">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575829184">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575829204">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575829392">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575829412">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575831680">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575831700">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575826064">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575826084">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575829600">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575829620">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575830224">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575830244">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575826688">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575826708">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575372400">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="m2753575372420">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62">
+   <Alignment ss:Vertical="Center"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s63">
+   <Alignment ss:Vertical="Center"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="13"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s64">
+   <Alignment ss:Vertical="Center"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="13"
+    ss:Color="#000000" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s65">
+   <Alignment ss:Vertical="Center"/>
+   <Borders/>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s66">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s76">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#E7E6E6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s78" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Color="#000000"
+    ss:Bold="1"/>
+   <Interior/>
+   <NumberFormat ss:Format="_(* #,##0_);_(* \(#,##0\);_(* &quot;-&quot;??_);_(@_)"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s79" ss:Parent="s16">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"
+     ss:Color="#000000"/>
+   </Borders>
+   <Font ss:FontName="Times New Roman" x:Family="Roman" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat ss:Format="_(* #,##0_);_(* \(#,##0\);_(* &quot;-&quot;??_);_(@_)"/>
+   <Protection/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Berat">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="186"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.13 Popullsia banuese sipas besimit fetar dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by religion and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Berat | </Font></B><I><Font
+        html:Color="#000000">Prefecture Berat</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m2753575824816"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimi fetar&#10;</Font></B><I><Font
+        html:Color="#000000">Religion</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m2753575824836"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj &#10;</Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra &#10;</Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">140956</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">69842</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">71114</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman&#10;</Font></B><I><Font
+        html:Color="#000000">Muslim</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">41430</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">20512</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">20918</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman - Bektashi &#10;</Font></B><I><Font
+        html:Color="#000000">Muslim - Bektashism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11422</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5925</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5497</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Katolik &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Catholicism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">863</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">406</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">457</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ortodoks &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Orthodoxy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8201</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4036</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4165</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ungjillore (Protestant)&#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Evangelists (Protestant)</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">293</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">130</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">163</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tjetër besim fetar &#10;</Font></B><I><Font
+        html:Color="#000000">Other religion or faith</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">336</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">111</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">225</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimtarë të pacilësuar &#10;</Font></B><I><Font
+        html:Color="#000000">Believers without denomination</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">21412</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">10591</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">10821</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ateist &#10;</Font></B><I><Font
+        html:Color="#000000">Atheists</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7155</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3787</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3368</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Preferoj të mos përgjigjem &#10;</Font></B><I><Font
+        html:Color="#000000">Prefer not to answer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12619</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6460</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6159</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nuk disponohet &#10;</Font></B><I><Font
+        html:Color="#000000">Not available</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">37225</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">17884</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">19341</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Diber">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="186"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.13 Popullsia banuese sipas besimit fetar dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by religion and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Dibër | </Font></B><I><Font
+        html:Color="#000000">Prefecture Dibër</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m2753575831056"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimi fetar&#10;</Font></B><I><Font
+        html:Color="#000000">Religion</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m2753575831076"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj &#10;</Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra &#10;</Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">107178</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">54051</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">53127</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman&#10;</Font></B><I><Font
+        html:Color="#000000">Muslim</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">67181</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">34103</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">33078</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman - Bektashi &#10;</Font></B><I><Font
+        html:Color="#000000">Muslim - Bektashism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6317</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3120</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3197</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Katolik &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Catholicism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1712</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">835</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">877</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ortodoks &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Orthodoxy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">111</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">63</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">48</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ungjillore (Protestant)&#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Evangelists (Protestant)</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">73</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">29</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">44</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tjetër besim fetar &#10;</Font></B><I><Font
+        html:Color="#000000">Other religion or faith</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimtarë të pacilësuar &#10;</Font></B><I><Font
+        html:Color="#000000">Believers without denomination</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9589</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4825</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4764</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ateist &#10;</Font></B><I><Font
+        html:Color="#000000">Atheists</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">717</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">381</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">336</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Preferoj të mos përgjigjem &#10;</Font></B><I><Font
+        html:Color="#000000">Prefer not to answer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4389</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2268</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2121</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nuk disponohet &#10;</Font></B><I><Font
+        html:Color="#000000">Not available</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">17077</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8422</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8655</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Durres">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="186"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.13 Popullsia banuese sipas besimit fetar dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by religion and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Durrës | </Font></B><I><Font
+        html:Color="#000000">Prefecture Durrës</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m2753575830016"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimi fetar&#10;</Font></B><I><Font
+        html:Color="#000000">Religion</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m2753575830036"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj &#10;</Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra &#10;</Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">226863</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">113856</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">113007</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman&#10;</Font></B><I><Font
+        html:Color="#000000">Muslim</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">123890</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">61760</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">62130</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman - Bektashi &#10;</Font></B><I><Font
+        html:Color="#000000">Muslim - Bektashism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12070</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6238</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5832</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Katolik &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Catholicism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">13637</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6590</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7047</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ortodoks &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Orthodoxy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6713</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3178</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3535</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ungjillore (Protestant)&#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Evangelists (Protestant)</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">779</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">363</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">416</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tjetër besim fetar &#10;</Font></B><I><Font
+        html:Color="#000000">Other religion or faith</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">240</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">107</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">133</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimtarë të pacilësuar &#10;</Font></B><I><Font
+        html:Color="#000000">Believers without denomination</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">30210</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">14972</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15238</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ateist &#10;</Font></B><I><Font
+        html:Color="#000000">Atheists</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3682</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1945</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1737</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Preferoj të mos përgjigjem &#10;</Font></B><I><Font
+        html:Color="#000000">Prefer not to answer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">23893</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12097</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11796</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nuk disponohet &#10;</Font></B><I><Font
+        html:Color="#000000">Not available</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11749</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6606</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5143</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Elbasan">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="186"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.13 Popullsia banuese sipas besimit fetar dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by religion and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Elbasan | </Font></B><I><Font
+        html:Color="#000000">Prefecture Elbasan</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m2753575830640"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimi fetar&#10;</Font></B><I><Font
+        html:Color="#000000">Religion</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m2753575830660"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj &#10;</Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra &#10;</Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">232580</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">116575</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">116005</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman&#10;</Font></B><I><Font
+        html:Color="#000000">Muslim</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">123133</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">61646</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">61487</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman - Bektashi &#10;</Font></B><I><Font
+        html:Color="#000000">Muslim - Bektashism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3186</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1647</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1539</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Katolik &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Catholicism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1617</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">746</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">871</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ortodoks &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Orthodoxy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12140</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5922</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6218</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ungjillore (Protestant)&#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Evangelists (Protestant)</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">679</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">308</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">371</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tjetër besim fetar &#10;</Font></B><I><Font
+        html:Color="#000000">Other religion or faith</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">188</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">78</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">110</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimtarë të pacilësuar &#10;</Font></B><I><Font
+        html:Color="#000000">Believers without denomination</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">40747</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">19980</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">20767</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ateist &#10;</Font></B><I><Font
+        html:Color="#000000">Atheists</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">10167</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5341</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4826</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Preferoj të mos përgjigjem &#10;</Font></B><I><Font
+        html:Color="#000000">Prefer not to answer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">23862</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12238</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11624</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nuk disponohet &#10;</Font></B><I><Font
+        html:Color="#000000">Not available</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">16861</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8669</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8192</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Fier">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="186"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.13 Popullsia banuese sipas besimit fetar dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by religion and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Fier | </Font></B><I><Font
+        html:Color="#000000">Prefecture Fier</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m2753575829184"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimi fetar&#10;</Font></B><I><Font
+        html:Color="#000000">Religion</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m2753575829204"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj &#10;</Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra &#10;</Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">240377</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">120780</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">119597</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman&#10;</Font></B><I><Font
+        html:Color="#000000">Muslim</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">93754</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">46646</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">47108</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman - Bektashi &#10;</Font></B><I><Font
+        html:Color="#000000">Muslim - Bektashism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">14130</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7270</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6860</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Katolik &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Catholicism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1893</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">820</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1073</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ortodoks &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Orthodoxy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">38336</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">19307</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">19029</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ungjillore (Protestant)&#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Evangelists (Protestant)</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">886</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">388</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">498</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tjetër besim fetar &#10;</Font></B><I><Font
+        html:Color="#000000">Other religion or faith</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">398</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">161</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">237</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimtarë të pacilësuar &#10;</Font></B><I><Font
+        html:Color="#000000">Believers without denomination</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">43452</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">21559</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">21893</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ateist &#10;</Font></B><I><Font
+        html:Color="#000000">Atheists</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">11980</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6191</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5789</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Preferoj të mos përgjigjem &#10;</Font></B><I><Font
+        html:Color="#000000">Prefer not to answer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">31102</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15869</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15233</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nuk disponohet &#10;</Font></B><I><Font
+        html:Color="#000000">Not available</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4446</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2569</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1877</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Gjirokaster">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="186"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.13 Popullsia banuese sipas besimit fetar dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by religion and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Gjirokastër | </Font></B><I><Font
+        html:Color="#000000">Prefecture Gjirokastër</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m2753575829392"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimi fetar&#10;</Font></B><I><Font
+        html:Color="#000000">Religion</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m2753575829412"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj &#10;</Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra &#10;</Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">60013</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">30233</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">29780</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman&#10;</Font></B><I><Font
+        html:Color="#000000">Muslim</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8643</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4374</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4269</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman - Bektashi &#10;</Font></B><I><Font
+        html:Color="#000000">Muslim - Bektashism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12627</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6390</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6237</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Katolik &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Catholicism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">713</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">323</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">390</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ortodoks &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Orthodoxy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15195</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7615</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7580</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ungjillore (Protestant)&#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Evangelists (Protestant)</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">154</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">73</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">81</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tjetër besim fetar &#10;</Font></B><I><Font
+        html:Color="#000000">Other religion or faith</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">120</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">54</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">66</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimtarë të pacilësuar &#10;</Font></B><I><Font
+        html:Color="#000000">Believers without denomination</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8616</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4190</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4426</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ateist &#10;</Font></B><I><Font
+        html:Color="#000000">Atheists</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4372</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2294</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2078</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Preferoj të mos përgjigjem &#10;</Font></B><I><Font
+        html:Color="#000000">Prefer not to answer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8897</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4529</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4368</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nuk disponohet &#10;</Font></B><I><Font
+        html:Color="#000000">Not available</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">676</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">391</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">285</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Korce">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="186"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.13 Popullsia banuese sipas besimit fetar dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by religion and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Korçë | </Font></B><I><Font
+        html:Color="#000000">Prefecture Korçë</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m2753575831680"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimi fetar&#10;</Font></B><I><Font
+        html:Color="#000000">Religion</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m2753575831700"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj &#10;</Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra &#10;</Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">173091</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">87295</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">85796</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman&#10;</Font></B><I><Font
+        html:Color="#000000">Muslim</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">84859</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">43009</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">41850</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman - Bektashi &#10;</Font></B><I><Font
+        html:Color="#000000">Muslim - Bektashism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7910</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4021</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3889</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Katolik &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Catholicism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1084</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">431</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">653</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ortodoks &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Orthodoxy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">28003</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">13669</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">14334</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ungjillore (Protestant)&#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Evangelists (Protestant)</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1546</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">721</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">825</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tjetër besim fetar &#10;</Font></B><I><Font
+        html:Color="#000000">Other religion or faith</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">346</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">159</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">187</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimtarë të pacilësuar &#10;</Font></B><I><Font
+        html:Color="#000000">Believers without denomination</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">20007</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">10053</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9954</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ateist &#10;</Font></B><I><Font
+        html:Color="#000000">Atheists</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6088</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3178</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2910</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Preferoj të mos përgjigjem &#10;</Font></B><I><Font
+        html:Color="#000000">Prefer not to answer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">14424</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">7508</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6916</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nuk disponohet &#10;</Font></B><I><Font
+        html:Color="#000000">Not available</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8824</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4546</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4278</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Kukes">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="186"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.13 Popullsia banuese sipas besimit fetar dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by religion and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Kukës | </Font></B><I><Font
+        html:Color="#000000">Prefecture Kukës</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m2753575826064"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimi fetar&#10;</Font></B><I><Font
+        html:Color="#000000">Religion</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m2753575826084"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj &#10;</Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra &#10;</Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">61998</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">31121</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">30877</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman&#10;</Font></B><I><Font
+        html:Color="#000000">Muslim</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">52647</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">26440</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">26207</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman - Bektashi &#10;</Font></B><I><Font
+        html:Color="#000000">Muslim - Bektashism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">319</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">157</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">162</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Katolik &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Catholicism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1778</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">881</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">897</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ortodoks &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Orthodoxy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">47</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">14</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">33</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ungjillore (Protestant)&#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Evangelists (Protestant)</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">94</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">45</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">49</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tjetër besim fetar &#10;</Font></B><I><Font
+        html:Color="#000000">Other religion or faith</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">43</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">21</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">22</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimtarë të pacilësuar &#10;</Font></B><I><Font
+        html:Color="#000000">Believers without denomination</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">3492</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1725</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1767</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ateist &#10;</Font></B><I><Font
+        html:Color="#000000">Atheists</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">252</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">147</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">105</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Preferoj të mos përgjigjem &#10;</Font></B><I><Font
+        html:Color="#000000">Prefer not to answer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2711</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1377</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1334</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nuk disponohet &#10;</Font></B><I><Font
+        html:Color="#000000">Not available</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">615</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">314</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">301</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Lezhe">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="186"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.13 Popullsia banuese sipas besimit fetar dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by religion and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Lezhë | </Font></B><I><Font
+        html:Color="#000000">Prefecture Lezhë</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m2753575829600"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimi fetar&#10;</Font></B><I><Font
+        html:Color="#000000">Religion</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m2753575829620"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj &#10;</Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra &#10;</Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">99384</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">49665</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">49719</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman&#10;</Font></B><I><Font
+        html:Color="#000000">Muslim</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">17416</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8746</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8670</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman - Bektashi &#10;</Font></B><I><Font
+        html:Color="#000000">Muslim - Bektashism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">576</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">299</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">277</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Katolik &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Catholicism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">73938</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">36578</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">37360</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ortodoks &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Orthodoxy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">385</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">174</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">211</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ungjillore (Protestant)&#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Evangelists (Protestant)</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">214</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">95</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">119</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tjetër besim fetar &#10;</Font></B><I><Font
+        html:Color="#000000">Other religion or faith</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">33</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">18</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimtarë të pacilësuar &#10;</Font></B><I><Font
+        html:Color="#000000">Believers without denomination</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1856</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">965</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">891</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ateist &#10;</Font></B><I><Font
+        html:Color="#000000">Atheists</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">470</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">260</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">210</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Preferoj të mos përgjigjem &#10;</Font></B><I><Font
+        html:Color="#000000">Prefer not to answer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2577</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1383</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1194</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nuk disponohet &#10;</Font></B><I><Font
+        html:Color="#000000">Not available</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1919</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1147</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">772</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Shkoder">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="186"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.13 Popullsia banuese sipas besimit fetar dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by religion and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Shkodër | </Font></B><I><Font
+        html:Color="#000000">Prefecture Shkodër</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m2753575830224"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimi fetar&#10;</Font></B><I><Font
+        html:Color="#000000">Religion</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m2753575830244"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj &#10;</Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra &#10;</Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">154479</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">76392</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">78087</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman&#10;</Font></B><I><Font
+        html:Color="#000000">Muslim</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">72734</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">35618</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">37116</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman - Bektashi &#10;</Font></B><I><Font
+        html:Color="#000000">Muslim - Bektashism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">309</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">161</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">148</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Katolik &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Catholicism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">67271</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">33228</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">34043</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ortodoks &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Orthodoxy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">683</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">338</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">345</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ungjillore (Protestant)&#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Evangelists (Protestant)</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">323</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">143</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">180</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tjetër besim fetar &#10;</Font></B><I><Font
+        html:Color="#000000">Other religion or faith</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">39</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">20</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">19</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimtarë të pacilësuar &#10;</Font></B><I><Font
+        html:Color="#000000">Believers without denomination</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2966</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1476</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1490</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ateist &#10;</Font></B><I><Font
+        html:Color="#000000">Atheists</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">540</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">295</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">245</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Preferoj të mos përgjigjem &#10;</Font></B><I><Font
+        html:Color="#000000">Prefer not to answer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5204</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2633</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2571</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nuk disponohet &#10;</Font></B><I><Font
+        html:Color="#000000">Not available</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4410</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2480</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1930</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Tirane">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="186"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1.13 Popullsia banuese sipas besimit fetar dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by religion and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Tiranë | </Font></B><I><Font
+        html:Color="#000000">Prefecture Tiranë</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m2753575826688"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimi fetar&#10;</Font></B><I><Font
+        html:Color="#000000">Religion</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m2753575826708"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj &#10;</Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra &#10;</Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">758513</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">367428</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">391085</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman&#10;</Font></B><I><Font
+        html:Color="#000000">Muslim</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">369190</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">179813</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">189377</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman - Bektashi &#10;</Font></B><I><Font
+        html:Color="#000000">Muslim - Bektashism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">37515</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">18964</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">18551</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Katolik &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Catholicism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">35375</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">16763</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">18612</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ortodoks &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Orthodoxy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">38075</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">17031</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">21044</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ungjillore (Protestant)&#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Evangelists (Protestant)</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4172</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1821</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2351</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tjetër besim fetar &#10;</Font></B><I><Font
+        html:Color="#000000">Other religion or faith</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1565</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">636</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">929</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimtarë të pacilësuar &#10;</Font></B><I><Font
+        html:Color="#000000">Believers without denomination</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">117935</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">56415</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">61520</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ateist &#10;</Font></B><I><Font
+        html:Color="#000000">Atheists</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">27714</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">14620</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">13094</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Preferoj të mos përgjigjem &#10;</Font></B><I><Font
+        html:Color="#000000">Prefer not to answer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">98178</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">48424</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">49754</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nuk disponohet &#10;</Font></B><I><Font
+        html:Color="#000000">Not available</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">28794</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12941</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15853</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <RangeSelection>R1:R1048576</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Vlore">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="17" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="186"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="66.75" ss:Span="2"/>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tab. 1. 13 Popullsia banuese sipas besimit fetar dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:Height="16.5">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">Resident population by religion and sex</Data></Cell>
+   </Row>
+   <Row ss:Index="4">
+    <Cell ss:StyleID="s65"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Qarku Vlorë | </Font></B><I><Font
+        html:Color="#000000">Prefecture Vlorë</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:MergeDown="1" ss:StyleID="m2753575372400"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimi fetar&#10;</Font></B><I><Font
+        html:Color="#000000">Religion</Font></I></ss:Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="m2753575372420"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjinia &#10;</Font></B><I><Font
+        html:Color="#000000">Sex</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Meshkuj &#10;</Font></B><I><Font
+        html:Color="#000000">Male</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Femra &#10;</Font></B><I><Font
+        html:Color="#000000">Female</Font></I></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Gjithsej &#10;</Font></B><I><Font
+        html:Color="#000000">Total</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">146681</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">73210</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">73471</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman&#10;</Font></B><I><Font
+        html:Color="#000000">Muslim</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">46841</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">23161</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">23680</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Mysliman - Bektashi &#10;</Font></B><I><Font
+        html:Color="#000000">Muslim - Bektashism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">9263</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4662</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4601</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Katolik &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Catholicism</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1649</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">748</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">901</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ortodoks &#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Orthodoxy</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">25756</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12810</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12946</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Krishterë - Ungjillore (Protestant)&#10;</Font></B><I><Font
+        html:Color="#000000">Christian - Evangelists (Protestant)</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">445</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">186</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">259</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Tjetër besim fetar &#10;</Font></B><I><Font
+        html:Color="#000000">Other religion or faith</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">350</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">165</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">185</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Besimtarë të pacilësuar &#10;</Font></B><I><Font
+        html:Color="#000000">Believers without denomination</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">31873</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">15629</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">16244</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Ateist &#10;</Font></B><I><Font
+        html:Color="#000000">Atheists</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">12174</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">6412</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5762</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Preferoj të mos përgjigjem &#10;</Font></B><I><Font
+        html:Color="#000000">Prefer not to answer</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">16475</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8435</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">8040</Data></Cell>
+   </Row>
+   <Row ss:Height="29.25">
+    <Cell ss:StyleID="s76"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Nuk disponohet &#10;</Font></B><I><Font
+        html:Color="#000000">Not available</Font></I></ss:Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1855</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1002</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">853</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Selected/>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <ss:DocumentProperties xmlns="urn:schemas-microsoft-com:office">
+   <ss:Author>Administrator</ss:Author>
+   <ss:LastAuthor>Administrator</ss:LastAuthor>
+   <ss:Created>2024-10-17T16:33:51</ss:Created>
+   <ss:LastSaved>2024-10-17T16:33:51</ss:LastSaved>
+   <ss:Company>SAS Institute Inc. http://www.sas.com</ss:Company>
+   <ss:Version>9.04.01M8P01182023</ss:Version>
+  </ss:DocumentProperties>
+</Workbook>

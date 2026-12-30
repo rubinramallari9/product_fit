@@ -1,0 +1,436 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Version>11.9999</Version>
+ </DocumentProperties>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>10005</WindowHeight>
+  <WindowWidth>10005</WindowWidth>
+  <WindowTopX>120</WindowTopX>
+  <WindowTopY>135</WindowTopY>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:CharSet="238" x:Family="Swiss" ss:Size="11"
+    ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s21">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s22">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1" ss:Italic="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s35">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s36">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s37">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s38">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s39">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s40">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="#,##0"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s41">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s42">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="#,##0"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s43">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font x:Family="Swiss" ss:Size="9" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Sheet1">
+  <Table ss:ExpandedColumnCount="5" ss:ExpandedRowCount="41" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s21" ss:DefaultColumnWidth="80.25"
+   ss:DefaultRowHeight="15">
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="89.25"/>
+   <Column ss:StyleID="s21" ss:Width="210"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="54.75"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="58.5"/>
+   <Column ss:StyleID="s21" ss:AutoFitWidth="0" ss:Width="62.25"/>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s22">
+    <Cell ss:StyleID="s43"><Data ss:Type="String">1.1.9 Popullsia banuese në banesa kolektive sipas pronësisë, llojit të banesës kolektive dhe gjinisë</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s22">
+    <Cell ss:StyleID="s43"><Data ss:Type="String">1.1.9 Resident institutional population by ownership, type of collective living quarters and sex</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="17.0625" ss:StyleID="s22"/>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:MergeAcross="1" ss:MergeDown="1" ss:StyleID="s35"><Data
+      ss:Type="String">Pronësia dhe lloji i banesës kolektive                                           Ownership and type of collective living quarters</Data></Cell>
+    <Cell ss:MergeAcross="2" ss:StyleID="s36"><Data ss:Type="String">Gjinia Sex</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="52.5">
+    <Cell ss:Index="3" ss:StyleID="s37"><Data ss:Type="String">Gjithsej Total</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="String">Meshkuj Male</Data></Cell>
+    <Cell ss:StyleID="s37"><Data ss:Type="String">Femra Female</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27">
+    <Cell ss:MergeDown="11" ss:StyleID="s38"><Data ss:Type="String">Gjithsej                   Total</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="String">Gjithsej                                                                              Total</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">15599</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">7310</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">8289</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Shtëpi për të moshuar                                                  Old people home</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">299</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">169</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">130</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="28.5">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Jetimore                                                                           Orphanage</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">518</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">225</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">293</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Spital shtëpi rehabilitimi                                                Hospital, rehabilitation center</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">334</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">186</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">148</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Shkolla me konvikte                                                       Boarding school</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">5621</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">1012</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">4609</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Hotele me fjetore                                                            Hotel, including inns and B&amp;B</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">84</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">50</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">34</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="35.25">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Institucione për pesona me aftësi të kufizuar Institutions for persons with disabilities</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">504</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">185</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">319</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="39">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Institucione korrektuese dhe penale                        Corrective and penal institutions</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">4576</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">4476</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Institucione fetare                                                          Religious institution</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">1364</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">438</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">926</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Kampe punëtorësh                                                         Workers’ camp</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">23</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">23</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="String">-</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Qendër për azil-kërkuesit                                             Asylum center</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">40</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">25</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">15</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27.75">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Tjetër                                                                               Other</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">2236</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">521</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">1715</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:MergeDown="11" ss:StyleID="s38"><Data ss:Type="String">Shtetërore        Public</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="String">Gjithsej                                                                              Total</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">13176</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">6442</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">6734</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Shtëpi për të moshuar                                                  Old people home</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">207</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">137</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">70</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Jetimore                                                                           Orphanage</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">375</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">170</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">205</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Spital shtëpi rehabilitimi                                                Hospital, rehabilitation center</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">328</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">180</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">148</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Shkolla me konvikte                                                       Boarding school</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">4940</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">836</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">4104</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Hotele me fjetore                                                            Hotel, including inns and B&amp;B</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">-</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="String">-</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="String">-</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="36.75">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Institucione për pesona me aftësi të kufizuar Institutions for persons with disabilities</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">391</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">117</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">274</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.75">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Institucione korrektuese dhe penale                        Corrective and penal institutions</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">4576</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">4476</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Institucione fetare                                                          Religious institution</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">237</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">230</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="27">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Kampe punëtorësh                                                         Workers’ camp</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">-</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="String">-</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="String">-</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="24">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Qendër për azil-kërkuesit                                             Asylum center</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">40</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">25</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">15</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="26.25">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Tjetër                                                                               Other</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">2082</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">494</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">1588</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:MergeDown="11" ss:StyleID="s38"><Data ss:Type="String">Private dhe të tjera  Private and other</Data></Cell>
+    <Cell ss:StyleID="s39"><Data ss:Type="String">Gjithsej                                                                              Total</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">2423</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">868</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">1555</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Shtëpi për të moshuar                                                  Old people home</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">92</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">32</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">60</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="30">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Jetimore                                                                           Orphanage</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">143</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">55</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">88</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Spital shtëpi rehabilitimi                                                Hospital, rehabilitation center</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="String">-</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Shkolla me konvikte                                                       Boarding school</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">681</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">176</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">505</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Hotele me fjetore                                                            Hotel, including inns and B&amp;B</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">84</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">50</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">34</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.75">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Institucione për pesona me aftësi të kufizuar Institutions for persons with disabilities</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">113</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">68</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">45</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="29.25">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Institucione korrektuese dhe penale                        Corrective and penal institutions</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">-</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="String">-</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="String">-</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Institucione fetare                                                          Religious institution</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">1127</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">431</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">696</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="36">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Kampe punëtorësh                                                         Workers’ camp</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">23</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">23</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="String">-</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="33.9375">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Qendër për azil-kërkuesit                                             Asylum center</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="String">-</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="String">-</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="String">-</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="28.5">
+    <Cell ss:Index="2" ss:StyleID="s41"><Data ss:Type="String">Tjetër                                                                               Other</Data></Cell>
+    <Cell ss:StyleID="s40"><Data ss:Type="Number">154</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">27</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="Number">127</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+   </PageSetup>
+   <Unsynced/>
+   <FitToPage/>
+   <Print>
+    <FitHeight>100</FitHeight>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>300</VerticalResolution>
+   </Print>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>3</ActiveRow>
+     <RangeSelection>R4C1:R5C2</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <ss:DocumentProperties xmlns="urn:schemas-microsoft-com:office">
+   <ss:Author>usersas1</ss:Author>
+   <ss:LastAuthor>usersas1</ss:LastAuthor>
+   <ss:Created>2012-11-27T10:31:51</ss:Created>
+   <ss:LastSaved>2012-11-27T10:31:51</ss:LastSaved>
+   <ss:Company>SAS Institute Inc. http://www.sas.com</ss:Company>
+   <ss:Version>9.03.01M0P06072011</ss:Version>
+  </ss:DocumentProperties>
+</Workbook>

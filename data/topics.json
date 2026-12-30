@@ -1,0 +1,795 @@
+[
+  {
+    "path": "/sq/temat/bujqesia-dhe-peshkimi/blegtoria/",
+    "category": "bujqesia-dhe-peshkimi",
+    "topic": "blegtoria",
+    "topic_title": "Blegtoria",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 6
+  },
+  {
+    "path": "/sq/temat/bujqesia-dhe-peshkimi/bujqesia/",
+    "category": "bujqesia-dhe-peshkimi",
+    "topic": "bujqesia",
+    "topic_title": "Bujqesia",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 6
+  },
+  {
+    "path": "/sq/temat/bujqesia-dhe-peshkimi/peshkimi/",
+    "category": "bujqesia-dhe-peshkimi",
+    "topic": "peshkimi",
+    "topic_title": "Peshkimi",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 5
+  },
+  {
+    "path": "/sq/temat/bujqesia-dhe-peshkimi/pyjet/",
+    "category": "bujqesia-dhe-peshkimi",
+    "topic": "pyjet",
+    "topic_title": "Pyjet",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 5
+  },
+  {
+    "path": "/sq/temat/censet/censet-e-popullsise-dhe-banesave/",
+    "category": "censet",
+    "topic": "censet-e-popullsise-dhe-banesave",
+    "topic_title": "Censet e popullsise dhe banesave",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 267
+  },
+  {
+    "path": "/sq/temat/censet/censusi-i-bujqesise/",
+    "category": "censet",
+    "topic": "censusi-i-bujqesise",
+    "topic_title": "Censusi i bujqesise",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 63
+  },
+  {
+    "path": "/sq/temat/censet/censusi-i-ndermarrjeve-ekonomike/",
+    "category": "censet",
+    "topic": "censusi-i-ndermarrjeve-ekonomike",
+    "topic_title": "Censusi i ndermarrjeve ekonomike",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 25
+  },
+  {
+    "path": "/sq/temat/cmimet/indeksi-i-cmimeve-te-importit/",
+    "category": "cmimet",
+    "topic": "indeksi-i-cmimeve-te-importit",
+    "topic_title": "Indeksi i cmimeve te importit",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 4
+  },
+  {
+    "path": "/sq/temat/cmimet/indeksi-i-cmimeve-te-konsumit/",
+    "category": "cmimet",
+    "topic": "indeksi-i-cmimeve-te-konsumit",
+    "topic_title": "Indeksi i cmimeve te konsumit",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 8
+  },
+  {
+    "path": "/sq/temat/cmimet/indeksi-i-cmimeve-te-prodhimeve-bujqesore/",
+    "category": "cmimet",
+    "topic": "indeksi-i-cmimeve-te-prodhimeve-bujqesore",
+    "topic_title": "Indeksi i cmimeve te prodhimeve bujqesore",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 2
+  },
+  {
+    "path": "/sq/temat/cmimet/indeksi-i-cmimeve-te-prodhimit/",
+    "category": "cmimet",
+    "topic": "indeksi-i-cmimeve-te-prodhimit",
+    "topic_title": "Indeksi i cmimeve te prodhimit",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 5
+  },
+  {
+    "path": "/sq/temat/cmimet/indeksi-i-harmonizuar-i-cmimeve-te-konsumit/",
+    "category": "cmimet",
+    "topic": "indeksi-i-harmonizuar-i-cmimeve-te-konsumit",
+    "topic_title": "Indeksi i harmonizuar i cmimeve te konsumit",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 6
+  },
+  {
+    "path": "/sq/temat/cmimet/indeksi-i-kushtimit-ne-ndertim/",
+    "category": "cmimet",
+    "topic": "indeksi-i-kushtimit-ne-ndertim",
+    "topic_title": "Indeksi i kushtimit ne ndertim",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 4
+  },
+  {
+    "path": "/sq/temat/cmimet/paritetet-e-fuqise-blerese/",
+    "category": "cmimet",
+    "topic": "paritetet-e-fuqise-blerese",
+    "topic_title": "Paritetet e fuqise blerese",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 2
+  },
+  {
+    "path": "/sq/temat/ekonomi-dhe-finance/llogarite-kombetare/",
+    "category": "ekonomi-dhe-finance",
+    "topic": "llogarite-kombetare",
+    "topic_title": "Llogarite kombetare",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 15
+  },
+  {
+    "path": "/sq/temat/ekonomi-dhe-finance/llogarite-rajonale-ne-shqiperi/",
+    "category": "ekonomi-dhe-finance",
+    "topic": "llogarite-rajonale-ne-shqiperi",
+    "topic_title": "Llogarite rajonale ne shqiperi",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 1
+  },
+  {
+    "path": "/sq/temat/ekonomi-dhe-finance/llogarite-vjetore-sipas-sektoreve-institucional/",
+    "category": "ekonomi-dhe-finance",
+    "topic": "llogarite-vjetore-sipas-sektoreve-institucional",
+    "topic_title": "Llogarite vjetore sipas sektoreve institucional",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 1
+  },
+  {
+    "path": "/sq/temat/ekonomi-dhe-finance/statistikat-bankare/",
+    "category": "ekonomi-dhe-finance",
+    "topic": "statistikat-bankare",
+    "topic_title": "Statistikat bankare",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 0
+  },
+  {
+    "path": "/sq/temat/ekonomi-dhe-finance/statistikat-financiare/",
+    "category": "ekonomi-dhe-finance",
+    "topic": "statistikat-financiare",
+    "topic_title": "Statistikat financiare",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 0
+  },
+  {
+    "path": "/sq/temat/ekonomi-dhe-finance/tabelat-e-burim-perdorimeve-dhe-input-output/",
+    "category": "ekonomi-dhe-finance",
+    "topic": "tabelat-e-burim-perdorimeve-dhe-input-output",
+    "topic_title": "Tabelat e burim perdorimeve dhe input output",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 7
+  },
+  {
+    "path": "/sq/temat/industria-tregtia-dhe-sherbimet/anketa-e-produkteve-industriale-prodcom/",
+    "category": "industria-tregtia-dhe-sherbimet",
+    "topic": "anketa-e-produkteve-industriale-prodcom",
+    "topic_title": "Anketa e produkteve industriale prodcom",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 1
+  },
+  {
+    "path": "/sq/temat/industria-tregtia-dhe-sherbimet/ndertimi/",
+    "category": "industria-tregtia-dhe-sherbimet",
+    "topic": "ndertimi",
+    "topic_title": "Ndertimi",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 5
+  },
+  {
+    "path": "/sq/temat/industria-tregtia-dhe-sherbimet/regjistrat-e-biznesit/",
+    "category": "industria-tregtia-dhe-sherbimet",
+    "topic": "regjistrat-e-biznesit",
+    "topic_title": "Regjistrat e biznesit",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 5
+  },
+  {
+    "path": "/sq/temat/industria-tregtia-dhe-sherbimet/statistika-mbi-ngjarjet-demografike-te-ndermarrjeve/",
+    "category": "industria-tregtia-dhe-sherbimet",
+    "topic": "statistika-mbi-ngjarjet-demografike-te-ndermarrjeve",
+    "topic_title": "Statistika mbi ngjarjet demografike te ndermarrjeve",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 5
+  },
+  {
+    "path": "/sq/temat/industria-tregtia-dhe-sherbimet/statistikat-afatshkurtra/",
+    "category": "industria-tregtia-dhe-sherbimet",
+    "topic": "statistikat-afatshkurtra",
+    "topic_title": "Statistikat afatshkurtra",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 4
+  },
+  {
+    "path": "/sq/temat/industria-tregtia-dhe-sherbimet/statistikat-e-turizmit/",
+    "category": "industria-tregtia-dhe-sherbimet",
+    "topic": "statistikat-e-turizmit",
+    "topic_title": "Statistikat e turizmit",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 5
+  },
+  {
+    "path": "/sq/temat/industria-tregtia-dhe-sherbimet/statistikat-strukturore-te-ndermarrjeve-ekonomike/",
+    "category": "industria-tregtia-dhe-sherbimet",
+    "topic": "statistikat-strukturore-te-ndermarrjeve-ekonomike",
+    "topic_title": "Statistikat strukturore te ndermarrjeve ekonomike",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 3
+  },
+  {
+    "path": "/sq/temat/industria-tregtia-dhe-sherbimet/transporti-aksidentet-dhe-karakteristikat-e-mjetet-rrugore/",
+    "category": "industria-tregtia-dhe-sherbimet",
+    "topic": "transporti-aksidentet-dhe-karakteristikat-e-mjetet-rrugore",
+    "topic_title": "Transporti aksidentet dhe karakteristikat e mjetet rrugore",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 16
+  },
+  {
+    "path": "/sq/temat/industria-tregtia-dhe-sherbimet/tregtia-me-pakice/",
+    "category": "industria-tregtia-dhe-sherbimet",
+    "topic": "tregtia-me-pakice",
+    "topic_title": "Tregtia me pakice",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 2
+  },
+  {
+    "path": "/sq/temat/kushtet-sociale/anketa-e-buxhetit-te-njesive-ekonomike-familjare/",
+    "category": "kushtet-sociale",
+    "topic": "anketa-e-buxhetit-te-njesive-ekonomike-familjare",
+    "topic_title": "Anketa e buxhetit te njesive ekonomike familjare",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 5
+  },
+  {
+    "path": "/sq/temat/kushtet-sociale/anketa-e-matjes-se-nivelit-te-jeteses-amnj/",
+    "category": "kushtet-sociale",
+    "topic": "anketa-e-matjes-se-nivelit-te-jeteses-amnj",
+    "topic_title": "Anketa e matjes se nivelit te jeteses amnj",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 5
+  },
+  {
+    "path": "/sq/temat/kushtet-sociale/anketa-e-perdorimit-te-kohes/",
+    "category": "kushtet-sociale",
+    "topic": "anketa-e-perdorimit-te-kohes",
+    "topic_title": "Anketa e perdorimit te kohes",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 5
+  },
+  {
+    "path": "/sq/temat/kushtet-sociale/anketa-e-te-ardhurave-dhe-nivelit-te-jeteses-aanj/",
+    "category": "kushtet-sociale",
+    "topic": "anketa-e-te-ardhurave-dhe-nivelit-te-jeteses-aanj",
+    "topic_title": "Anketa e te ardhurave dhe nivelit te jeteses aanj",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 7
+  },
+  {
+    "path": "/sq/temat/kushtet-sociale/anketa-e-turizmit-pushime-dhe-udhetime/",
+    "category": "kushtet-sociale",
+    "topic": "anketa-e-turizmit-pushime-dhe-udhetime",
+    "topic_title": "Anketa e turizmit pushime dhe udhetime",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 4
+  },
+  {
+    "path": "/sq/temat/kushtet-sociale/mbrojtja-sociale/",
+    "category": "kushtet-sociale",
+    "topic": "mbrojtja-sociale",
+    "topic_title": "Mbrojtja sociale",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 6
+  },
+  {
+    "path": "/sq/temat/kushtet-sociale/perdorimi-i-teknologjise-se-informacionit-dhe-komunikimit-tik-ne-familje-dhe-nga-individet/",
+    "category": "kushtet-sociale",
+    "topic": "perdorimi-i-teknologjise-se-informacionit-dhe-komunikimit-tik-ne-familje-dhe-nga-individet",
+    "topic_title": "Perdorimi i teknologjise se informacionit dhe komunikimit tik ne familje dhe nga individet",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 6
+  },
+  {
+    "path": "/sq/temat/kushtet-sociale/shendetesia/",
+    "category": "kushtet-sociale",
+    "topic": "shendetesia",
+    "topic_title": "Shendetesia",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 5
+  },
+  {
+    "path": "/sq/temat/mjedisi-dhe-energjia/energjia/",
+    "category": "mjedisi-dhe-energjia",
+    "topic": "energjia",
+    "topic_title": "Energjia",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 6
+  },
+  {
+    "path": "/sq/temat/mjedisi-dhe-energjia/llogarite-ekonomike-te-mjedisit/",
+    "category": "mjedisi-dhe-energjia",
+    "topic": "llogarite-ekonomike-te-mjedisit",
+    "topic_title": "Llogarite ekonomike te mjedisit",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 5
+  },
+  {
+    "path": "/sq/temat/mjedisi-dhe-energjia/mjedisi/",
+    "category": "mjedisi-dhe-energjia",
+    "topic": "mjedisi",
+    "topic_title": "Mjedisi",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 5
+  },
+  {
+    "path": "/sq/temat/shkence-teknologji-dhe-inovacion/informacioni-dhe-teknologjite-e-komunikimit-ne-ndermarrje/",
+    "category": "shkence-teknologji-dhe-inovacion",
+    "topic": "informacioni-dhe-teknologjite-e-komunikimit-ne-ndermarrje",
+    "topic_title": "Informacioni dhe teknologjite e komunikimit ne ndermarrje",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 2
+  },
+  {
+    "path": "/sq/temat/shkence-teknologji-dhe-inovacion/inovacioni/",
+    "category": "shkence-teknologji-dhe-inovacion",
+    "topic": "inovacioni",
+    "topic_title": "Inovacioni",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 2
+  },
+  {
+    "path": "/sq/temat/shkence-teknologji-dhe-inovacion/kerkimi-dhe-zhvillimi/",
+    "category": "shkence-teknologji-dhe-inovacion",
+    "topic": "kerkimi-dhe-zhvillimi",
+    "topic_title": "Kerkimi dhe zhvillimi",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 4
+  },
+  {
+    "path": "/sq/temat/statistikat-e-pergjithshme-dhe-rajonale/qytetet-dhe-shkalla-e-urbanizimit/",
+    "category": "statistikat-e-pergjithshme-dhe-rajonale",
+    "topic": "qytetet-dhe-shkalla-e-urbanizimit",
+    "topic_title": "Qytetet dhe shkalla e urbanizimit",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 3
+  },
+  {
+    "path": "/sq/temat/statistikat-e-pergjithshme-dhe-rajonale/rajonet/",
+    "category": "statistikat-e-pergjithshme-dhe-rajonale",
+    "topic": "rajonet",
+    "topic_title": "Rajonet",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 6
+  },
+  {
+    "path": "/sq/temat/statistikat-e-pergjithshme-dhe-rajonale/tregues-sipas-bashkive/",
+    "category": "statistikat-e-pergjithshme-dhe-rajonale",
+    "topic": "tregues-sipas-bashkive",
+    "topic_title": "Tregues sipas bashkive",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 9
+  },
+  {
+    "path": "/sq/temat/tregtia-e-jashtme/tregtia-e-jashtme-e-mallrave/",
+    "category": "tregtia-e-jashtme",
+    "topic": "tregtia-e-jashtme-e-mallrave",
+    "topic_title": "Tregtia e jashtme e mallrave",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 9
+  },
+  {
+    "path": "/sq/temat/tregu-i-punes-dhe-arsimi/arsimi/",
+    "category": "tregu-i-punes-dhe-arsimi",
+    "topic": "arsimi",
+    "topic_title": "Arsimi",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 7
+  },
+  {
+    "path": "/sq/temat/tregu-i-punes-dhe-arsimi/kosto-e-punes/",
+    "category": "tregu-i-punes-dhe-arsimi",
+    "topic": "kosto-e-punes",
+    "topic_title": "Kosto e punes",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 5
+  },
+  {
+    "path": "/sq/temat/tregu-i-punes-dhe-arsimi/pagat/",
+    "category": "tregu-i-punes-dhe-arsimi",
+    "topic": "pagat",
+    "topic_title": "Pagat",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 5
+  },
+  {
+    "path": "/sq/temat/tregu-i-punes-dhe-arsimi/punesimi-dhe-papunesia/",
+    "category": "tregu-i-punes-dhe-arsimi",
+    "topic": "punesimi-dhe-papunesia",
+    "topic_title": "Punesimi dhe papunesia",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 8
+  },
+  {
+    "path": "/sq/temat/tregu-i-punes-dhe-arsimi/struktura-e-te-ardhurave-nga-puna/",
+    "category": "tregu-i-punes-dhe-arsimi",
+    "topic": "struktura-e-te-ardhurave-nga-puna",
+    "topic_title": "Struktura e te ardhurave nga puna",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 5
+  },
+  {
+    "path": "/sq/temat/tregu-i-punes-dhe-arsimi/te-dhena-administrative-te-tregut-te-punes/",
+    "category": "tregu-i-punes-dhe-arsimi",
+    "topic": "te-dhena-administrative-te-tregut-te-punes",
+    "topic_title": "Te dhena administrative te tregut te punes",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 4
+  },
+  {
+    "path": "/sq/temat/tregu-i-punes-dhe-arsimi/te-mesuarit-gjate-gjithe-jetes/",
+    "category": "tregu-i-punes-dhe-arsimi",
+    "topic": "te-mesuarit-gjate-gjithe-jetes",
+    "topic_title": "Te mesuarit gjate gjithe jetes",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 5
+  },
+  {
+    "path": "/sq/temat/treguesit-demografike-dhe-sociale/barazia-gjinore/",
+    "category": "treguesit-demografike-dhe-sociale",
+    "topic": "barazia-gjinore",
+    "topic_title": "Barazia gjinore",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 6
+  },
+  {
+    "path": "/sq/temat/treguesit-demografike-dhe-sociale/krimet-dhe-drejtesia-penale/",
+    "category": "treguesit-demografike-dhe-sociale",
+    "topic": "krimet-dhe-drejtesia-penale",
+    "topic_title": "Krimet dhe drejtesia penale",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 8
+  },
+  {
+    "path": "/sq/temat/treguesit-demografike-dhe-sociale/kultura/",
+    "category": "treguesit-demografike-dhe-sociale",
+    "topic": "kultura",
+    "topic_title": "Kultura",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 5
+  },
+  {
+    "path": "/sq/temat/treguesit-demografike-dhe-sociale/lindjet-vdekjet-dhe-martesat/",
+    "category": "treguesit-demografike-dhe-sociale",
+    "topic": "lindjet-vdekjet-dhe-martesat",
+    "topic_title": "Lindjet vdekjet dhe martesat",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 5
+  },
+  {
+    "path": "/sq/temat/treguesit-demografike-dhe-sociale/migrimi-dhe-integrimi-i-migranteve/",
+    "category": "treguesit-demografike-dhe-sociale",
+    "topic": "migrimi-dhe-integrimi-i-migranteve",
+    "topic_title": "Migrimi dhe integrimi i migranteve",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 8
+  },
+  {
+    "path": "/sq/temat/treguesit-demografike-dhe-sociale/popullsia/",
+    "category": "treguesit-demografike-dhe-sociale",
+    "topic": "popullsia",
+    "topic_title": "Popullsia",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 5
+  },
+  {
+    "path": "/sq/temat/treguesit-demografike-dhe-sociale/projeksionet/",
+    "category": "treguesit-demografike-dhe-sociale",
+    "topic": "projeksionet",
+    "topic_title": "Projeksionet",
+    "tabs": [
+      "Të Rejat",
+      "Shifrat",
+      "Publikimet",
+      "Metodologji"
+    ],
+    "files": 4
+  }
+]
